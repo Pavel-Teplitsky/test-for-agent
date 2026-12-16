@@ -1,128 +1,163 @@
-
 {
-  "buttons": {
-    "copyLink": "Kopiera länk",
-    "copyText": "Kopiera text",
-    "download": "Ladda ner",
-    "uploadDocument": "Ladda upp dokument",
-    "refresh": "Ladda upp en annan fil",
-    "learnMore": "Lär dig mer",
-    "saveToDrive": "Spara i Drive",
-    "tryItNow": "Prova nu",
-    "pricingInfo": "Prisinformation 111111"
-  },
-  "upload": {
-    "processing": "Bearbetar, vänta...",
-    "coming_soon": "Kommer snart",
-    "dran_n_drop": "Dra & släpp eller klicka för att välja filer",
-    "max_file_size": "Max. filstorlek <strong>${file-size-limit}</strong> MB",
-    "privacy": "Genom att klicka på knappen för uppladdning eller ladda upp ett dokument godkänner du våra <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Integritetspolicy</a> och <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>Användarvillkor</a>",
-    "promo": {
-      "text": "Få mer med <strong>Gratis</strong>-, <strong>Grundläggande</strong>- eller <strong>Professionell</strong>-prenumerationer!"
-    }
-  },
-  "result": {
-    "success_h1": "Filen laddades upp och bearbetades framgångsrikt",
-    "success_h2": "Din fil har bearbetats och är klar att laddas ner.",
-    "error": "Filuppladdning och bearbetning misslyckades",
-    "fileSent": "Filen har skickats till",
-    "reuploadTitle": "Ladda upp en annan fil",
-    "reuploadDescription": "Bearbeta ett nytt dokument",
-    "feedbackTitle": "Lämna feedback",
-    "feedbackDescription": "Hjälp oss att förbättra våra verktyg",
-    "feedbackThanks": "Tack för din feedback!",
-    "contactUsTitle": "Kontakta oss",
-    "contactUsDescription": "Här finns vi för att hjälpa dig",
-    "promoTitle": "Gå med i Conholdate Drive idag",
-    "promoText": "Kraftsätt ditt arbete med Conholdate Drive — den allt-i-ett-molnlösningen för lagring, redigering och signering av dokument. Säker, reklamfri och lättanvänd. Gå med idag och kom igång gratis.",
-    "promoLink": "Gå med nu",
-    "fileSaved": "Filen har sparats i ditt lagringsutrymme",
-    "authorize": "Auktorisera dig först till ditt Drive-konto via den här <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>länken</a>"
-  },
-  "titles": {
-    "mostPopular": "Mest populärt",
-    "topApps": "{%s} Online-appar",
-    "moreApps": "Fler appar",
-    "explore": "Utforska andra appar",
-    "howTo": "Hur man gör",
-    "faq": "Vanliga frågor",
-    "documentsOnline": "dokument online",
-    "apps": "Appar",
-    "online": "Online",
-    "about": "Om"
-  },
-  "structuredData": {
-    "videoDesc": "Videoförklaring om hur man {%a} {%f}",
-    "howToDesc": "{%a} {%f} gratis med snabb och säker online-dokument{%p}"
-  },
-  "menuLinks": {
-    "overview": "Översikt",
-    "moreFormats": "fler format",
-    "moreApps": "fler appar",
-    "howTo": "hur man gör",
-    "faq": "Vanliga frågor"
-  },
-  "promo": {
-    "title": "Prova Conholdate Drive",
-    "description": "Börja din resa med Conholdate Drive gratis och utforska ett rent, reklamfritt arbetsutrymme byggt med en intuitiv UI/UX som gör hantering av filer till ett enkelt grepp. Oavsett om du behöver det nödvändiga med vårGratis-plan, mer flexibilitet med Grundläggande eller full kraft med avancerade funktioner i Pro - Conholdate Drive växer med dina behov och ger dig en sömlös, distractionfri upplevelse redan från dag ett.",
-    "buttonText": "Lär dig mer",
-    "wantMore": "Vill du ha mer?"
-  },
-  "products": {
-    "translation": {
-      "selectSourceAndDesitinationLangs": "Välj källa -> målspråk",
-      "selectDestenationLangs": "Välj målspråk",
-      "pdf": {
-        "experimental": {
-          "title": "Experimentell PDF-översättning",
-          "description": "För högre kvalitet i PDF-översättningar använder detta alternativ en avancerad bearbetningsmetod som bättre bevarar det ursprungliga dokumentets layout, formatering och visuella utseende. Även om det kan ta lite längre tid att slutföra, levererar det oftast mer exakta och polerade resultat, särskilt för komplexa PDF-filer."
+    "buttons": {
+        "copyLink": "Kopiera länk",
+        "copyText": "Kopiera text",
+        "download": "Ladda ner",
+        "uploadDocument": "Ladda upp dokument",
+        "refresh": "Ladda upp en annan fil test",
+        "learnMore": "Läs mer",
+        "saveToDrive": "Spara till Drive test",
+        "tryItNow": "Prova nu",
+        "pricingInfo": "Prisinformation"
+    },
+    "upload": {
+        "processing": "Bearbetar, vänta...",
+        "coming_soon": "Kommer snart",
+        "some_new_property": "Nytt värde kommer att visas här, klart",
+        "dran_n_drop": "Dra & släpp eller klicka för att välja filer",
+        "max_file_size": "Max. filstorlek <strong>${file-size-limit}</strong> MB",
+        "privacy": "Genom att klicka på uppladdningsknappen eller ladda upp ett dokument godkänner du vår <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Integritetspolicy</a> och <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Användarvillkor</a>",
+        "promo": {
+            "text": "Få mer med <strong>Gratis</strong>-, <strong>Basic</strong>- eller <strong>Professional</strong>-prenumerationer!"
         }
-      }
+    },
+    "result": {
+        "success_h1": "Filen har laddats upp och bearbetats utan fel",
+        "success_h2": "Din fil har bearbetats och är klar att laddas ner. någon text här",
+        "error": "Uppladdning och bearbetning av filen misslyckades",
+        "fileSent": "Filen har skickats till",
+        "reuploadTitle": "Ladda upp en annan fil",
+        "reuploadDescription": "Bearbeta ett nytt dokument",
+        "feedbackTitle": "Lämna återkoppling",
+        "feedbackDescription": "Hjälp oss förbättra våra verktyg",
+        "feedbackThanks": "Tack för att du lämnade in feedback!",
+        "contactUsTitle": "Kontakta oss",
+        "contactUsDescription": "Vi finns här för att hjälpa dig",
+        "promoTitle": "Gå med i Conholdate Drive idag",
+        "promoText": "Kraftsätt ditt arbete med Conholdate Drive — den allt-i-ett-molntjänsten för lagring, redigering och signering av dokument. Säker, reklamfri och lättanvänd. Gå med idag och kom igång kostnadsfritt.",
+        "promoLink": "Gå med nu",
+        "fileSaved": "Filen har sparats i ditt lagringsutrymme",
+        "authorize": "Vänligen auktorisera dig till din Drive först via den här <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>länken</a>"
+    },
+    "titles": {
+        "mostPopular": "Mest populära",
+        "topApps": "{%s} online-appar",
+        "moreApps": "Fler appar",
+        "explore": "Upptäck andra appar",
+        "howTo": "Hur man",
+        "faq": "Vanliga frågor",
+        "documentsOnline": "Dokument online",
+        "apps": "Appar",
+        "online": "Online",
+        "about": "Om"
+    },
+    "structuredData": {
+        "videoDesc": "Videolektion om hur man {%a} {%f}",
+        "howToDesc": "{%a} {%f} gratis med snabb och säker onlinebehandling av dokument {%p}"
+    },
+    "menuLinks": {
+        "overview": "Översikt",
+        "moreFormats": "fler format",
+        "moreApps": "fler appar",
+        "howTo": "hur man",
+        "faq": "Frågor och svar"
+    },
+    "promo": {
+        "title": "Testa Conholdate Drive",
+        "description": "Börja din resa med Conholdate Drive gratis och utforska ett rent, reklamfritt arbetsutrymme med en intuitiv UI/UX som gör filhantering enkel. Oavsett om du behöver grunderna med vår kostnadsfria version, mer flexibilitet med Basic eller den fulla kraften i avancerade funktioner i Pro, växer Conholdate Drive tillsammans med dina behov — och ger dig ett sömlöst, distraktionsfritt upplevse från dag ett.",
+        "buttonText": "Läs mer",
+        "wantMore": "Vill du ha mer?"
+    },
+    "products": {
+        "translation": {
+            "selectSourceAndDesitinationLangs": "Välj källa -> målspråk",
+            "selectDestenationLangs": "Välj målspråk",
+            "pdf": {
+                "experimental": {
+                    "title": "Experimentell PDF-översättning",
+                    "description": "För högre kvalitet i PDF-översättningar använder detta alternativ en avancerad bearbetningsmetod som bättre bevarar ursprungsdokumentets layout, formatering och visuella utseende. Även om det kan ta lite längre tid att slutföra, ger det oftast mer exakta och polerade resultat, särskilt för komplexa PDF-filer."
+                }
+            }
+        }
+    },
+    "dialogs": {
+        "errors": {
+            "file_empty": {
+                "title": "Den filen är tom.",
+                "sub_title": "Den markerade filen innehåller ingen data (0 byte).",
+                "text": "Välj en fil som innehåller innehåll och försök igen."
+            },
+            "file_too_big": {
+                "title": "Hoppsan! Den filen är för stor.",
+                "sub_title": "Din fil överskrider ${file-size-limit} MB:s uppladdningsgräns.",
+                "text": "Uppgradera din prenumeration för att kunna ladda upp och bearbeta större filer, njut av snabbare prestanda, avancerade AI-verktyg, extra lagringsutrymme och förbättrade delningsfunktioner."
+            },
+            "daily_operations_limit": {
+                "title": "Daglig gräns uppnådd.",
+                "sub_title": "Du har nått den dagliga bearbetningsgränsen för din aktuella prenumeration.",
+                "text": "Försök igen imorgon eller uppgradera din prenumeration för att öka den dagliga gränsen, låsa upp snabbare bearbetning, prioriterad åtkomst och extra lagringsutrymme."
+            },
+            "connection_failure": {
+                "title": "Anslutning till servern förlorades.",
+                "sub_title": "Kontrollera din internetanslutning och försök igen.",
+                "text": "Om problemet kvarstår, uppdatera sidan och försök igen senare."
+            },
+            "timeout": {
+                "title": "Bearbetningen tar längre tid än förväntat.",
+                "sub_title": "Din fil kunde inte bearbetas inom förväntad tid.",
+                "text": "Vänta några minuter och försök igen. Stora eller komplexa filer kan kräva extra bearbetningstid."
+            },
+            "file_damaged": {
+                "title": "Filen verkar vara skadad eller korrupt.",
+                "sub_title": "Vi kunde inte läsa eller bearbeta den uppladdade filen.",
+                "text": " Kontrollera att filen öppnas korrekt på din enhet och försök ladda upp den igen."
+            },
+            "unsupported_format": {
+                "title": "Filer av detta format stöds inte.",
+                "sub_title": "Den här filtypen stöds för tillfället inte.",
+                "text": "Konvertera filen till ett format som stöds och försök igen."
+            },
+            "empty_file": {
+                "title": "Den uppladdade filen är tom.",
+                "sub_title": "Den markerade filen innehåller ingen data.",
+                "text": "Välj en giltig fil och försök igen."
+            },
+            "upload_failed": {
+                "title": "Uppladdning av filen misslyckades.",
+                "sub_title": "Vi kunde inte ladda upp din fil.",
+                "text": "Försök igen. Om problemet kvarstår kontrollera din internetanslutning eller uppdatera sidan."
+            },
+            "processing_failed": {
+                "title": "Filbearbetningen misslyckades.",
+                "sub_title": "Ett oväntat fel inträffade vid bearbetning av din fil.",
+                "text": "Försök igen senare eller ladda upp en annan fil."
+            },
+            "default": {
+                "title": "Något gick fel vid bearbetning av din förfrågan.",
+                "sub_title": "Vårt team har meddelats och arbetar på att lösa problemet.",
+                "text": "Försök igen senare."
+            }
+        },
+        "share": {
+            "title": "Dela",
+            "link": {
+                "title": "Dela via länk",
+                "text": "Kopiera länken från inmatningsfältet eller klicka på knappen Kopiera till urklipp",
+                "success": "Länken har kopierats till urklipp"
+            },
+            "email": {
+                "title": "Dela via e-post",
+                "text": "Dela-länken kommer att skickas till angiven e-postadress",
+                "progress": "Skickar e-post. Vänta...",
+                "success": "E-posten har skickats!"
+            }
+        },
+        "save_to_drive": {
+            "title": "Spara till Drive",
+            "progress": "Laddar upp filen till Conholdate Drive. Vänta...",
+            "success": "Filen har sparats i ditt Drive-konto.",
+            "go_to_acc": "Gå till ditt <a href='${url}' class='text-blue-2-500'>konto</a>",
+            "sign_up": "För att spara filer i ditt Drive-konto måste du först <a href='${signIn}' class='text-blue-2-500'>logga in</a> eller <a href='${signUp}' class='text-blue-2-500'>registrera dig</a>."
+        }
     }
-  },
-  "dialogs": {
-    "errors": {
-      "file_empty": {
-        "title": "Oj! Den filen är tom.",
-        "sub_title": "Den valda filen innehåller ingen data (0 byte).",
-        "text": "Välj en fil som innehåller innehåll och försök igen."
-      },
-      "file_too_big": {
-        "title": "Oj! Den filen är för stor.",
-        "sub_title": "Din fil överskrider gränsen på ${file-size-limit} MB för uppladdning.",
-        "text": "Uppgradera din plan för att ladda upp och bearbeta större filer, njut av snabbare prestanda, avancerade AI-verktyg, extra lagringsutrymme och förbättrade delningsfunktioner."
-      },
-      "daily_operations_limit": {
-        "title": "Dagens gräns nådd.",
-        "sub_title": "Du har nått dagliga bearbetningsgränsen för din nuvarande plan.",
-        "text": "Försök igen imorgon eller uppgradera din prenumeration för att höja dagliga gränser, låsa upp snabbare bearbetning, prioriterad tillgång och extra lagringsutrymme."
-      },
-      "connection_failure": {
-        "title": "Anslutningen till servern bröts.",
-        "sub_title": "Kontrollera din internetanslutning och försök igen.",
-        "text": "Om problemet fortsätter, ladda om sidan och försök igen senare."
-      },
-      "timeout": {
-        "title": "Bearbetningen tar längre tid än förväntat.",
-        "sub_title": "Din fil kunde inte bearbetas inom förväntad tid.",
-        "text": "Vänta några minuter och försök igen. Stora eller komplexa filer kan kräva extra bearbetningstid."
-      },
-      "file_damaged": {
-        "title": "Filen verkar skadad eller korrupt.",
-        "sub_title": "Vi kunde inte läsa eller bearbeta den uppladdade filen.",
-        "text": "Kontrollera att filen öppnas korrekt på din enhet och försök ladda upp den igen."
-      },
-      "unsupported_format": {
-        "title": "Filtyp stöds inte.",
-        "sub_title": "Denna filtyp stöds för närvarande inte.",
-        "text": "Konvertera filen till ett stött format och försök igen."
-      },
-      "empty_file": {
-        "title": "Den uppladdade filen är tom.",
-        "sub_title": "Den valda filen innehåller ingen data.",
-        "text": "Välj en giltig fil och försök igen."
-      },
-      "upload_failed": {
-        "title": "Filuppladdning misslyckades.",
-        "sub_title": "Vi kunde inte ladda upp din fil.",
-        "text": "Försök igen. Om problem
+}

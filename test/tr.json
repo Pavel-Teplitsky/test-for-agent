@@ -1,162 +1,163 @@
 {
-  "buttons": {
-    "copyLink": "Copy Link",
-    "copyText": "Copy Text",
-    "download": "Download",
-    "uploadDocument": "Upload Document",
-    "refresh": "Upload Another File",
-    "learnMore": "Learn more",
-    "saveToDrive": "Save to Drive",
-    "tryItNow": "Try it Now",
-    "pricingInfo": "Pricing information 111111"
-  },
-  "upload": {
-    "processing": "Processing Please Wait...",
-    "coming_soon": "Coming soon",
-    "dran_n_drop": "Drag & drop or click to choose files",
-    "max_file_size": "Max. file size <strong>${file-size-limit}</strong> MB",
-    "privacy": "By clicking on upload button or uploading document you are agreeing with our <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Privacy Policy</a> and <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>Terms of Service</a>",
-    "promo": {
-      "text": "Get more with <strong>Free</strong>, <strong>Basic</strong> or <strong>Professional</strong> subscriptions!"
-    }
-  },
-  "result": {
-    "success_h1": "File uploaded & processed successfully",
-    "success_h2": "Your file has been processed and is ready to download.",
-    "error": "File upload & processing failed",
-    "fileSent": "File has been sent to",
-    "reuploadTitle": "Upload Another File",
-    "reuploadDescription": "Process a new document",
-    "feedbackTitle": "Leave Feedback",
-    "feedbackDescription": "Help us improve our tools",
-    "feedbackThanks": "Thanks for leaving feedback!",
-    "contactUsTitle": "Contact Us",
-    "contactUsDescription": "We're here to help you",
-    "promoTitle": "Join Conholdate Drive Today",
-    "promoText": "Power your work with Conholdate Drive — the all-in-one cloud for storing, editing, and signing documents. Secure, ad-free, and easy to use. Join today and get started for free.",
-    "promoLink": "Join now",
-    "fileSaved": "File has been saved to your storage",
-    "authorize": "Please authorize to your Drive first using this <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
-  },
-  "titles": {
-    "mostPopular": "Most Popular",
-    "topApps": "{%s} Online Apps",
-    "moreApps": "More Apps",
-    "explore": "Explore other apps",
-    "howTo": "How to",
-    "faq": "FAQ",
-    "documentsOnline": "documents online",
-    "apps": "Apps",
-    "online": "Online",
-    "about": "About"
-  },
-  "structuredData": {
-    "videoDesc": "Video tutorial on how to {%a} {%f}",
-    "howToDesc": "{%a} {%f} for free with fast and secure online document {%p}"
-  },
-  "menuLinks": {
-    "overview": "overview",
-    "moreFormats": "more formats",
-    "moreApps": "more apps",
-    "howTo": "how to",
-    "faq": "FAQ"
-  },
-  "promo": {
-    "title": "Try Conholdate Drive",
-    "description": "Start your journey with Conholdate Drive for free and explore a clean, ad-free workspace built with an intuitive UI/UX that makes managing files effortless. Whether you need the essentials with our Free plan, more flexibility with Basic, or the full power of advanced features in Pro, Conholdate Drive grows with your needs—giving you a seamless, distraction-free experience from day one.",
-    "buttonText": "Learn more",
-    "wantMore": "Want more?"
-  },
-  "products": {
-    "translation": {
-      "selectSourceAndDesitinationLangs": "Select source -> destination languages",
-      "selectDestenationLangs": "Select destination language",
-      "pdf": {
-        "experimental": {
-          "title": "Experimental PDF Translation",
-          "description": "For higher-quality PDF translations, this option uses an advanced processing method that better preserves the original document's layout, formatting, and visual appearance. While it may take a bit longer to complete, it usually delivers more accurate and polished results, especially for complex PDFs."
+    "buttons": {
+        "copyLink": "Bağlantıyı Kopyala",
+        "copyText": "Metni Kopyala",
+        "download": "İndir",
+        "uploadDocument": "Belge Yükle",
+        "refresh": "Başka Dosya Yükle test",
+        "learnMore": "Daha fazla bilgi edinin",
+        "saveToDrive": "Drive’a Kaydet test",
+        "tryItNow": "Şimdi Deneyin",
+        "pricingInfo": "Fiyatlandırma bilgileri"
+    },
+    "upload": {
+        "processing": "İşleniyor Lütfen Bekleyin..",
+        "coming_soon": "Yakında geliyor",
+        "some_new_property": "Yeni değer burada olacak, tamamlandı",
+        "dran_n_drop": "Dosyaları sürükleyip bırakın veya seçmek için tıklayın",
+        "max_file_size": "En fazla dosya boyutu <strong>${file-size-limit}</strong> MB",
+        "privacy": "Yükleme düğmesine tıklayarak veya belge yükleyerek <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Gizlilik Politikası</a> ve <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Hizmet Şartları</a>'mızı kabul etmiş olursunuz",
+        "promo": {
+            "text": "<strong>Ücretsiz</strong>, <strong>Temel</strong> veya <strong>Profesyonel</strong> aboneliklerle daha fazlasını alın!"
         }
-      }
-    }
-  },
-  "dialogs": {
-    "errors": {
-      "file_empty": {
-        "title": "Oops! That file is empty.",
-        "sub_title": "The selected file contains no data (0 bytes).",
-        "text": "Please select a file that contains content and try again."
-      },
-      "file_too_big": {
-        "title": "Oops! That file is too large.",
-        "sub_title": "Your file exceeds the ${file-size-limit} MB upload limit.",
-        "text": "Upgrade your plan to upload and process larger files, enjoy faster performance, advanced AI tools, additional storage and enhanced sharing features."
-      },
-      "daily_operations_limit": {
-        "title": "Daily limit reached.",
-        "sub_title": "You've reached the daily processing limit for your current plan.",
-        "text": "Please try again tomorrow or upgrade your subscription to increase daily limits, unlock faster processing, priority access and extra storage."
-      },
-      "connection_failure": {
-        "title": "Connection to the server was lost.",
-        "sub_title": "Please check your internet connection and try again.",
-        "text": "If the problem continues, please refresh the page and try again later."
-      },
-      "timeout": {
-        "title": "Processing is taking longer than expected.",
-        "sub_title": "Your file could not be processed within the expected time.",
-        "text": "Please wait a few minutes and try again. Large or complex files may require additional processing time."
-      },
-      "file_damaged": {
-        "title": "The file appears to be damaged or corrupted.",
-        "sub_title": "We were unable to read or process the uploaded file.",
-        "text": "Please verify that the file opens correctly on your device and try uploading it again."
-      },
-      "unsupported_format": {
-        "title": "Unsupported file format.",
-        "sub_title": "This file type is currently not supported.",
-        "text": "Please convert the file to a supported format and try again."
-      },
-      "empty_file": {
-        "title": "The uploaded file is empty.",
-        "sub_title": "The selected file does not contain any data.",
-        "text": "Please choose a valid file and try again."
-      },
-      "upload_failed": {
-        "title": "File upload failed.",
-        "sub_title": "We couldn't upload your file.",
-        "text": "Please try again. If the issue continues, check your internet connection or refresh the page."
-      },
-      "processing_failed": {
-        "title": "File processing failed.",
-        "sub_title": "An unexpected error occurred while processing your file.",
-        "text": "Please try again later or upload a different file."
-      },
-      "default": {
-        "title": "Something went wrong while processing your request.",
-        "sub_title": "Our team has been notified and is working to resolve the issue.",
-        "text": "Please try again later."
-      }
     },
-    "share": {
-      "title": "Share",
-      "link": {
-        "title": "Share via link",
-        "text": "Copy link from the input or click on copy to clipboard button",
-        "success": "Link copied to clipboard"
-      },
-      "email": {
-        "title": "Share via email",
-        "text": "Shared link will be sent to specified email",
-        "progress": "Sending email. Please wait...",
-        "success": "Email sent successfully!"
-      }
+    "result": {
+        "success_h1": "Dosya başarıyla yüklendi ve işlendi",
+        "success_h2": "Dosyanız işlendi ve indirmek için hazırdır. buraya bazı metinler",
+        "error": "Dosya yükleme ve işleme başarısız oldu",
+        "fileSent": "Dosya şuraya gönderildi:",
+        "reuploadTitle": "Başka Bir Dosya Yükle",
+        "reuploadDescription": "Yeni bir belgeyi işleyin",
+        "feedbackTitle": "Geri Bildirim Verin",
+        "feedbackDescription": "Araçlarımızı geliştirmemize yardımcı olun",
+        "feedbackThanks": "Geri bildirim için teşekkürler!",
+        "contactUsTitle": "Bize Ulaşın",
+        "contactUsDescription": " size yardımcı olmak için buradayız",
+        "promoTitle": "Hemen Conholdate Drive’a Katılın",
+        "promoText": "Çalışmalarınızı Conholdate Drive ile güçlendirin — belgeleri depolamak, düzenlemek ve imzalamak için tüm birlikte bir bulut. Güvenli, reklamsız ve kolay kullanımlı. Hemen katılarak ücretsiz başlayın.",
+        "promoLink": "Şimdi katıl",
+        "fileSaved": "Dosya depolama alanınıza kaydedildi",
+        "authorize": "Lütfen önce <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>bu bağlantıya</a> tıklayarak Drive hesabınıza yetkilendirme yapın"
     },
-    "save_to_drive": {
-      "title": "Save to Drive",
-      "progress": "Uploading file to Conholdate Drive. Please wait...",
-      "success": "File saved successfully in your Drive account.",
-      "go_to_acc": "Go to your <a href='${url}' class='text-blue-2-500'>account</a>",
-      "sign_up": "To save files in your Drive account you need to <a href='${signIn}' class='text-blue-2-500'>signin</a> or <a href='${signUp}' class='text-blue-2-500'>signup</a> first."
+    "titles": {
+        "mostPopular": "En Popüler",
+        "topApps": "{%s} Çevrimiçi Uygulamaları",
+        "moreApps": "Daha Fazla Uygulama",
+        "explore": "Diğer uygulamaları keşfedin",
+        "howTo": "Nasıl yapılır",
+        "faq": "SSS",
+        "documentsOnline": "Çevrimiçi belgeler",
+        "apps": "Uygulamalar",
+        "online": "Çevrimiçi",
+        "about": "Hakkında"
+    },
+    "structuredData": {
+        "videoDesc": "{%a} {%f} videosu",
+        "howToDesc": "{%a} {%f}, hızlı ve güvenli çevrimiçi belge {%p} ile ücretsiz olarak"
+    },
+    "menuLinks": {
+        "overview": "genel bakış",
+        "moreFormats": "daha fazla biçim",
+        "moreApps": "daha fazla uygulama",
+        "howTo": "nasıl yapılır",
+        "faq": "SSS"
+    },
+    "promo": {
+        "title": "Conholdate Drive’u Deneyin",
+        "description": "Conholdate Drive’u ücretsiz olarak kullanmaya başlayın ve anlaşılır bir arayüz/UX ile oluşturulmuş, temiz ve reklamsız bir çalışma ortamını keşfedin; bu ortam sayesinde dosya yönetimi çabucak ve zahmetsiz olur. Temel özelliklerin olduğu Ücretsiz plan, daha fazla esneklik sunan Temel plan ya da Pro plan ile gelişmiş özelliklerin tam gücünden yararlanmak isteyenler için Conholdate Drive, ihtiyaçlarınızla birlikte büyür—gün birinciden itibaren akıcı, dikkat dağıtıcı unsurlardan serbest bir deneyim sunar.",
+        "buttonText": "Daha fazla bilgi edinin",
+        "wantMore": "Daha fazlasını ister misiniz?"
+    },
+    "products": {
+        "translation": {
+            "selectSourceAndDesitinationLangs": "Kaynak -> hedef dillerini seçin",
+            "selectDestenationLangs": "Hedef dili seçin",
+            "pdf": {
+                "experimental": {
+                    "title": "Deneysel PDF Çevirisi",
+                    "description": "Daha yüksek kaliteli PDF çeviriler için bu seçenek, orijinal belgenin düzenini, biçimlendirmesini ve görsel görünümünü daha iyi koruyan gelişmiş bir işleme yöntemini kullanır. Tamamlanması biraz zaman alabilir ancak özellikle karmaşık PDF’ler için genellikle daha doğru ve zarif sonuçlar verir."
+                }
+            }
+        }
+    },
+    "dialogs": {
+        "errors": {
+            "file_empty": {
+                "title": "Bu dosya boş.",
+                "sub_title": "Seçilen dosyada herhangi bir veri yoktur (0 bayt).",
+                "text": "Lütfen içeriğe sahip bir dosya seçip tekrar deneyin."
+            },
+            "file_too_big": {
+                "title": "Hata! Bu dosya çok büyük.",
+                "sub_title": "Dosyanız ${file-size-limit} MB yükleme sınırını aşıyor.",
+                "text": "Daha büyük dosyaları yükleyip işleyebilmek, daha hızlı performans, gelişmiş yapay zeka araçları, ek depolama alanı ve geliştirilmiş paylaşım özellikleri için planınızı yükseltin."
+            },
+            "daily_operations_limit": {
+                "title": "Günlük sınıra ulaşıldı.",
+                "sub_title": "Mevcut abonelik planınız için günlük işlem sınırına ulaştınız.",
+                "text": "Lütfen yarın tekrar deneyin veya günlük sınırı artırmak, daha hızlı işlem süresi, öncelikli erişim ve ekstra depolama alanı almak için aboneliğinizi yükseltin."
+            },
+            "connection_failure": {
+                "title": "Sunucu bağlantısı kesildi.",
+                "sub_title": "Lütfen internet bağlantınızı kontrol edip tekrar deneyin.",
+                "text": "Sorun devam ederse lütfen sayfayı yenileyip daha sonra tekrar deneyin."
+            },
+            "timeout": {
+                "title": "İşlem beklendiğinden daha uzun sürüyor.",
+                "sub_title": "Dosyanız beklendiği zaman içinde işlenemedi.",
+                "text": "Lütfen birkaç dakika bekleyip tekrar deneyin. Büyük ya da karmaşık dosyalar ek işlem süresi gerektirebilir."
+            },
+            "file_damaged": {
+                "title": "Dosya zarar görmüş veya bozulmuş görünüyor.",
+                "sub_title": "Yüklenen dosyayı okuyamadık veya işleyemedik.",
+                "text": "Lütfen dosyanın cihazınızda doğru şekilde açıldığını doğrulayın ve tekrar yüklemeyi deneyin."
+            },
+            "unsupported_format": {
+                "title": "Desteklenmeyen dosya formatı.",
+                "sub_title": "Bu dosya türü şu anda desteklenmiyor.",
+                "text": "Lütfen dosyayı desteklenen bir formata dönüştürün ve tekrar deneyin."
+            },
+            "empty_file": {
+                "title": "Yüklenen dosya boş.",
+                "sub_title": "Seçilen dosyada herhangi bir veri bulunmuyor.",
+                "text": "Lütfen geçerli bir dosya seçin ve tekrar deneyin."
+            },
+            "upload_failed": {
+                "title": "Dosya yüklemesi başarısız oldu.",
+                "sub_title": "Dosyanızı yükleyemedik.",
+                "text": "Lütfen tekrar deneyin. Sorun devam ederse, internet bağlantınızı kontrol edin ya da sayfayı yenileyin."
+            },
+            "processing_failed": {
+                "title": "Dosya işlenemedi.",
+                "sub_title": "Dosyanızı işlerken beklenmeyen bir hata oluştu.",
+                "text": "Lütfen daha sonra tekrar deneyin veya farklı bir dosya yükleyin."
+            },
+            "default": {
+                "title": "İsteğiniz işlenirken bir sorun oluştu.",
+                "sub_title": "Ekibimiz bilgilendirildi ve sorunu çözmek için çalışmaktadır.",
+                "text": "Lütfen daha sonra tekrar deneyin."
+            }
+        },
+        "share": {
+            "title": "Paylaş",
+            "link": {
+                "title": "Bağlantı ile paylaş",
+                "text": "Bağlantıyı girdi alanından kopyalayın veya panoya kopyala düğmesine tıklayın",
+                "success": "Bağlantı panoya kopyalandı"
+            },
+            "email": {
+                "title": "E-posta ile paylaş",
+                "text": "Paylaşılan bağlantı belirtilen e-posta adresine gönderilecek",
+                "progress": "E-posta gönderiliyor. Lütfen bekleyin...",
+                "success": "E-posta başarıyla gönderildi!"
+            }
+        },
+        "save_to_drive": {
+            "title": "Drive’a Kaydet",
+            "progress": "Dosya Conholdate Drive’a yükleniyor. Lütfen bekleyin...",
+            "success": "Dosya Drive hesabınızda başarıyla kaydedildi.",
+            "go_to_acc": "Hesabınıza <a href='${url}' class='text-blue-2-500'>gitmek için</a>",
+            "sign_up": "Dosyaları Drive hesabınızda kaydetmek için öncelikle <a href='${signIn}' class='text-blue-2-500'>oturum açmanız</a> veya <a href='${signUp}' class='text-blue-2-500'>kayıt olmanız</a> gerekir."
+        }
     }
-  }
 }

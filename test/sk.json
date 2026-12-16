@@ -1,162 +1,163 @@
 {
-  "buttons": {
-    "copyLink": "Copy Link",
-    "copyText": "Copy Text",
-    "download": "Download",
-    "uploadDocument": "Upload Document",
-    "refresh": "Upload Another File",
-    "learnMore": "Learn more",
-    "saveToDrive": "Save to Drive",
-    "tryItNow": "Try it Now",
-    "pricingInfo": "Pricing information 111111"
-  },
-  "upload": {
-    "processing": "Processing Please Wait...",
-    "coming_soon": "Coming soon",
-    "dran_n_drop": "Drag & drop or click to choose files",
-    "max_file_size": "Max. file size <strong>${file-size-limit}</strong> MB",
-    "privacy": "By clicking on upload button or uploading document you are agreeing with our <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Privacy Policy</a> and <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>Terms of Service</a>",
-    "promo": {
-      "text": "Get more with <strong>Free</strong>, <strong>Basic</strong> or <strong>Professional</strong> subscriptions!"
-    }
-  },
-  "result": {
-    "success_h1": "File uploaded & processed successfully",
-    "success_h2": "Your file has been processed and is ready to download.",
-    "error": "File upload & processing failed",
-    "fileSent": "File has been sent to",
-    "reuploadTitle": "Upload Another File",
-    "reuploadDescription": "Process a new document",
-    "feedbackTitle": "Leave Feedback",
-    "feedbackDescription": "Help us improve our tools",
-    "feedbackThanks": "Thanks for leaving feedback!",
-    "contactUsTitle": "Contact Us",
-    "contactUsDescription": "We're here to help you",
-    "promoTitle": "Join Conholdate Drive Today",
-    "promoText": "Power your work with Conholdate Drive — the all-in-one cloud for storing, editing, and signing documents. Secure, ad-free, and easy to use. Join today and get started for free.",
-    "promoLink": "Join now",
-    "fileSaved": "File has been saved to your storage",
-    "authorize": "Please authorize to your Drive first using this <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
-  },
-  "titles": {
-    "mostPopular": "Most Popular",
-    "topApps": "{%s} Online Apps",
-    "moreApps": "More Apps",
-    "explore": "Explore other apps",
-    "howTo": "How to",
-    "faq": "FAQ",
-    "documentsOnline": "documents online",
-    "apps": "Apps",
-    "online": "Online",
-    "about": "About"
-  },
-  "structuredData": {
-    "videoDesc": "Video tutorial on how to {%a} {%f}",
-    "howToDesc": "{%a} {%f} for free with fast and secure online document {%p}"
-  },
-  "menuLinks": {
-    "overview": "overview",
-    "moreFormats": "more formats",
-    "moreApps": "more apps",
-    "howTo": "how to",
-    "faq": "FAQ"
-  },
-  "promo": {
-    "title": "Try Conholdate Drive",
-    "description": "Start your journey with Conholdate Drive for free and explore a clean, ad-free workspace built with an intuitive UI/UX that makes managing files effortless. Whether you need the essentials with our Free plan, more flexibility with Basic, or the full power of advanced features in Pro, Conholdate Drive grows with your needs—giving you a seamless, distraction-free experience from day one.",
-    "buttonText": "Learn more",
-    "wantMore": "Want more?"
-  },
-  "products": {
-    "translation": {
-      "selectSourceAndDesitinationLangs": "Select source -> destination languages",
-      "selectDestenationLangs": "Select destination language",
-      "pdf": {
-        "experimental": {
-          "title": "Experimental PDF Translation",
-          "description": "For higher-quality PDF translations, this option uses an advanced processing method that better preserves the original document's layout, formatting, and visual appearance. While it may take a bit longer to complete, it usually delivers more accurate and polished results, especially for complex PDFs."
+    "buttons": {
+        "copyLink": "Kopírovať odkaz QA",
+        "copyText": "Kopírovať text",
+        "download": "Stiahnuť",
+        "uploadDocument": "Nahrať dokument",
+        "refresh": "Nahrať ďalší súbor test",
+        "learnMore": "Zistiť viac",
+        "saveToDrive": "Uložiť do Disku test",
+        "tryItNow": "Vyskúšať teraz",
+        "pricingInfo": "Informácie o cene"
+    },
+    "upload": {
+        "processing": "Spracúva sa, prosím čakajte..",
+        "coming_soon": "Už čoskoro",
+        "some_new_property": "Tu bude nová hodnota, všetko hotovo",
+        "dran_n_drop": "Chytať a pustiť alebo kliknite na výber súborov",
+        "max_file_size": "Max. veľkosť súboru <strong>${file-size-limit}</strong> MB",
+        "privacy": "Kliknutím na tlačidlo nahrávania alebo nahratím dokumentu súhlasíte s našimi <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Zásadami ochrany osobných údajov</a> a <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Sledom služby</a>",
+        "promo": {
+            "text": "Získajte viac s <strong>Bezplatnou</strong>, <strong>Základnou</strong> alebo <strong>Profesionálnou</strong> predplatnou!"
         }
-      }
-    }
-  },
-  "dialogs": {
-    "errors": {
-      "file_empty": {
-        "title": "Oops! That file is empty.",
-        "sub_title": "The selected file contains no data (0 bytes).",
-        "text": "Please select a file that contains content and try again."
-      },
-      "file_too_big": {
-        "title": "Oops! That file is too large.",
-        "sub_title": "Your file exceeds the ${file-size-limit} MB upload limit.",
-        "text": "Upgrade your plan to upload and process larger files, enjoy faster performance, advanced AI tools, additional storage and enhanced sharing features."
-      },
-      "daily_operations_limit": {
-        "title": "Daily limit reached.",
-        "sub_title": "You've reached the daily processing limit for your current plan.",
-        "text": "Please try again tomorrow or upgrade your subscription to increase daily limits, unlock faster processing, priority access and extra storage."
-      },
-      "connection_failure": {
-        "title": "Connection to the server was lost.",
-        "sub_title": "Please check your internet connection and try again.",
-        "text": "If the problem continues, please refresh the page and try again later."
-      },
-      "timeout": {
-        "title": "Processing is taking longer than expected.",
-        "sub_title": "Your file could not be processed within the expected time.",
-        "text": "Please wait a few minutes and try again. Large or complex files may require additional processing time."
-      },
-      "file_damaged": {
-        "title": "The file appears to be damaged or corrupted.",
-        "sub_title": "We were unable to read or process the uploaded file.",
-        "text": "Please verify that the file opens correctly on your device and try uploading it again."
-      },
-      "unsupported_format": {
-        "title": "Unsupported file format.",
-        "sub_title": "This file type is currently not supported.",
-        "text": "Please convert the file to a supported format and try again."
-      },
-      "empty_file": {
-        "title": "The uploaded file is empty.",
-        "sub_title": "The selected file does not contain any data.",
-        "text": "Please choose a valid file and try again."
-      },
-      "upload_failed": {
-        "title": "File upload failed.",
-        "sub_title": "We couldn't upload your file.",
-        "text": "Please try again. If the issue continues, check your internet connection or refresh the page."
-      },
-      "processing_failed": {
-        "title": "File processing failed.",
-        "sub_title": "An unexpected error occurred while processing your file.",
-        "text": "Please try again later or upload a different file."
-      },
-      "default": {
-        "title": "Something went wrong while processing your request.",
-        "sub_title": "Our team has been notified and is working to resolve the issue.",
-        "text": "Please try again later."
-      }
     },
-    "share": {
-      "title": "Share",
-      "link": {
-        "title": "Share via link",
-        "text": "Copy link from the input or click on copy to clipboard button",
-        "success": "Link copied to clipboard"
-      },
-      "email": {
-        "title": "Share via email",
-        "text": "Shared link will be sent to specified email",
-        "progress": "Sending email. Please wait...",
-        "success": "Email sent successfully!"
-      }
+    "result": {
+        "success_h1": "Súbor bol úspešne nahraný a spracovaný",
+        "success_h2": "Váš súbor bol spracovaný a je pripravený na stiahnutie. niektorý text tu",
+        "error": "Nahratie a spracovanie súboru zlyhalo",
+        "fileSent": "Súbor bol odoslaný na",
+        "reuploadTitle": "Nahrať ďalší súbor",
+        "reuploadDescription": "Spracovať nový dokument",
+        "feedbackTitle": "Zanechať spätnú väzbu",
+        "feedbackDescription": "Pomôžte nám zlepšiť naše nástroje",
+        "feedbackThanks": "Ďakujeme za odovzdanú spätnú väzbu!",
+        "contactUsTitle": "Kontaktujte nás",
+        "contactUsDescription": "Tu sme, aby sme vám pomohli",
+        "promoTitle": "Pripojte sa k Conholdate Drive už dnes",
+        "promoText": "Zosilnite svoju prácu s Conholdate Drive — všetko v jednom cloude na ukladanie, úpravu a podpisovanie dokumentov. Zabezpečené, bez reklám a ľahko použiteľné. Pripojte sa už dnes a začnite zadarmo.",
+        "promoLink": "Pripojiť teraz",
+        "fileSaved": "Súbor bol uložený do vášho úložiska",
+        "authorize": "Najskôr sa prosím overte vo svojom Drive pomocou tohto <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>odkazu</a>"
     },
-    "save_to_drive": {
-      "title": "Save to Drive",
-      "progress": "Uploading file to Conholdate Drive. Please wait...",
-      "success": "File saved successfully in your Drive account.",
-      "go_to_acc": "Go to your <a href='${url}' class='text-blue-2-500'>account</a>",
-      "sign_up": "To save files in your Drive account you need to <a href='${signIn}' class='text-blue-2-500'>signin</a> or <a href='${signUp}' class='text-blue-2-500'>signup</a> first."
+    "titles": {
+        "mostPopular": "Najpopulárnejšie",
+        "topApps": "Online aplikácie: {%s}",
+        "moreApps": "Ďalšie aplikácie",
+        "explore": "Preskúmať ďalšie aplikácie",
+        "howTo": "Ako na to",
+        "faq": "Často kladené otázky",
+        "documentsOnline": "dokumenty online",
+        "apps": "Aplikácie",
+        "online": "Online",
+        "about": "O nás"
+    },
+    "structuredData": {
+        "videoDesc": "Videonávod, ako {%a} {%f}",
+        "howToDesc": "{%a} {%f} zadarmo s rýchlym a bezpečným online dokumentovým {%p}"
+    },
+    "menuLinks": {
+        "overview": "prehľad",
+        "moreFormats": "ďalšie formáty",
+        "moreApps": "ďalšie aplikácie",
+        "howTo": "ako na to",
+        "faq": "Často kladené otázky"
+    },
+    "promo": {
+        "title": "Vyskúšajte Conholdate Drive",
+        "description": "Začnite svoju cestu s Conholdate Drive zadarmo a objavte prehľadný, bez reklám pracovný priestor s intuitívnym UI/UX, ktorý uľahčuje správu súborov. Ať už potrebujete len základné funkcie vo Free pláne, viac flexibility v Basic alebo všetky pokročilé možnosti v Pro, Conholdate Drive rastie vás — poskytuje vám od prvého dňa plynulé, nerušené používanie.",
+        "buttonText": "Zistite viac",
+        "wantMore": "Chcete viac?"
+    },
+    "products": {
+        "translation": {
+            "selectSourceAndDesitinationLangs": "Vyberte jazyk zdroja -> cieľový jazyk",
+            "selectDestenationLangs": "Vyberte cieľový jazyk",
+            "pdf": {
+                "experimental": {
+                    "title": "Experimentálny preklad PDF",
+                    "description": "Pre kvalitnejšie preklady PDF tento režim využíva pokročilú metódu spracovania, ktorá lepšie zachováva pôvodný vzhľad, formátovanie a vizuálny vzhľad dokumentu. Aj keď môže trvať o niečo dlhšie, zvyčajne poskytuje presnejšie a jemnejšie výsledky, najmä pre zložitejšie PDF dokumenty."
+                }
+            }
+        }
+    },
+    "dialogs": {
+        "errors": {
+            "file_empty": {
+                "title": "Tento súbor je prázdny.",
+                "sub_title": "Vybraný súbor neobsahuje žiadne údaje (0 bajtov).",
+                "text": "Vyberte súbor, ktorý obsahuje obsah, a skúste to znova."
+            },
+            "file_too_big": {
+                "title": "Ups! Tento súbor je príliš veľký.",
+                "sub_title": "Váš súbor prekračuje limit nahrávania ${file-size-limit} MB.",
+                "text": "Prejdite na vyššiu verziu služby, aby ste mohli nahrávať a spracovávať väčšie súbory, využívať vyššiu rýchlosť, pokročilé nástroje AI, doplnkové úložisko a rozšírené funkcie zdieľania."
+            },
+            "daily_operations_limit": {
+                "title": "Denný limit bol dosiahnutý.",
+                "sub_title": "Dosiahli ste denný limit spracovania platný pre vaše aktuálne predplatné.",
+                "text": "Skúste to znova zajtra alebo si rozšírite predplatné, aby ste zvýšili denné limity, získali rýchlejšie spracovanie, prioritu v prístupe a ďalšie úložisko."
+            },
+            "connection_failure": {
+                "title": "Spojenie so serverom bolo prerušené.",
+                "sub_title": "Skontrolujte prosím svoje internetové pripojenie a skúste to znova.",
+                "text": "Ak problém pretrváva, obnovte stránku a skúste to znova neskôr."
+            },
+            "timeout": {
+                "title": "Spracovanie trvá dlhšie, ako očakávame.",
+                "sub_title": "Váš súbor sa nepodarilo spracovať v očakávanom čase.",
+                "text": "Počkajte niekoľko minút a skúste to znova. Veľké alebo zložité súbory môžu vyžadovať dlhšie spracovanie."
+            },
+            "file_damaged": {
+                "title": "Súbor sa javí ako poškodený alebo nespustiteľný.",
+                "sub_title": "Súbor sa nepodarilo prečítať alebo spracovať.",
+                "text": "Overte, či sa súbor na vašom zariadení otvára správne, a skúste ho znova nahrať."
+            },
+            "unsupported_format": {
+                "title": "Nepodporovaný formát súboru.",
+                "sub_title": "Tento typ súboru momentálne nie je podporovaný.",
+                "text": "Prekonvertujte súbor do podporovaného formátu a skúste to znova."
+            },
+            "empty_file": {
+                "title": "Nahraný súbor je prázdny.",
+                "sub_title": "Vybraný súbor neobsahuje žiadne údaje.",
+                "text": "Vyberte platný súbor a skúste to znova."
+            },
+            "upload_failed": {
+                "title": "Nahrávanie súboru zlyhalo.",
+                "sub_title": "Váš súbor sa nepodarilo nahrať.",
+                "text": "Skúste to znova. Ak problém pretrváva, skontrolujte pripojenie k internetu alebo obnovte stránku."
+            },
+            "processing_failed": {
+                "title": "Spracovanie súboru zlyhalo.",
+                "sub_title": "Pri spracovaní vášho súboru sa vyskytla neočakávaná chyba.",
+                "text": "Skúste prosím neskôr alebo nahrajte iný súbor."
+            },
+            "default": {
+                "title": "Pri spracovaní vašej požiadavky sa vyskytla chyba.",
+                "sub_title": "Náš tím bol o tomto informovaný a pracuje na vyriešení problému.",
+                "text": "Skúste prosím neskôr."
+            }
+        },
+        "share": {
+            "title": "Zdieľať",
+            "link": {
+                "title": "Zdieľať cez odkaz",
+                "text": "Skopírujte odkaz zo vstupného poľa alebo kliknite na tlačidlo Kopírovať do schránky",
+                "success": "Odkaz bol skopírovaný do schránky"
+            },
+            "email": {
+                "title": "Zdieľať cez e-mail",
+                "text": "Zdieľaný odkaz bude odoslaný na zadanú e-mailovú adresu",
+                "progress": "Odosielanie e-mailu. Čakajte prosím...",
+                "success": "E-mail bol úspešne odoslaný!"
+            }
+        },
+        "save_to_drive": {
+            "title": "Uložiť do služby Drive",
+            "progress": "Nahrávanie súboru do služby Conholdate Drive. Čakajte prosím...",
+            "success": "Súbor bol úspešne uložený do vášho účtu v službe Drive.",
+            "go_to_acc": "Prejdite na svoj <a href='${url}' class='text-blue-2-500'>účet</a>",
+            "sign_up": "Ak chcete ukladať súbory do svojho účtu v službe Drive, musíte sa najskôr <a href='${signIn}' class='text-blue-2-500'>prihlásiť</a> alebo <a href='${signUp}' class='text-blue-2-500'>zaregistrovať</a>."
+        }
     }
-  }
 }

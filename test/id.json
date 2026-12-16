@@ -1,162 +1,163 @@
 {
-  "buttons": {
-    "copyLink": "Copy Link",
-    "copyText": "Copy Text",
-    "download": "Download",
-    "uploadDocument": "Upload Document",
-    "refresh": "Upload Another File",
-    "learnMore": "Learn more",
-    "saveToDrive": "Save to Drive",
-    "tryItNow": "Try it Now",
-    "pricingInfo": "Pricing information 111111"
-  },
-  "upload": {
-    "processing": "Processing Please Wait...",
-    "coming_soon": "Coming soon",
-    "dran_n_drop": "Drag & drop or click to choose files",
-    "max_file_size": "Max. file size <strong>${file-size-limit}</strong> MB",
-    "privacy": "By clicking on upload button or uploading document you are agreeing with our <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Privacy Policy</a> and <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>Terms of Service</a>",
-    "promo": {
-      "text": "Get more with <strong>Free</strong>, <strong>Basic</strong> or <strong>Professional</strong> subscriptions!"
-    }
-  },
-  "result": {
-    "success_h1": "File uploaded & processed successfully",
-    "success_h2": "Your file has been processed and is ready to download.",
-    "error": "File upload & processing failed",
-    "fileSent": "File has been sent to",
-    "reuploadTitle": "Upload Another File",
-    "reuploadDescription": "Process a new document",
-    "feedbackTitle": "Leave Feedback",
-    "feedbackDescription": "Help us improve our tools",
-    "feedbackThanks": "Thanks for leaving feedback!",
-    "contactUsTitle": "Contact Us",
-    "contactUsDescription": "We're here to help you",
-    "promoTitle": "Join Conholdate Drive Today",
-    "promoText": "Power your work with Conholdate Drive — the all-in-one cloud for storing, editing, and signing documents. Secure, ad-free, and easy to use. Join today and get started for free.",
-    "promoLink": "Join now",
-    "fileSaved": "File has been saved to your storage",
-    "authorize": "Please authorize to your Drive first using this <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
-  },
-  "titles": {
-    "mostPopular": "Most Popular",
-    "topApps": "{%s} Online Apps",
-    "moreApps": "More Apps",
-    "explore": "Explore other apps",
-    "howTo": "How to",
-    "faq": "FAQ",
-    "documentsOnline": "documents online",
-    "apps": "Apps",
-    "online": "Online",
-    "about": "About"
-  },
-  "structuredData": {
-    "videoDesc": "Video tutorial on how to {%a} {%f}",
-    "howToDesc": "{%a} {%f} for free with fast and secure online document {%p}"
-  },
-  "menuLinks": {
-    "overview": "overview",
-    "moreFormats": "more formats",
-    "moreApps": "more apps",
-    "howTo": "how to",
-    "faq": "FAQ"
-  },
-  "promo": {
-    "title": "Try Conholdate Drive",
-    "description": "Start your journey with Conholdate Drive for free and explore a clean, ad-free workspace built with an intuitive UI/UX that makes managing files effortless. Whether you need the essentials with our Free plan, more flexibility with Basic, or the full power of advanced features in Pro, Conholdate Drive grows with your needs—giving you a seamless, distraction-free experience from day one.",
-    "buttonText": "Learn more",
-    "wantMore": "Want more?"
-  },
-  "products": {
-    "translation": {
-      "selectSourceAndDesitinationLangs": "Select source -> destination languages",
-      "selectDestenationLangs": "Select destination language",
-      "pdf": {
-        "experimental": {
-          "title": "Experimental PDF Translation",
-          "description": "For higher-quality PDF translations, this option uses an advanced processing method that better preserves the original document's layout, formatting, and visual appearance. While it may take a bit longer to complete, it usually delivers more accurate and polished results, especially for complex PDFs."
+    "buttons": {
+        "copyLink": "Salin Tautan QA",
+        "copyText": "Salin Teks",
+        "download": "Unduh",
+        "uploadDocument": "Unggah Dokumen",
+        "refresh": "Unggah File Lain test",
+        "learnMore": "Pelajari selengkapnya",
+        "saveToDrive": "Simpan ke Drive test",
+        "tryItNow": "Coba Sekarang",
+        "pricingInfo": "Informasi harga"
+    },
+    "upload": {
+        "processing": "Memproses, harap tunggu..",
+        "coming_soon": "Segera hadir",
+        "some_new_property": "Nilai baru akan muncul di sini, selesai",
+        "dran_n_drop": "Seret & lepas atau klik untuk memilih file",
+        "max_file_size": "Ukuran file maks. <strong>${file-size-limit}</strong> MB",
+        "privacy": "Dengan mengklik tombol unggah atau mengunggah dokumen, Anda menyetujui <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Kebijakan Privasi</a> dan <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>Ketentuan Layanan</a> kami",
+        "promo": {
+            "text": "Dapatkan lebih banyak dengan langganan <strong>Gratis</strong>, <strong>Dasar</strong>, atau <strong>Profesional</strong>!"
         }
-      }
-    }
-  },
-  "dialogs": {
-    "errors": {
-      "file_empty": {
-        "title": "Oops! That file is empty.",
-        "sub_title": "The selected file contains no data (0 bytes).",
-        "text": "Please select a file that contains content and try again."
-      },
-      "file_too_big": {
-        "title": "Oops! That file is too large.",
-        "sub_title": "Your file exceeds the ${file-size-limit} MB upload limit.",
-        "text": "Upgrade your plan to upload and process larger files, enjoy faster performance, advanced AI tools, additional storage and enhanced sharing features."
-      },
-      "daily_operations_limit": {
-        "title": "Daily limit reached.",
-        "sub_title": "You've reached the daily processing limit for your current plan.",
-        "text": "Please try again tomorrow or upgrade your subscription to increase daily limits, unlock faster processing, priority access and extra storage."
-      },
-      "connection_failure": {
-        "title": "Connection to the server was lost.",
-        "sub_title": "Please check your internet connection and try again.",
-        "text": "If the problem continues, please refresh the page and try again later."
-      },
-      "timeout": {
-        "title": "Processing is taking longer than expected.",
-        "sub_title": "Your file could not be processed within the expected time.",
-        "text": "Please wait a few minutes and try again. Large or complex files may require additional processing time."
-      },
-      "file_damaged": {
-        "title": "The file appears to be damaged or corrupted.",
-        "sub_title": "We were unable to read or process the uploaded file.",
-        "text": "Please verify that the file opens correctly on your device and try uploading it again."
-      },
-      "unsupported_format": {
-        "title": "Unsupported file format.",
-        "sub_title": "This file type is currently not supported.",
-        "text": "Please convert the file to a supported format and try again."
-      },
-      "empty_file": {
-        "title": "The uploaded file is empty.",
-        "sub_title": "The selected file does not contain any data.",
-        "text": "Please choose a valid file and try again."
-      },
-      "upload_failed": {
-        "title": "File upload failed.",
-        "sub_title": "We couldn't upload your file.",
-        "text": "Please try again. If the issue continues, check your internet connection or refresh the page."
-      },
-      "processing_failed": {
-        "title": "File processing failed.",
-        "sub_title": "An unexpected error occurred while processing your file.",
-        "text": "Please try again later or upload a different file."
-      },
-      "default": {
-        "title": "Something went wrong while processing your request.",
-        "sub_title": "Our team has been notified and is working to resolve the issue.",
-        "text": "Please try again later."
-      }
     },
-    "share": {
-      "title": "Share",
-      "link": {
-        "title": "Share via link",
-        "text": "Copy link from the input or click on copy to clipboard button",
-        "success": "Link copied to clipboard"
-      },
-      "email": {
-        "title": "Share via email",
-        "text": "Shared link will be sent to specified email",
-        "progress": "Sending email. Please wait...",
-        "success": "Email sent successfully!"
-      }
+    "result": {
+        "success_h1": "File berhasil diunggah dan diproses",
+        "success_h2": "File Anda telah diproses dan siap diunduh. some text here",
+        "error": "Unggah dan pemrosesan file gagal",
+        "fileSent": "File telah dikirim ke",
+        "reuploadTitle": "Unggah File Lain",
+        "reuploadDescription": "Proses dokumen baru",
+        "feedbackTitle": "Berikan Umpan Balik",
+        "feedbackDescription": "Bantu kami meningkatkan alat kami",
+        "feedbackThanks": "Terima kasih telah memberikan umpan balik!",
+        "contactUsTitle": "Hubungi Kami",
+        "contactUsDescription": "Kami siap membantu Anda",
+        "promoTitle": "Gabung Conholdate Drive Hari Ini",
+        "promoText": "Tingkatkan produktivitas kerja Anda dengan Conholdate Drive — solusi cloud serbaguna untuk menyimpan, mengedit, dan menandatangani dokumen. Aman, bebas iklan, dan mudah digunakan. Gabunglah hari ini dan mulailah secara gratis.",
+        "promoLink": "Gabung sekarang",
+        "fileSaved": "Berkas telah disimpan ke penyimpanan Anda",
+        "authorize": "Harap otorisasi ke Drive Anda terlebih dahulu menggunakan <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>tautan</a> ini"
     },
-    "save_to_drive": {
-      "title": "Save to Drive",
-      "progress": "Uploading file to Conholdate Drive. Please wait...",
-      "success": "File saved successfully in your Drive account.",
-      "go_to_acc": "Go to your <a href='${url}' class='text-blue-2-500'>account</a>",
-      "sign_up": "To save files in your Drive account you need to <a href='${signIn}' class='text-blue-2-500'>signin</a> or <a href='${signUp}' class='text-blue-2-500'>signup</a> first."
+    "titles": {
+        "mostPopular": "Paling Populer",
+        "topApps": "Aplikasi Online {%s}",
+        "moreApps": "Aplikasi Lainnya",
+        "explore": "Jelajahi aplikasi lainnya",
+        "howTo": "Cara Memulai",
+        "faq": "FAQ",
+        "documentsOnline": "dokumen daring",
+        "apps": "Aplikasi",
+        "online": "Daring",
+        "about": "Tentang"
+    },
+    "structuredData": {
+        "videoDesc": "Tutorial video cara {%a} {%f}",
+        "howToDesc": "{%a} {%f} secara gratis dengan dokumen daring {%p} yang cepat dan aman"
+    },
+    "menuLinks": {
+        "overview": "ringkasan",
+        "moreFormats": "format lainnya",
+        "moreApps": "aplikasi lainnya",
+        "howTo": "cara memulai",
+        "faq": "FAQ"
+    },
+    "promo": {
+        "title": "Coba Conholdate Drive",
+        "description": "Mulai perjalanan Anda dengan Conholdate Drive secara gratis dan jelajahi ruang kerja yang bersih dan bebas iklan, dibangun dengan antarmuka pengguna yang intuitif (UI/UX) sehingga mengelola file menjadi mudah. Baik Anda membutuhkan fitur dasar pada paket Gratis, fleksibilitas lebih besar pada paket Basic, atau kekuatan penuh fitur canggih pada paket Pro, Conholdate Drive tumbuh bersama kebutuhan Anda—memberikan pengalaman mulus dan bebas gangguan sejak hari pertama.",
+        "buttonText": "Pelajari lebih lanjut",
+        "wantMore": "Butuh lebih banyak?"
+    },
+    "products": {
+        "translation": {
+            "selectSourceAndDesitinationLangs": "Pilih bahasa sumber -> bahasa tujuan",
+            "selectDestenationLangs": "Pilih bahasa tujuan",
+            "pdf": {
+                "experimental": {
+                    "title": "Terjemahan PDF Eksperimental",
+                    "description": "Untuk hasil terjemahan PDF berkualitas lebih tinggi, opsi ini menggunakan metode pemrosesan canggih yang lebih baik dalam melestarikan tata letak, format, dan tampilan visual dokumen asli. Meskipun mungkin membutuhkan waktu sedikit lebih lama untuk menyelesaikannya, umumnya menghasilkan teks yang lebih akurat dan halus, terutama untuk PDF yang kompleks."
+                }
+            }
+        }
+    },
+    "dialogs": {
+        "errors": {
+            "file_empty": {
+                "title": "File tersebut kosong.",
+                "sub_title": "File yang dipilih tidak berisi data (0 byte).",
+                "text": "Silakan pilih file yang berisi konten dan coba lagi."
+            },
+            "file_too_big": {
+                "title": "Ups! File tersebut terlalu besar.",
+                "sub_title": "Ukuran file Anda melebihi batas unggah ${file-size-limit} MB.",
+                "text": "Tingkatkan paket Anda untuk mengunggah dan memproses file yang lebih besar, menikmati kinerja lebih cepat, alat AI canggih, penyimpanan tambahan, dan fitur berbagi yang ditingkatkan."
+            },
+            "daily_operations_limit": {
+                "title": "Batas harian tercapai.",
+                "sub_title": "Anda telah mencapai batas pemrosesan harian untuk paket saat ini.",
+                "text": "Silakan coba lagi besok atau tingkatkan langganan Anda untuk menambah batas harian, membuka akses pemrosesan lebih cepat, prioritas masuk, dan penyimpanan tambahan."
+            },
+            "connection_failure": {
+                "title": "Koneksi ke server terputus.",
+                "sub_title": "Harap periksa koneksi internet Anda dan coba lagi.",
+                "text": "Jika masalah berlanjut, harap segarkan halaman dan coba lagi nanti."
+            },
+            "timeout": {
+                "title": "Pemrosesan berlangsung lebih lama dari yang diharapkan.",
+                "sub_title": "File Anda tidak dapat diproses dalam waktu yang telah ditentukan.",
+                "text": "Harap tunggu beberapa menit dan coba lagi. File besar atau kompleks mungkin memerlukan waktu pemrosesan tambahan."
+            },
+            "file_damaged": {
+                "title": "File tampak rusak atau terkorupsi.",
+                "sub_title": "Kami tidak dapat membaca atau memproses file yang diunggah.",
+                "text": "Harap verifikasi bahwa file dapat dibuka dengan benar di perangkat Anda dan coba unggah lagi."
+            },
+            "unsupported_format": {
+                "title": "Format file tidak didukung.",
+                "sub_title": "Jenis file ini saat ini tidak didukung.",
+                "text": "Harap ubah file ke format yang didukung dan coba lagi."
+            },
+            "empty_file": {
+                "title": "File yang diunggah kosong.",
+                "sub_title": "File yang dipilih tidak berisi data apa pun.",
+                "text": "Harap pilih file yang valid dan coba lagi."
+            },
+            "upload_failed": {
+                "title": "Gagal mengunggah file.",
+                "sub_title": "Kami tidak dapat mengunggah file Anda.",
+                "text": "Harap coba lagi. Jika masalah berlanjut, periksa koneksi internet Anda atau muat ulang halaman."
+            },
+            "processing_failed": {
+                "title": "Pemrosesan file gagal.",
+                "sub_title": "Terjadi kesalahan tak terduga saat memproses file Anda.",
+                "text": "Silakan coba lagi nanti atau unggah file lain."
+            },
+            "default": {
+                "title": "Terjadi kesalahan saat memproses permintaan Anda.",
+                "sub_title": "Tim kami telah diberi tahu dan sedang bekerja untuk menyelesaikan masalah ini.",
+                "text": "Silakan coba lagi nanti."
+            }
+        },
+        "share": {
+            "title": "Bagikan",
+            "link": {
+                "title": "Bagikan melalui tautan",
+                "text": "Salin tautan dari kolom input atau klik tombol salin ke papan klip",
+                "success": "Tautan disalin ke papan klip"
+            },
+            "email": {
+                "title": "Bagikan melalui email",
+                "text": "Tautan berbagi akan dikirim ke alamat email yang ditentukan",
+                "progress": "Mengirim email. Mohon tunggu...",
+                "success": "Email berhasil dikirim!"
+            }
+        },
+        "save_to_drive": {
+            "title": "Simpan ke Drive",
+            "progress": "Mengunggah file ke Conholdate Drive. Mohon tunggu...",
+            "success": "File berhasil disimpan di akun Drive Anda.",
+            "go_to_acc": "Buka <a href='${url}' class='text-blue-2-500'>akun</a> Anda",
+            "sign_up": "Untuk menyimpan file di akun Drive Anda, Anda harus <a href='${signIn}' class='text-blue-2-500'>masuk</a> atau <a href='${signUp}' class='text-blue-2-500'>pendaftaran</a> terlebih dahulu."
+        }
     }
-  }
 }
