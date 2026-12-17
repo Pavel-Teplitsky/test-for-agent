@@ -1,7 +1,7 @@
 {
     "buttons" : {
         "copyLink" : "QA Copy Link",
-        "copyText" : "Copy Text",
+        "copyText" : "Copy Text test",
         "download" : "Download",       
         "uploadDocument" : "Upload Document",
         "refresh" : "Upload Another File test",
