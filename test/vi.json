@@ -1,50 +1,50 @@
 {
     "buttons": {
         "copyLink": "Sao chép liên kết QA",
-        "copyText": "Sao chép văn bản",
+        "copyText": "Sao chép văn bản test",
         "download": "Tải xuống",
         "uploadDocument": "Tải lên tài liệu",
-        "refresh": "Tải lên tệp khác — Kiểm tra",
+        "refresh": "Tải lên tệp khác test",
         "learnMore": "Tìm hiểu thêm",
-        "saveToDrive": "Lưu vào Drive — Kiểm tra",
+        "saveToDrive": "Lưu vào Drive test",
         "tryItNow": "Thử ngay",
-        "pricingInfo": "Thông tin giá"
+        "pricingInfo": "Thông tin giá cả"
     },
     "upload": {
-        "processing": "Đang xử lý — Vui lòng đợi...",
+        "processing": "Đang xử lý. Vui lòng đợi..",
         "coming_soon": "Sắp ra mắt",
-        "some_new_property": "Giá trị mới sẽ xuất hiện ở đây — Tất cả đã hoàn tất",
+        "some_new_property": "Giá trị mới sẽ xuất hiện ở đây, tất cả đã hoàn tất",
         "dran_n_drop": "Kéo & thả hoặc nhấp để chọn tệp",
         "max_file_size": "Kích thước tệp tối đa <strong>${file-size-limit}</strong> MB",
-        "privacy": "Bằng cách nhấp vào nút tải lên hoặc tải lên tài liệu, bạn đồng ý với <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Chính sách Quyền riêng tư</a> và <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Điều khoản Dịch vụ</a> của chúng tôi",
+        "privacy": "Bằng cách nhấp vào nút tải lên hoặc tải tài liệu lên, bạn đồng ý với <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Chính sách Quyền riêng tư</a> và <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Điều khoản Dịch vụ</a> của chúng tôi",
         "promo": {
-            "text": "Nhận thêm tiện ích với gói đăng ký <strong>Miễn phí</strong>, <strong>Cơ bản</strong> hoặc <strong>Chuyên nghiệp</strong>!"
+            "text": "Nhận thêm nhiều tính năng với các gói đăng ký <strong>Miễn phí</strong>, <strong>Cơ bản</strong> hoặc <strong>Chuyên nghiệp</strong>!"
         }
     },
     "result": {
         "success_h1": "Tải lên và xử lý tệp thành công",
         "success_h2": "Tệp của bạn đã được xử lý và sẵn sàng để tải về. một số văn bản ở đây",
-        "error": "Tải lên và xử lý tệp không thành công",
-        "fileSent": "Tệp đã được gửi tới",
-        "reuploadTitle": "Tải lên Tệp Khác",
-        "reuploadDescription": "Xử lý một tài liệu mới",
-        "feedbackTitle": "Để lại Phản hồi",
+        "error": "Tải lên và xử lý tệp thất bại",
+        "fileSent": "Tệp đã được gửi đến",
+        "reuploadTitle": "Tải lên tệp khác",
+        "reuploadDescription": "Xử lý tài liệu mới",
+        "feedbackTitle": "Để lại phản hồi",
         "feedbackDescription": "Giúp chúng tôi cải thiện các công cụ của chúng tôi",
         "feedbackThanks": "Cảm ơn bạn đã gửi phản hồi!",
         "contactUsTitle": "Liên hệ với chúng tôi",
-        "contactUsDescription": "Chúng tôi luôn sẵn sàng hỗ trợ bạn",
+        "contactUsDescription": "Chúng tôi sẵn sàng hỗ trợ bạn",
         "promoTitle": "Đăng ký Conholdate Drive ngay hôm nay",
-        "promoText": "Tăng năng suất công việc với Conholdate Drive — nền tảng đám mây tất cả trong một để lưu trữ, chỉnh sửa và ký tài liệu. Bảo mật, không quảng cáo và dễ sử dụng. Đăng ký ngay hôm nay để bắt đầu miễn phí.",
+        "promoText": "Tăng hiệu suất công việc cùng Conholdate Drive — nền tảng đám mây toàn diện để lưu trữ, chỉnh sửa và ký tài liệu. Bảo mật, không quảng cáo và dễ sử dụng. Đăng ký ngay hôm nay để bắt đầu miễn phí.",
         "promoLink": "Đăng ký ngay",
-        "fileSaved": "Tệp đã được lưu vào kho lưu trữ của bạn",
-        "authorize": "Vui lòng xác thực vào Drive của bạn trước bằng <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>liên kết</a> này"
+        "fileSaved": "Tập tin đã được lưu vào kho lưu trữ của bạn",
+        "authorize": "Vui lòng đăng nhập vào Drive của bạn trước bằng <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>liên kết này</a>"
     },
     "titles": {
         "mostPopular": "Phổ biến nhất",
         "topApps": "Ứng dụng trực tuyến {%s}",
         "moreApps": "Ứng dụng khác",
         "explore": "Khám phá các ứng dụng khác",
-        "howTo": "Cách làm",
+        "howTo": "Hướng dẫn",
         "faq": "Câu hỏi thường gặp",
         "documentsOnline": "tài liệu trực tuyến",
         "apps": "Ứng dụng",
@@ -53,20 +53,20 @@
     },
     "structuredData": {
         "videoDesc": "Hướng dẫn bằng video về cách {%a} {%f}",
-        "howToDesc": "{%a} {%f} miễn phí với dịch vụ {%p} tài liệu trực tuyến nhanh chóng và bảo mật"
+        "howToDesc": "{%a} {%f} miễn phí với tài liệu trực tuyến {%p} nhanh chóng và bảo mật"
     },
     "menuLinks": {
         "overview": "tổng quan",
-        "moreFormats": "nhiều định dạng hơn",
-        "moreApps": "nhiều ứng dụng hơn",
-        "howTo": "cách làm",
+        "moreFormats": "định dạng khác",
+        "moreApps": "ứng dụng khác",
+        "howTo": "hướng dẫn",
         "faq": "Câu hỏi thường gặp"
     },
     "promo": {
-        "title": "Thử dùng Conholdate Drive",
-        "description": "Bắt đầu hành trình cùng Conholdate Drive miễn phí và khám phá không gian làm việc sạch sẽ, không quảng cáo, được thiết kế với giao diện người dùng (UI/UX) trực quan, giúp quản lý tệp tin trở nên dễ dàng. Dù bạn chỉ cần các tính năng cơ bản trong gói Miễn phí, cần linh hoạt hơn với gói Cơ bản, hay muốn tận dụng đầy đủ sức mạnh của các tính năng nâng cao trong gói Pro, Conholdate Drive luôn đồng hành cùng bạn — mang đến trải nghiệm liền mạch, không xao nhãng ngay từ ngày đầu tiên.",
+        "title": "Dùng thử Conholdate Drive",
+        "description": "Bắt đầu hành trình của bạn với Conholdate Drive miễn phí và khám phá không gian làm việc gọn gàng, không quảng cáo, được thiết kế với giao diện người dùng (UI) và trải nghiệm người dùng (UX) trực quan, giúp quản lý tệp tin trở nên dễ dàng. Dù bạn cần các tính năng cốt lõi từ gói Miễn phí, sự linh hoạt hơn từ gói Cơ bản, hay toàn bộ tính năng nâng cao từ gói Pro, Conholdate Drive luôn phát triển cùng nhu cầu của bạn—mang đến trải nghiệm liền mạch, không xao nhãng ngay từ ngày đầu tiên.",
         "buttonText": "Tìm hiểu thêm",
-        "wantMore": "Muốn thêm tính năng?"
+        "wantMore": "Muốn thêm?"
     },
     "products": {
         "translation": {
@@ -75,7 +75,7 @@
             "pdf": {
                 "experimental": {
                     "title": "Dịch PDF thử nghiệm",
-                    "description": "Để đạt chất lượng dịch PDF cao hơn, tùy chọn này sử dụng phương pháp xử lý nâng cao, giúp bảo toàn tốt hơn bố cục, định dạng và hình ảnh của tài liệu gốc. Mặc dù thời gian xử lý có thể lâu hơn một chút, nhưng kết quả thường chính xác và chuyên nghiệp hơn, đặc biệt hiệu quả với các PDF phức tạp."
+                    "description": "Để có chất lượng dịch PDF cao hơn, tùy chọn này sử dụng phương pháp xử lý nâng cao, giúp bảo toàn tốt hơn bố cục, định dạng và giao diện trực quan của tài liệu gốc. Mặc dù có thể mất thời gian xử lý lâu hơn một chút, phương pháp này thường mang lại kết quả chính xác và tinh tế hơn, đặc biệt đối với các PDF phức tạp."
                 }
             }
         }
@@ -83,38 +83,38 @@
     "dialogs": {
         "errors": {
             "file_empty": {
-                "title": "Tệp này trống.",
-                "sub_title": "Tệp đã chọn không chứa dữ liệu (0 byte).",
+                "title": "Tệp đó trống.",
+                "sub_title": "Tệp đã chọn không chứa dữ liệu nào (0 byte).",
                 "text": "Vui lòng chọn tệp có nội dung và thử lại."
             },
             "file_too_big": {
-                "title": "Rất tiếc! Tệp này quá lớn.",
+                "title": "Ồ! Tệp này quá lớn.",
                 "sub_title": "Tệp của bạn vượt quá giới hạn tải lên ${file-size-limit} MB.",
-                "text": "Nâng cấp gói của bạn để tải lên và xử lý các tệp lớn hơn, tận hưởng hiệu suất nhanh hơn, các công cụ AI tiên tiến, dung lượng lưu trữ bổ sung và các tính năng chia sẻ nâng cao."
+                "text": "Nâng cấp gói của bạn để tải lên và xử lý các tệp lớn hơn, tận hưởng hiệu suất nhanh hơn, các công cụ AI nâng cao, dung lượng lưu trữ bổ sung và các tính năng chia sẻ được tăng cường."
             },
             "daily_operations_limit": {
                 "title": "Đã đạt giới hạn hàng ngày.",
-                "sub_title": "Bạn đã đạt giới hạn xử lý hàng ngày của gói hiện tại.",
+                "sub_title": "Bạn đã đạt giới hạn xử lý hàng ngày cho gói hiện tại của mình.",
                 "text": "Vui lòng thử lại vào ngày mai hoặc nâng cấp gói đăng ký để tăng giới hạn hàng ngày, mở khóa xử lý nhanh hơn, quyền truy cập ưu tiên và dung lượng lưu trữ bổ sung."
             },
             "connection_failure": {
-                "title": "Đã mất kết nối với máy chủ.",
+                "title": "Kết nối với máy chủ đã bị mất.",
                 "sub_title": "Vui lòng kiểm tra kết nối internet của bạn và thử lại.",
                 "text": "Nếu sự cố vẫn tiếp diễn, vui lòng làm mới trang và thử lại sau."
             },
             "timeout": {
                 "title": "Quá trình xử lý kéo dài lâu hơn dự kiến.",
                 "sub_title": "Tệp của bạn không thể được xử lý trong thời gian dự kiến.",
-                "text": "Vui lòng chờ vài phút và thử lại. Các tệp lớn hoặc phức tạp có thể cần thêm thời gian xử lý."
+                "text": "Vui lòng đợi vài phút và thử lại. Các tệp lớn hoặc phức tạp có thể cần thêm thời gian xử lý."
             },
             "file_damaged": {
-                "title": "Tệp này có vẻ bị hỏng hoặc tổn thương.",
+                "title": "Tệp này có vẻ bị hỏng hoặc bị lỗi.",
                 "sub_title": "Chúng tôi không thể đọc hoặc xử lý tệp đã tải lên.",
                 "text": "Vui lòng xác minh rằng tệp mở đúng trên thiết bị của bạn và thử tải lên lại."
             },
             "unsupported_format": {
                 "title": "Định dạng tệp không được hỗ trợ.",
-                "sub_title": "Loại tệp này hiện chưa được hỗ trợ.",
+                "sub_title": "Loại tệp này hiện không được hỗ trợ.",
                 "text": "Vui lòng chuyển đổi tệp sang định dạng được hỗ trợ và thử lại."
             },
             "empty_file": {
@@ -125,15 +125,15 @@
             "upload_failed": {
                 "title": "Tải tệp lên thất bại.",
                 "sub_title": "Chúng tôi không thể tải tệp của bạn lên.",
-                "text": "Vui lòng thử lại. Nếu sự cố vẫn tiếp diễn, hãy kiểm tra kết nối internet hoặc làm mới trang."
+                "text": "Vui lòng thử lại. Nếu vấn đề vẫn tiếp diễn, hãy kiểm tra kết nối internet hoặc làm mới trang."
             },
             "processing_failed": {
-                "title": "Xử lý tập tin thất bại.",
-                "sub_title": "Đã xảy ra lỗi không mong muốn trong quá trình xử lý tập tin của bạn.",
-                "text": "Vui lòng thử lại sau hoặc tải lên một tập tin khác."
+                "title": "Xử lý tệp không thành công.",
+                "sub_title": "Một lỗi không mong muốn đã xảy ra khi đang xử lý tệp của bạn.",
+                "text": "Vui lòng thử lại sau hoặc tải lên một tệp khác."
             },
             "default": {
-                "title": "Đã xảy ra sự cố khi xử lý yêu cầu của bạn.",
+                "title": "Đã xảy ra sự cố khi đang xử lý yêu cầu của bạn.",
                 "sub_title": "Đội ngũ của chúng tôi đã được thông báo và đang nỗ lực khắc phục sự cố.",
                 "text": "Vui lòng thử lại sau."
             }
@@ -147,7 +147,7 @@
             },
             "email": {
                 "title": "Chia sẻ qua email",
-                "text": "Liên kết chia sẻ sẽ được gửi đến địa chỉ email đã chỉ định",
+                "text": "Liên kết đã chia sẻ sẽ được gửi tới địa chỉ email được chỉ định",
                 "progress": "Đang gửi email. Vui lòng chờ...",
                 "success": "Email đã được gửi thành công!"
             }
@@ -157,7 +157,7 @@
             "progress": "Đang tải tệp lên Conholdate Drive. Vui lòng chờ...",
             "success": "Tệp đã được lưu thành công vào tài khoản Drive của bạn.",
             "go_to_acc": "Đến <a href='${url}' class='text-blue-2-500'>tài khoản</a> của bạn",
-            "sign_up": "Để lưu tệp vào tài khoản Drive của bạn, bạn cần <a href='${signIn}' class='text-blue-2-500'>đăng nhập</a> hoặc <a href='${signUp}' class='text-blue-2-500'>đăng ký</a> trước."
+            "sign_up": "Để lưu tệp vào tài khoản Drive của bạn, trước tiên bạn cần <a href='${signIn}' class='text-blue-2-500'>đăng nhập</a> hoặc <a href='${signUp}' class='text-blue-2-500'>đăng ký</a>."
         }
     }
 }

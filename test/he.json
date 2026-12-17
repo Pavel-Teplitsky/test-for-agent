@@ -1,81 +1,81 @@
 {
     "buttons": {
-        "copyLink": "העתק קישור",
-        "copyText": "העתק טקסט",
+        "copyLink": "העתק קישור QA",
+        "copyText": "העתק טקסט בדיקה",
         "download": "הורדה",
         "uploadDocument": "העלאת מסמך",
-        "refresh": "העלה קובץ נוסף test",
-        "learnMore": "מידע נוסף",
-        "saveToDrive": "שמור ב-Drive test",
-        "tryItNow": "נסו עכשיו",
-        "pricingInfo": "פרטי מחירים"
+        "refresh": "העלאת קובץ נוסף בדיקה",
+        "learnMore": "למד עוד",
+        "saveToDrive": "שמירה ב-Drive בדיקה",
+        "tryItNow": "נסה עכשיו",
+        "pricingInfo": "מידע על תמחור"
     },
     "upload": {
-        "processing": "מעבד, אנא חכו..",
+        "processing": "בобработה, נא להמתין...",
         "coming_soon": "בקרוב",
-        "some_new_property": "ערך חדש יופיע כאן — הסתיים",
+        "some_new_property": "ערך חדש יופיע כאן",
         "dran_n_drop": "גרור ושחרר או לחץ כדי לבחור קבצים",
-        "max_file_size": "גודל קובץ מרבי <strong>${file-size-limit}</strong> מ\"ב",
-        "privacy": "בלחיצה על כפתור העלאה או העלת מסמך, אתה מסכים ל<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>מדיניות הפרטיות</a> ול<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>תנאי השירות</a> שלנו",
+        "max_file_size": "גודל קובץ מקסימלי: <strong>${file-size-limit}</strong> MB",
+        "privacy": "על ידי לחיצה על כפתור ההעלאה או העלאה של מסמך, אתה מסכים ל<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>מדיניות הפרטיות</a> ול<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>תנאי השירות</a> שלנו",
         "promo": {
-            "text": "קבל עוד עם מינויים <strong>חינמי</strong>, <strong>בסיסי</strong> או <strong>מקצועי</strong>!"
+            "text": "קבל עוד עם מינויים של <strong>חינם</strong>, <strong>בסיסי</strong> או <strong>מקצועי</strong>!"
         }
     },
     "result": {
-        "success_h1": "הקובץ הועלה ועומד בהצלחה",
-        "success_h2": "הקובץ שלך עבר עיבוד ומכין להורדה. טקסט כלשהו כאן",
+        "success_h1": "הקובץ נשלח ותהליך עיבודו הושלם בהצלחה",
+        "success_h2": "הקובץ שלך עובד והינו מוכן להורדה. טקסט כלשהו כאן",
         "error": "העלאה ועיבוד הקובץ נכשלו",
-        "fileSent": "הקובץ נשלח ל",
+        "fileSent": "הקובץ נשלח אל",
         "reuploadTitle": "העלה קובץ נוסף",
-        "reuploadDescription": "עבד מסמך חדש",
+        "reuploadDescription": "עיבוד מסמך חדש",
         "feedbackTitle": "השאר משוב",
-        "feedbackDescription": "עזור לנו לשפר את כלים שלנו",
-        "feedbackThanks": "תודה על שליחת המשוב!",
-        "contactUsTitle": "יצרו קשר איתנו",
-        "contactUsDescription": "נוכל לעזור לכם",
-        "promoTitle": "הצטרפו ל-Conholdate Drive היום",
-        "promoText": "העניקו כוח לעבודתכם עם Conholdate Drive — פתרונות ענן אינטגרליים לכל צורכי העבודה: אחסון, עריכה וחתימה על מסמכים. מאובטח, ללא פרסומות, וקל לשימוש. הצטרפו היום והתחילו בחינם.",
-        "promoLink": "הצטרפו עכשיו",
-        "fileSaved": "הקובץ נשמר באחסון שלכם",
-        "authorize": "נא לאשרתח ל-Drive שלכם קודם باستخدام <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>קישור</a> זה"
+        "feedbackDescription": "עזור לנו לשפר את הכלים שלנו",
+        "feedbackThanks": "תודה על השוב!",
+        "contactUsTitle": "יצירת קשר",
+        "contactUsDescription": "אנו כאן כדי לסייע לך",
+        "promoTitle": "הצטרף الآن אל Conholdate Drive",
+        "promoText": "העמד את העבודה שלך תחת החזקה של Conholdate Drive — המפלט הענן האוניברסלי לאחסון, עריכה וחתימה על מסמכים. מאובטח, ללא פרסומות וקל לשימוש. הירשם היום ותתחיל бесплатно.",
+        "promoLink": "הצטרף עכשיו",
+        "fileSaved": "הקובץ נשמר באחסון שלך",
+        "authorize": "אנא הסכמת תחילה ל-Conholdate Drive שלך באמצעות <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>ה קישור</a>"
     },
     "titles": {
         "mostPopular": "הכי פופולרי",
-        "topApps": "אפליקציות מקוונות של {%s}",
-        "moreApps": "עוד יישומים",
-        "explore": "גלו יישומים נוספים",
+        "topApps": "יישומי {%s} מקוונים",
+        "moreApps": "יישומים נוספים",
+        "explore": "גלה יישומים נוספים",
         "howTo": "איך לעשות",
-        "faq": "שאלות נפוצות",
-        "documentsOnline": "מסמכים מקוונים",
+        "faq": "שו”ת",
+        "documentsOnline": "דפים אונליין",
         "apps": "יישומים",
-        "online": "מקוון",
+        "online": "אונליין",
         "about": "אודות"
     },
     "structuredData": {
-        "videoDesc": "המחשת וידאו על איך לעשות {%a} {%f}",
-        "howToDesc": "{%a} {%f} בחינם עם מסמך מקוון מהיר ומאובטח {%p}"
+        "videoDesc": "הדרכה וידאו על كيفية {%a} {%f}",
+        "howToDesc": "{%a} {%f} בחינם עם דפי מסמך אונליין מהירים ובטוחים {%p}"
     },
     "menuLinks": {
         "overview": "סקירה כללית",
-        "moreFormats": "תבניות נוספות",
+        "moreFormats": "פורמטים נוספים",
         "moreApps": "יישומים נוספים",
         "howTo": "איך לעשות",
         "faq": "שאלות נפוצות"
     },
     "promo": {
         "title": "נסו את Conholdate Drive",
-        "description": "התחילו את الرحلة עם Conholdate Drive בחינם ותגלו סביבת עבודה נקייה, ללא פרסומות, הבנויה עם ממשק משתמש ותבנית ניסיון אינטואיטיבית שמקלה על ניהול הקבצים. בין אם אתם צריכים את היכולות הבסיסיות בתכנית החינמית, גמישות רבה יותר בתכנית הבסיסית או את האפשרויות המתקדמות המלאות בתכנית Professioanal – Conholdate Drive מתפתחת יחד אתכם, ונותנת לכם חוויה חלקה וללא הסחות מהיום הראשון.",
+        "description": "התחל את המסע שלכם עם Conholdate Drive בחינם וגלה מרחב עבודה נקי, ללא פרסומות, עם ממשק משתמש ותנאי שימוש מובנים שמקילים על ניהול קבצים. Whether you need the essentials with our Free plan, more flexibility with Basic, or the full power of advanced features in Pro, Conholdate Drive grows with your needs—giving you a seamless, distraction-free experience from day one.",
         "buttonText": "מידע נוסף",
         "wantMore": "רוצים עוד?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "בחר שפה מקור -> שפת יעד",
-            "selectDestenationLangs": "בחר שפת יעד",
+            "selectSourceAndDesitinationLangs": "בחר שפה מקוראת -> שפה יעד",
+            "selectDestenationLangs": "בחר שפה יעד",
             "pdf": {
                 "experimental": {
                     "title": "תרגום PDF ניסיוני",
-                    "description": "לתרגומי PDF באיכות גבוהה יותר, אפשרות זו משתמשת בשיטת עיבוד מתקדמת שמשמרת ביעילות רבה יותר את הסידור, העיצוב וההופעה הנראית של המסמך המקורי. למרות שהיא עלולה לקח קצת יותר זמן, היא לרוב מספקת תוצאות מדויקות ומנוקות יותר, במיוחד עבור קובצי PDF מורכבים."
+                    "description": "בכדי להשיג איכות תרגום גבוהה יותר, אפשרות זו משתמשת בשיטת עיבוד מתקדמת השומרת טוב יותר על המבנה, הפורמט וההופעה הוויזואלית של המסמך המקורי. אף על פי שזאת עשויה לקחת קצת יותר זמן, היא בדרך כלל מתקדמת תוצאות מדויקות ומעוצבות יותר, במיוחד לקבצי PDF מורכבים."
                 }
             }
         }
@@ -84,43 +84,43 @@
         "errors": {
             "file_empty": {
                 "title": "הקובץ הזה ריק.",
-                "sub_title": "הקובץ הנבחר לא מכיל נתונים (0 בתים).",
+                "sub_title": "הקובץ הנבחר אינו מכיל נתונים (0 בתים).",
                 "text": "אנא בחר קובץ שמכיל תוכן ונסה שוב."
             },
             "file_too_big": {
-                "title": "אופס! הקובץ הזה גדול מדי.",
-                "sub_title": "הקובץ שלך חורג מהמגבלה של ${file-size-limit} MB להעלאה.",
-                "text": "שדרג אתהתכנית שלך כדי להעלות ולטפל בקבצים גדולים יותר, לת Aoת ביצועים מהירים יותר, כלי בינה מלאכותית מתקדמים, שטח אחסון נוסף ומגמות שיתוף משופרות."
+                "title": "אופס! הקובץ גדול מדי.",
+                "sub_title": "הקובץ שלך חורג ממגבלת העלאה של ${file-size-limit} מגה باיט.",
+                "text": "שדרגו את התכנית שלכם כדי להעלות ולעבד קבצים גדולים יותר, לתentimes מהירות מהירה יותר, כלים מתקדמים של בינה מלאכה, שטח אחסון נוסף ותכונות שיתוף משופרות."
             },
             "daily_operations_limit": {
-                "title": "המגבלה היומית הושגה.",
-                "sub_title": "הגיעו למגבלה היומית לעיבוד של התכנית הנוכחית שלכם.",
-                "text": "אנא נסו שובמחרתיים או שדרגו את המנוי שלכם כדי להגדיל את המגבלות היומיות, לשחרר מעבר מהירות מעבדה גבוהה יותר, גישה קדימה ושטח אחסון נוסף."
+                "title": "הגיעה למגבלת اليوم.",
+                "sub_title": "הגעתם למגבלת הטיפול היומיית של התכנית הנוכחית שלכם.",
+                "text": "נא לנסות שוב מחר או לשדרג את המנוי שלכם כדי להגביר את מגבלות היום, לשחרר גישה מהירה יותר, קבלת עדיפות ושטח אחסון נוסף."
             },
             "connection_failure": {
-                "title": "ההתקשרות עם השרת אבדה.",
+                "title": "החיבור לשרת אבד.",
                 "sub_title": "אנא בדקו את חיבור האינטרנט שלכם ונסו שוב.",
-                "text": "אם הבעיה ממשיכה, אנא רעננו את העמוד ונסו שוב מאוחר יותר."
+                "text": "אם הבעיה נמשכת, נא לרענן את העמוד ולנסו שוב מאוחר יותר."
             },
             "timeout": {
-                "title": "העיבוד אורך יותר מהמצופה.",
-                "sub_title": "לא היה ניתן לעבד את הקובץ שלך בתוך הזמן הצפוי.",
-                "text": "אנא חכו כמה דקות ונסו שוב. קבצים גדולים או מורכבים יותר עלולים לדרוש זמן עיבוד ארוך יותר."
+                "title": "העיבוד אורך יותר ממה שמצופה.",
+                "sub_title": "לא ניתן לעבד את הקובץ שלך בתקופה ה צפויה.",
+                "text": "אנא המתינו כמה דקות ונסו שוב. קבצים גדולים או מורכבים יותר יכולים לדרוש זמן עיבוד נוסף."
             },
             "file_damaged": {
-                "title": "הקובץ נראה מושבת או פגום.",
+                "title": "הקובץ נראה מושחת או פגום.",
                 "sub_title": "לא הצלחנו לקרוא או לעבד את הקובץ שהועלה.",
-                "text": "אנא וודא שהקובץ נפתח כראוי במכשירך ונסה להעלות אותו שוב."
+                "text": "אנא ודא שהקובץ נפתח כראוי במכשיר שלך ונסה להעיף אותו שוב."
             },
             "unsupported_format": {
                 "title": "פורמט קובץ לא נתמך.",
-                "sub_title": "סוג קובץ זה אינו נתמך כרגע.",
+                "sub_title": "סוג קובץ זה לא נתמך כרגע.",
                 "text": "אנא המר את הקובץ לפורמט נתמך ונסה שוב."
             },
             "empty_file": {
                 "title": "הקובץ שהועלה ריק.",
-                "sub_title": "הקובץ הנבחר אינו מכיל נתונים.",
-                "text": "אנא בחר קובץ תקף ונסה שוב."
+                "sub_title": "הקובץ שנבחר אינו מכיל נתונים.",
+                "text": "אנא בחר קובץ חוקי ונסה שוב."
             },
             "upload_failed": {
                 "title": "העלאת הקובץ נכשלה.",
@@ -129,35 +129,35 @@
             },
             "processing_failed": {
                 "title": "עיבוד הקובץ נכשל.",
-                "sub_title": "אירעה שגיאה לא צפויה במהלך עיבוד הקובץ שלך.",
-                "text": "אנא נסה שוב מאוחר יותר או העלה קובץ אחר."
+                "sub_title": "אירעה שגיאה בלתי צפויה במהלך עיבוד הקובץ.",
+                "text": "אנא נסו שוב מאוחר יותר או העלו קובץ אחר."
             },
             "default": {
-                "title": "התרחשה שגיאה במהלך עיבוד הבקשה שלך.",
-                "sub_title": "צוותנו הורשם על הבקשה ועוסק בפתרון הבעיה.",
-                "text": "אנא נסה שוב מאוחר יותר."
+                "title": "משהו השתבש במהלך עיבוד הבקשה.",
+                "sub_title": "הצוות שלנו הוזכר על הבקשה ופעל על פתרונה.",
+                "text": "אנא נסו שוב מאוחר יותר."
             }
         },
         "share": {
             "title": "שיתוף",
             "link": {
-                "title": "שיתוף באמצעות קישור",
-                "text": "העתיקו את הקישור מהשדה המופיע או לחצו על כפתור ההעתקה לוח.",
-                "success": "הקישור הועתק ללוח"
+                "title": "שיתוף דרך קישור",
+                "text": "העתיקו את הקישור מהשדה או לחצו על כפתור העתקה ללוח גזירה",
+                "success": "הקישור הועתק ללוח גזירה"
             },
             "email": {
-                "title": "שיתוף דוא\"ל",
-                "text": "הקישור המשותף יישלח לכתובת הדוא\"ל שצוינה",
-                "progress": "משתגר דוא\"ל. נא להמתין...",
+                "title": "שיתוף דוא״ל",
+                "text": "הקישור המשותף יישלח לכתובת האימייל שצוינה.",
+                "progress": "שולח דוא\"ל. נא להמתין...",
                 "success": "הדוא\"ל נשלח בהצלחה!"
             }
         },
         "save_to_drive": {
-            "title": "שמור ב-Google Drive",
+            "title": "שמירה ב-Google Drive",
             "progress": "מעלה את הקובץ ל-Google Drive. נא להמתין...",
-            "success": "הקובץ נשמר בהצלחה בחשבון ה-Google Drive שלך.",
-            "go_to_acc": "לך לחשבון שלך <a href='${url}' class='text-blue-2-500'>account</a>",
-            "sign_up": "כדי לשמור קבצים בחשבון ה-Google Drive שלך, עליך <a href=\"${signIn}\" class=\"text-blue-2-500\">להיכנס</a> או <a href=\"${signUp}\" class=\"text-blue-2-500\">להירשם</a> קודם."
+            "success": "הקובץ נשמר בהצלחה בחשבונך ב-Google Drive.",
+            "go_to_acc": "<a href='${url}' class='text-blue-2-500'>ל hesabı שלך</a>",
+            "sign_up": "כדי לשמור קבצים ב계ساب ה-Drive שלך, עליך <a href='${signIn}' class='text-blue-2-500'>להתנסות</a> או <a href='${signUp}' class='text-blue-2-500'>להירשם</a> קודם."
         }
     }
 }

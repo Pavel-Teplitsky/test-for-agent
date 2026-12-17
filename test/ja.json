@@ -1,59 +1,59 @@
 {
     "buttons": {
-        "copyLink": "リンクをコピー",
-        "copyText": "テキストをコピー",
+        "copyLink": "QA リンクをコピー",
+        "copyText": "テキストをコピーするテスト",
         "download": "ダウンロード",
         "uploadDocument": "ドキュメントをアップロード",
-        "refresh": "別のファイルをアップロード（テスト）",
+        "refresh": "別のファイルをアップロードするテスト",
         "learnMore": "詳細を見る",
-        "saveToDrive": "Driveに保存（テスト）",
+        "saveToDrive": "Drive に保存するテスト",
         "tryItNow": "今すぐ試す",
-        "pricingInfo": "料金情報"
+        "pricingInfo": "価格情報"
     },
     "upload": {
-        "processing": "処理中。お待ちください..",
-        "coming_soon": "近日公開",
-        "some_new_property": "新しい値がここに表示されます。すべて完了",
+        "processing": "処理中です。お待ちください..",
+        "coming_soon": "まもなく登場",
+        "some_new_property": "新しい値がここに表示されます。完了しました",
         "dran_n_drop": "ファイルをドラッグ＆ドロップするか、クリックして選択してください",
-        "max_file_size": "最大ファイルサイズ： <strong>${file-size-limit}</strong> MB",
-        "privacy": "アップロードボタンをクリックするか、ドキュメントをアップロードすることで、当社の<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>プライバシーポリシー</a>および<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>サービス利用規約</a>に同意したものとみなされます",
+        "max_file_size": "最大ファイルサイズ：<strong>${file-size-limit}</strong> MB",
+        "privacy": "アップロードボタンをクリックするか、文書をアップロードすることにより、当社の<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>プライバシーポリシー</a>および<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>利用規約</a>に同意したものとみなされます",
         "promo": {
-            "text": "<strong>無料</strong>、<strong>ベーシック</strong>、または<strong>プロフェッショナル</strong>のサブスクリプションで、さらに多くの機能をお楽しみください！"
+            "text": "<strong>フリープラン</strong>、<strong>ベーシックプラン</strong>、または<strong>プロフェッショナルプラン</strong>のいずれかで、さらに多くの機能をご利用いただけます！"
         }
     },
     "result": {
-        "success_h1": "ファイルのアップロードおよび処理が成功しました",
-        "success_h2": "ファイルの処理が完了し、ダウンロードの準備が整いました。ここにいくつかのテキスト",
+        "success_h1": "ファイルのアップロードおよび処理が正常に完了しました",
+        "success_h2": "ファイルの処理が完了し、ダウンロード可能になりました。ここにいくつかのテキストを追加します",
         "error": "ファイルのアップロードおよび処理に失敗しました",
         "fileSent": "ファイルが送信されました：",
         "reuploadTitle": "別のファイルをアップロード",
-        "reuploadDescription": "新しいドキュメントを処理する",
+        "reuploadDescription": "新しい文書を処理する",
         "feedbackTitle": "フィードバックを送る",
-        "feedbackDescription": "ツールの改善にご協力ください",
-        "feedbackThanks": "フィードバックありがとうございます！",
+        "feedbackDescription": "当社のツールの改善にご協力ください",
+        "feedbackThanks": "フィードバックをありがとうございました！",
         "contactUsTitle": "お問い合わせ",
-        "contactUsDescription": "サポートいたします",
-        "promoTitle": "今すぐ Conholdate Drive に参加",
-        "promoText": "Conholdate Drive で作業をパワーアップしましょう。このクラウドサービスでは、ドキュメントの保存・編集・署名を一括で行い、安全かつ広告なしで使いやすさを実現しています。今すぐ参加して、無料でスタートしましょう。",
+        "contactUsDescription": "お客様の支援をいたします",
+        "promoTitle": "今すぐConholdate Driveに参加",
+        "promoText": "Conholdate Driveで作業を強化しましょう。文書の保存、編集、署名を one-stop で行える、安全で広告なし、使いやすいクラウドサービスです。今すぐ参加して、無料で始めましょう。",
         "promoLink": "今すぐ参加",
-        "fileSaved": "ファイルはストレージに保存されました",
-        "authorize": "まず、<a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>こちらのリンク</a>から Drive にログインしてください"
+        "fileSaved": "ファイルがストレージに保存されました",
+        "authorize": "まず、<a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>こちらのリンク</a>を使用してDriveにログインしてください"
     },
     "titles": {
-        "mostPopular": "人気順",
+        "mostPopular": "人気トップ",
         "topApps": "{%s} オンラインアプリ",
         "moreApps": "その他のアプリ",
         "explore": "その他のアプリを見る",
         "howTo": "使い方",
-        "faq": "FAQ",
-        "documentsOnline": "オンライン文書",
+        "faq": "よくあるご質問",
+        "documentsOnline": "オンラインドキュメント",
         "apps": "アプリ",
         "online": "オンライン",
-        "about": "概要"
+        "about": "について"
     },
     "structuredData": {
-        "videoDesc": "{%a} {%f} の動画チュートリアル",
-        "howToDesc": "{%a} {%f} を無料で、高速かつ安全なオンライン文書 {%p} で"
+        "videoDesc": "{%a} {%f} のビデオチュートリアル",
+        "howToDesc": "{%a} {%f} を無料で、高速かつ安全なオンラインドキュメント {%p} をご利用いただけます"
     },
     "menuLinks": {
         "overview": "概要",
@@ -64,18 +64,18 @@
     },
     "promo": {
         "title": "Conholdate Drive を試す",
-        "description": "Conholdate Drive を無料で始め、直感的な UI/UX で構築されたクリーンで広告のないワークスペースを探索しましょう。シンプルな基本機能を提供する無料プラン、より柔軟性の高いベーシックプラン、または Pro プランによる高度な機能全般まで、Conholdate Drive はあなたのニーズに応じて成長し、初日からシームレスで気を散らすことのない体験を提供します。",
+        "description": "Conholdate Drive で無料の利用を開始し、直感的な UI/UX で構築された清潔で広告のない作業環境を探索しましょう。Free プランの基本機能、Basic プランの柔軟性、Pro プランの高度な機能を備えた全機能まで、Conholdate Drive はあなたのニーズに合わせて成長し、初日からシームレスで気が散らない体験を提供します。",
         "buttonText": "詳細を見る",
         "wantMore": "さらに詳しく"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "ソース言語 → 宛先言語 を選択",
-            "selectDestenationLangs": "宛先言語 を選択",
+            "selectSourceAndDesitinationLangs": "元の言語 → 翻訳先の言語を選択",
+            "selectDestenationLangs": "翻訳先の言語を選択",
             "pdf": {
                 "experimental": {
-                    "title": "試験的 PDF 翻訳",
-                    "description": "より高品質な PDF 翻訳のために、このオプションでは高度な処理手法を使用し、元の文書のレイアウト、書式、視覚的外観をより適切に保持します。完了までにやや時間がかかる場合がありますが、特に複雑な PDF において、より正確で洗練された結果を通常提供します。"
+                    "title": "実験的 PDF 翻訳",
+                    "description": "高品質な PDF 翻訳のために、このオプションは高度な処理手法を用い、元のドキュメントのレイアウト、書式、視覚的な外観をより適切に保持します。処理にやや時間がかかる場合がありますが、特に複雑な PDF では、より正確で完成度の高い結果を提供します。"
                 }
             }
         }
@@ -85,79 +85,79 @@
             "file_empty": {
                 "title": "このファイルは空です。",
                 "sub_title": "選択されたファイルにはデータが含まれていません（0 バイト）。",
-                "text": "内容が含まれたファイルを選択して、もう一度お試しください。"
+                "text": "内容を含むファイルを選択して、もう一度お試しください。"
             },
             "file_too_big": {
-                "title": "Oops! そのファイルは大きすぎます。",
-                "sub_title": "ファイルのサイズが ${file-size-limit} MB のアップロード制限を超えています。",
-                "text": "より大きなファイルのアップロードと処理、より高速なパフォーマンス、高度なAIツール、追加ストレージ、強化された共有機能をご利用いただくには、プランをアップグレードしてください。"
+                "title": "Oops! ファイルが大きすぎます。",
+                "sub_title": "ファイルは ${file-size-limit} MB のアップロード制限を超えています。",
+                "text": "プランをアップグレードして、より大きなファイルのアップロードと処理を可能にし、高速なパフォーマンス、高度なAIツール、追加のストレージ、および強化された共有機能をお楽しみください。"
             },
             "daily_operations_limit": {
                 "title": "日次制限に達しました。",
                 "sub_title": "現在のプランの日次処理制限に達しました。",
-                "text": "翌日もう一度お試しください。また、日次制限を引き上げ、より高速な処理、優先アクセス、追加ストレージをご利用いただくには、サブスクリプションをアップグレードしてください。"
+                "text": "明日もう一度試すか、サブスクリプションをアップグレードして日次制限を引き上げ、高速処理、優先アクセス、追加ストレージをアンロックしてください。"
             },
             "connection_failure": {
-                "title": "サーバーとの接続が切断されました。",
+                "title": "サーバーへの接続が失われました。",
                 "sub_title": "インターネット接続を確認して、もう一度お試しください。",
-                "text": "問題が解決しない場合は、ページを再読み込みして、後でもう一度お試しください。"
+                "text": "問題が続く場合は、ページを再読み込みして後でもう一度お試しください。"
             },
             "timeout": {
-                "title": "処理に想定よりも時間がかかっています。",
-                "sub_title": "ファイルを想定された時間内に処理できませんでした。",
-                "text": "数分待ってからもう一度お試しください。大きなファイルや複雑なファイルには追加の処理時間が必要になる場合があります。"
+                "title": "処理に予定よりも時間がかかっています。",
+                "sub_title": "ファイルを指定された時間内に処理できませんでした。",
+                "text": "数分待ってからもう一度お試しください。大規模なファイルや複雑なファイルは、追加の処理時間を要することがあります。"
             },
             "file_damaged": {
                 "title": "ファイルが破損している可能性があります。",
                 "sub_title": "アップロードされたファイルを読み取るか処理できませんでした。",
-                "text": "ファイルがお使いのデバイスで正しく開くことを確認して、もう一度アップロードしてください。"
+                "text": "ファイルがお使いのデバイスで正しく開くことを確認し、再度アップロードしてください。"
             },
             "unsupported_format": {
                 "title": "サポートされていないファイル形式です。",
                 "sub_title": "このファイル形式は現在サポートされていません。",
-                "text": "ファイルをサポートされている形式に変換して、もう一度お試しください。"
+                "text": "ファイルをサポートされている形式に変換して、再度お試しください。"
             },
             "empty_file": {
-                "title": "アップロードされたファイルは空です。",
+                "title": "アップロードされたファイルが空です。",
                 "sub_title": "選択されたファイルにはデータが含まれていません。",
-                "text": "有効なファイルを選択して、もう一度お試しください。"
+                "text": "有効なファイルを選択して、再度お試しください。"
             },
             "upload_failed": {
                 "title": "ファイルのアップロードに失敗しました。",
                 "sub_title": "ファイルをアップロードできませんでした。",
-                "text": "もう一度お試しください。問題が解決しない場合は、インターネット接続を確認するか、ページを再読み込みしてください。"
+                "text": "再度お試しください。問題が継続する場合は、インターネット接続を確認するか、ページを再読み込みしてください。"
             },
             "processing_failed": {
-                "title": "ファイル処理に失敗しました。",
+                "title": "ファイルの処理に失敗しました。",
                 "sub_title": "ファイルの処理中に予期しないエラーが発生しました。",
-                "text": "後でもう一度試すか、別のファイルをアップロードしてください。"
+                "text": "後で再度お試しください。または、別のファイルをアップロードしてください。"
             },
             "default": {
                 "title": "リクエストの処理中に何らかの問題が発生しました。",
-                "sub_title": "当社のチームに通知済みであり、問題の解決に取り組んでいます。",
-                "text": "後でもう一度試してください。"
+                "sub_title": "当チームに通知され、問題の解決に取り組んでいます。",
+                "text": "後で再度お試しください。"
             }
         },
         "share": {
             "title": "共有",
             "link": {
                 "title": "リンクで共有",
-                "text": "入力欄からリンクをコピーするか、クリップボードにコピーするボタンをクリックしてください",
+                "text": "入力フィールドからリンクをコピーするか、クリップボードにコピーするボタンをクリックしてください",
                 "success": "リンクをクリップボードにコピーしました"
             },
             "email": {
                 "title": "メールで共有",
-                "text": "共有リンクが指定したメールアドレスに送信されます",
-                "progress": "メールを送信しています。しばらくお待ちください...",
+                "text": "共有リンクが指定されたメールアドレスに送信されます",
+                "progress": "メールを送信しています。お待ちください...",
                 "success": "メールを正常に送信しました！"
             }
         },
         "save_to_drive": {
             "title": "Driveに保存",
-            "progress": "ファイルをConholdate Driveにアップロードしています。しばらくお待ちください...",
-            "success": "ファイルはDriveアカウントに正常に保存されました。",
-            "go_to_acc": "アカウント<a href='${url}' class='text-blue-2-500'>へ移動</a>",
-            "sign_up": "Driveアカウントにファイルを保存するには、事前に<a href='${signIn}' class='text-blue-2-500'>サインイン</a>または<a href='${signUp}' class='text-blue-2-500'>サインアップ</a>が必要です。"
+            "progress": "ファイルをConholdate Driveにアップロードしています。お待ちください...",
+            "success": "ファイルをDriveアカウントに正常に保存しました。",
+            "go_to_acc": "<a href='${url}' class='text-blue-2-500'>アカウント</a>へ移動する",
+            "sign_up": "Driveアカウントにファイルを保存するには、まず<a href='${signIn}' class='text-blue-2-500'>サインイン</a>または<a href='${signUp}' class='text-blue-2-500'>アカウント登録</a>が必要です。"
         }
     }
 }

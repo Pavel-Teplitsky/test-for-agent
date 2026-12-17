@@ -1,10 +1,10 @@
 {
     "buttons": {
         "copyLink": "Copiază linkul QA",
-        "copyText": "Copiază textul",
+        "copyText": "Copiază textul test",
         "download": "Descarcă",
         "uploadDocument": "Încarcă document",
-        "refresh": "Încarcă alt fișier test",
+        "refresh": "Încarcă un alt fișier test",
         "learnMore": "Află mai mult",
         "saveToDrive": "Salvează în Drive test",
         "tryItNow": "Încearcă acum",
@@ -12,38 +12,38 @@
     },
     "upload": {
         "processing": "Se procesează, vă rugăm așteptați..",
-        "coming_soon": "Vine în curând",
-        "some_new_property": "Valoarea nouă va apărea aici, totul gata",
-        "dran_n_drop": "Trageți și plasați sau faceți clic pentru a alege fișiere",
-        "max_file_size": "Dimensiune maximă a fișierului <strong>${file-size-limit}</strong> MB",
-        "privacy": "Prin clic pe butonul de încărcare sau prin încărcarea unui document, sunteți de acord cu <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politica de confidențialitate</a> și <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Termeni și condiții</a>",
+        "coming_soon": "În curând",
+        "some_new_property": "Valoarea nouă va fi aici, totul gata",
+        "dran_n_drop": "Trage și plasează sau clic pentru a alege fișiere",
+        "max_file_size": "Dimensiune maximă fișier <strong>${file-size-limit}</strong> MB",
+        "privacy": "Prin clic pe butonul de încărcare sau prin încărcarea unui document, sunteți de acord cu <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politica de Confidențialitate</a> și cu <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Termenii și Condițiile</a>",
         "promo": {
-            "text": "Obțineți mai multe funcții cu abonamente <strong>Gratuit</strong>, <strong>Basic</strong> sau <strong>Professional</strong>!"
+            "text": "Obține mai multe funcții cu abonamente <strong>Gratuit</strong>, <strong>De bază</strong> sau <strong>Professional</strong>!"
         }
     },
     "result": {
         "success_h1": "Fișierul a fost încărcat și procesat cu succes",
-        "success_h2": "Fișierul dvs. a fost procesat și este gata de descărcare. un text aici",
+        "success_h2": "Fișierul dvs. a fost procesat și este gata de descărcare. some text here",
         "error": "Încărcarea și procesarea fișierului au eșuat",
         "fileSent": "Fișierul a fost trimis către",
-        "reuploadTitle": "Încărcați un alt fișier",
-        "reuploadDescription": "Procesați un document nou",
+        "reuploadTitle": "Încarcă un alt fișier",
+        "reuploadDescription": "Procesează un document nou",
         "feedbackTitle": "Lăsați un feedback",
-        "feedbackDescription": "Ajutați-ne să îmbunătățim instrumentele noastre",
+        "feedbackDescription": "Ajutați-ne să îmbunătățim uneltele noastre",
         "feedbackThanks": "Mulțumim pentru feedback!",
-        "contactUsTitle": "Contactați-ne",
+        "contactUsTitle": "Contactează-ne",
         "contactUsDescription": "Suntem aici să vă ajutăm",
         "promoTitle": "Alăturați-vă Conholdate Drive astăzi",
-        "promoText": "Puterniți-vă activitățile cu Conholdate Drive — soluția integrală în cloud pentru stocarea, editarea și semnarea documentelor. Sigur, fără reclame și ușor de utilizat. Alăturați-vă astăzi și începeți gratuit.",
+        "promoText": "Optimizați-vă activitățile cu Conholdate Drive — soluția unică în cloud pentru stocarea, editarea și semnarea documentelor. Securizat, fără reclame și ușor de utilizat. Alăturați-vă astăzi și începeți gratuit.",
         "promoLink": "Alăturați-vă acum",
-        "fileSaved": "Fișierul a fost salvat în spațiul dumneavoastră de stocare",
-        "authorize": "Vă rugăm să vă autentificați mai întâi în Drive folosind acest <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
+        "fileSaved": "Fișierul a fost salvat în spațiul dvs. de stocare",
+        "authorize": "Autentificați-vă mai întâi în Drive folosind acest <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
     },
     "titles": {
         "mostPopular": "Cele mai populare",
         "topApps": "Aplicații online {%s}",
         "moreApps": "Mai multe aplicații",
-        "explore": "Descoperiți alte aplicații",
+        "explore": "Explorați alte aplicații",
         "howTo": "Cum să",
         "faq": "Întrebări frecvente",
         "documentsOnline": "documente online",
@@ -64,18 +64,18 @@
     },
     "promo": {
         "title": "Încercați Conholdate Drive",
-        "description": "Începeți călătoria dumneavoastră cu Conholdate Drive gratuit și explorați un spațiu de lucru curat, fără reclame, construit cu o interfață intuitivă (UI/UX) care face gestionarea fișierelor simplă. Fie că aveți nevoie de funcțiile esențiale din planul Gratuit, de mai multă flexibilitate în planul Basic sau de toată puterea funcțiilor avansate din Pro, Conholdate Drive evoluează împreună cu nevoile dumneavoastră — oferindu-vă o experiență fluidă, fără distrageri, de la prima zi.",
+        "description": "Începeți călătoria cu Conholdate Drive gratuit și explorați un spațiu de lucru curat, fără reclame, construit cu o interfață intuitivă care simplifică gestionarea fișierelor. Fie că aveți nevoie de funcțiile esențiale din planul Gratuit, de mai mare flexibilitate din planul Basic, sau de puterea depline a caracteristicilor avansate din Pro, Conholdate Drive se adaptează nevoilor dumneavoastră – oferindu-vă o experiență fluidă, fără distragere, de la primul zi.",
         "buttonText": "Aflați mai multe",
         "wantMore": "Doriți mai mult?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Selectați limba sursă → limba țintă",
-            "selectDestenationLangs": "Selectați limba țintă",
+            "selectSourceAndDesitinationLangs": "Selectați limba sursă -> limba de destinație",
+            "selectDestenationLangs": "Selectați limba de destinație",
             "pdf": {
                 "experimental": {
                     "title": "Traducere PDF experimentală",
-                    "description": "Pentru traduceri PDF de calitate superioară, această opțiune folosește o metodă avansată de procesare care păstrează mai bine layout-ul, formatul și aspectul vizual al documentului original. Deși poate dura puțin mai mult pentru a se finaliza, de regulă oferă rezultate mai precise și mai bine finisate, în special pentru documente PDF complexe."
+                    "description": "Pentru traduceri PDF de calitate superioară, această opțiune folosește o metodă avansată de procesare care păstrează mai bine aspectul original al documentului, formatul și aspectul vizual. Deși poate dura puțin mai mult pentru a finaliza, de obicei oferă rezultate mai precise și mai bine finalizate, mai ales pentru PDF-uri complexe."
                 }
             }
         }
@@ -85,41 +85,41 @@
             "file_empty": {
                 "title": "Acest fișier este gol.",
                 "sub_title": "Fișierul selectat nu conține date (0 octeți).",
-                "text": "Vă rugăm să selectați un fișier care conține conținut și încercați din nou."
+                "text": "Selectați un fișier care conține conținut și încercați din nou."
             },
             "file_too_big": {
-                "title": "Oups! Fișierul este prea mare.",
+                "title": "Ups! Fișierul este prea mare.",
                 "sub_title": "Fișierul dvs. depășește limita de încărcare de ${file-size-limit} MB.",
-                "text": "Treceți la un plan superior pentru a încărca și procesa fișiere mai mari, pentru a beneficia de o performanță mai rapidă, de instrumente avansate de IA, de stocare suplimentară și de funcții avansate de partajare."
+                "text": "Treceti la un plan superior pentru a încărca și procesa fișiere mai mari, pentru a beneficia de o performanță mai rapidă, de instrumente avansate de IA, de stocare suplimentară și de funcționalități îmbunătățite de partajare."
             },
             "daily_operations_limit": {
                 "title": "Limita zilnică a fost atinsă.",
-                "sub_title": "Ați atins limita zilnică de procesare pentru planul dvs. actual.",
-                "text": "Încercați din nou mâine sau treceți la un abonament superior pentru a mări limitele zilnice, a debloca un procesare mai rapidă, acces priorităr și spațiu de stocare suplimentar."
+                "sub_title": "Ați atins limita zilnică de procesare pentru planul dumneavoastră actual.",
+                "text": "Încercați din nou mâine sau upgradează-ți abonamentul pentru a mări limitele zilnice, a debloca procesare mai rapidă, acces prioritar și stocare suplimentară."
             },
             "connection_failure": {
                 "title": "Conexiunea cu serverul a fost întreruptă.",
                 "sub_title": "Verificați conexiunea la internet și încercați din nou.",
-                "text": "Dacă problema persistă, reîmprospătați pagina și încercați din nou mai târziu."
+                "text": "Dacă problema continuă, reîmprospătați pagina și încercați din nou mai târziu."
             },
             "timeout": {
-                "title": "Procesarea durează mai mult decât se aștepta.",
+                "title": "Procesarea durează mai mult decât era așteptat.",
                 "sub_title": "Fișierul dvs. nu a putut fi procesat în termenul așteptat.",
-                "text": "Așteptați câteva minute și încercați din nou. Fișierele mari sau complexe pot necesita un timp suplimentar de procesare."
+                "text": "Așteptați câteva minute și încercați din nou. Fișierele mari sau complexe pot necesita timp suplimentar de procesare."
             },
             "file_damaged": {
                 "title": "Fișierul pare a fi deteriorat sau corupt.",
                 "sub_title": "Nu am putut citi sau procesa fișierul încărcat.",
-                "text": "Verificați dacă fișierul se deschide corect pe dispozitivul dvs. și încercați din nou să îl încărcați."
+                "text": "Verificați dacă fișierul se deschide corect pe dispozitivul dvs. și încercați din nou încărcarea."
             },
             "unsupported_format": {
-                "title": "Format de fișier neacceptat.",
-                "sub_title": "Acest tip de fișier nu este în prezent acceptat.",
-                "text": "Convertiți fișierul într-un format acceptat și încercați din nou."
+                "title": "Format de fișier nesuportat.",
+                "sub_title": "Acest tip de fișier nu este momentan suportat.",
+                "text": "Convertiți fișierul într-un format suportat și încercați din nou."
             },
             "empty_file": {
                 "title": "Fișierul încărcat este gol.",
-                "sub_title": "Fișierul selectat nu conține nicio date.",
+                "sub_title": "Fișierul selectat nu conține nicio dată.",
                 "text": "Alegeți un fișier valid și încercați din nou."
             },
             "upload_failed": {
@@ -133,8 +133,8 @@
                 "text": "Vă rugăm să încercați din nou mai târziu sau să încărcați un alt fișier."
             },
             "default": {
-                "title": "A apărut o problemă la procesarea cererii dumneavoastră.",
-                "sub_title": "Echipa noastră a fost notificată și lucrează pentru rezolvarea problemei.",
+                "title": "A apărut o problemă la procesarea cererii dvs.",
+                "sub_title": "Echipa noastră a fost notificată și lucrează la rezolvarea problemei.",
                 "text": "Vă rugăm să încercați din nou mai târziu."
             }
         },
@@ -142,22 +142,22 @@
             "title": "Partajați",
             "link": {
                 "title": "Partajați prin link",
-                "text": "Copiați linkul din câmpul de introducere sau apăsați pe butonul de copiere în clipboard",
-                "success": "Linkul a fost copiat în clipboard"
+                "text": "Copiați linkul din câmpul de introducere sau apăsați butonul de copiere în clipboard",
+                "success": "Link copiat în clipboard"
             },
             "email": {
                 "title": "Partajați prin e-mail",
-                "text": "Linkul partajat va fi trimis la adresa de e-mail specificată",
-                "progress": "Se trimit emailurile. Vă rugăm așteptați...",
-                "success": "Emailul a fost trimis cu succes!"
+                "text": "Linkul partajat va fi trimis la e-mailul specificat",
+                "progress": "Trimitere email. Vă rugăm așteptați...",
+                "success": "Email trimis cu succes!"
             }
         },
         "save_to_drive": {
-            "title": "Salvați în Drive",
-            "progress": "Se încarcă fișierul în Conholdate Drive. Vă rugăm așteptați...",
-            "success": "Fișierul a fost salvat cu succes în contul dvs. Drive.",
+            "title": "Salvează în Drive",
+            "progress": "Încărcare fișier în Conholdate Drive. Vă rugăm așteptați...",
+            "success": "Fișier salvat cu succes în contul dvs. Drive.",
             "go_to_acc": "Accesați <a href='${url}' class='text-blue-2-500'>contul</a> dvs.",
-            "sign_up": "Pentru a salva fișiere în contul dvs. Drive, trebuie mai întâi să vă <a href='${signIn}' class='text-blue-2-500'>conectați</a> sau să vă <a href='${signUp}' class='text-blue-2-500'>înregistrați</a>."
+            "sign_up": "Pentru a salva fișiere în contul dvs. Drive, trebuie mai întâi să vă <a href='${signIn}' class='text-blue-2-500'>autentificați</a> sau să vă <a href='${signUp}' class='text-blue-2-500'>înregistrați</a>."
         }
     }
 }

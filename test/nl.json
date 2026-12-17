@@ -1,51 +1,51 @@
 {
     "buttons": {
-        "copyLink": "QA Koppeling kopiëren",
-        "copyText": "Tekst kopiëren",
+        "copyLink": "QA Kopieer link",
+        "copyText": "Tekst kopiëren test",
         "download": "Downloaden",
         "uploadDocument": "Document uploaden",
         "refresh": "Nog een bestand uploaden test",
         "learnMore": "Meer informatie",
         "saveToDrive": "Opslaan in Drive test",
         "tryItNow": "Nu proberen",
-        "pricingInfo": "Prijsinformatie"
+        "pricingInfo": "Prijzeninformatie"
     },
     "upload": {
         "processing": "Bezig met verwerken, even geduld alstublieft..",
         "coming_soon": "Binnenkort beschikbaar",
         "some_new_property": "Nieuwe waarde komt hier, alles klaar",
-        "dran_n_drop": "Sleep en neerzetten of klik om bestanden te kiezen",
-        "max_file_size": "Max. bestandsgrootte <strong>${file-size-limit}</strong> MB",
-        "privacy": "Door op de upload-knop te klikken of een document te uploaden, gaat u akkoord met ons <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Privacybeleid</a> en <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Algemene voorwaarden</a>",
+        "dran_n_drop": "Sleep in of klik om bestanden te kiezen",
+        "max_file_size": "Maximale bestandsgrootte: <strong>${file-size-limit}</strong> MB",
+        "privacy": "Door op de uploadknop te klikken of een document te uploaden, stemt u in met ons <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Privacybeleid</a> en <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Servicevoorwaarden</a>",
         "promo": {
             "text": "Ontvang meer met een <strong>Gratis</strong>, <strong>Basic</strong> of <strong>Professional</strong> abonnement!"
         }
     },
     "result": {
         "success_h1": "Bestand succesvol geüpload en verwerkt",
-        "success_h2": "Uw bestand is verwerkt en is klaar om te downloaden. hier some text",
-        "error": "Uploaden en verwerken van bestand is mislukt",
+        "success_h2": "Uw bestand is verwerkt en kan nu worden gedownload. Hier staat nog wat tekst",
+        "error": "Uploaden en verwerken van het bestand is mislukt",
         "fileSent": "Bestand is verzonden naar",
-        "reuploadTitle": "Nog een bestand uploaden",
+        "reuploadTitle": "Een ander bestand uploaden",
         "reuploadDescription": "Een nieuw document verwerken",
-        "feedbackTitle": "Geef feedback",
-        "feedbackDescription": "Help ons onze tools te verbeteren",
+        "feedbackTitle": "Feedback geven",
+        "feedbackDescription": "Helpt u ons om onze tools te verbeteren",
         "feedbackThanks": "Bedankt voor het achterlaten van feedback!",
-        "contactUsTitle": "Neem contact met ons op",
+        "contactUsTitle": "Neem contact op",
         "contactUsDescription": "Wij staan voor u klaar om te helpen",
         "promoTitle": "Meld u vandaag nog aan bij Conholdate Drive",
-        "promoText": "Versterk uw werk met Conholdate Drive — de alles-in-één cloud om documenten op te slaan, bewerken en ondertekenen. Veilig, reclamevrij en gebruiksvriendelijk. Meld u vandaag nog aan en begin gratis aan de slag.",
+        "promoText": "Versterk uw werk met Conholdate Drive — de alles-in-één cloudoplossing voor het opslaan, bewerken en ondertekenen van documenten. Beveiligd, adverteringsvrij en eenvoudig te gebruiken. Meld u vandaag nog aan en begin gratis.",
         "promoLink": "Nu aanmelden",
-        "fileSaved": "Het bestand is opgeslagen in uw opslag",
-        "authorize": "Authoriseer eerst bij uw Drive via deze <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
+        "fileSaved": "Bestand is opgeslagen in uw opslag",
+        "authorize": "Autoriseer eerst bij uw Drive via deze <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
     },
     "titles": {
         "mostPopular": "Meest populair",
-        "topApps": "{%s} online apps",
+        "topApps": "{%s} Online Apps",
         "moreApps": "Meer apps",
-        "explore": "Verken andere apps",
+        "explore": "Ontdek andere apps",
         "howTo": "Hoe te",
-        "faq": "Veelgestelde vragen",
+        "faq": "FAQ",
         "documentsOnline": "documenten online",
         "apps": "Apps",
         "online": "Online",
@@ -57,25 +57,25 @@
     },
     "menuLinks": {
         "overview": "overzicht",
-        "moreFormats": "meer formaten",
+        "moreFormats": "meerdere formaten",
         "moreApps": "meer apps",
         "howTo": "hoe te",
         "faq": "FAQ"
     },
     "promo": {
         "title": "Probeer Conholdate Drive",
-        "description": "Begin met Conholdate Drive gratis en ontdek een schone, advertentievrije werkruimte met een intuïtieve UI/UX waarmee het beheren van bestanden een kinderspel is. Of u nu de basisfuncties nodig hebt met ons Gratis abonnement, meer flexibiliteit met Basic of de volledige kracht van geavanceerde functies in Pro: Conholdate Drive groeit mee met uw behoeften — en biedt u vanaf de eerste dag een naadloze, afleidingsvrije ervaring.",
+        "description": "Begin uw reis met Conholdate Drive gratis en ontdek een schone, reclamevrije werkomgeving met een intuïtieve UI/UX waarmee het beheren van bestanden een kinderspel is. Of u nu alleen de essentiële functies nodig heeft met ons gratis abonnement, meer flexibiliteit met het basisabonnement, of de volledige kracht van geavanceerde functies met Pro: Conholdate Drive groeit mee met uw behoeften en biedt u vanaf dag één een soepele, afleidingsvrije ervaring.",
         "buttonText": "Meer informatie",
         "wantMore": "Meer nodig?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Selecteer bronto -> doeltaal",
+            "selectSourceAndDesitinationLangs": "Selecteer brontaal -> doeltaal",
             "selectDestenationLangs": "Selecteer doeltaal",
             "pdf": {
                 "experimental": {
                     "title": "Experimentele PDF-vertaling",
-                    "description": "Voor vertalingen van hogere kwaliteit gebruikt deze optie een geavanceerde verwerkingsmethode die de oorspronkelijke lay-out, opmaak en visuele weergave van het document beter behoudt. Hoewel dit iets langer duurt, levert het meestal nauwkeurigere en uitgevoerderde resultaten, vooral bij complexe PDF’s."
+                    "description": "Voor vertalingen van hogere kwaliteit gebruikt deze optie een geavanceerde verwerkingsmethode die de oorspronkelijke lay-out, opmaak en visuele weergave van het document beter behoudt. Hoewel de verwerking iets langer kan duren, levert het meestal nauwkeurigere en beter uitgewerkte resultaten op, vooral bij complexe PDF's."
                 }
             }
         }
@@ -89,33 +89,33 @@
             },
             "file_too_big": {
                 "title": "Oeps! Dat bestand is te groot.",
-                "sub_title": "Uw bestand overschrijdt de ${file-size-limit} MB-uploadlimiet.",
-                "text": "Upgrade uw abonnement om grotere bestanden te uploaden en te verwerken, geniet van snellere prestaties, geavanceerde AI-tools, extra opslagruimte en verbeterde deelfuncties."
+                "sub_title": "Uw bestand overschrijdt de ${file-size-limit} MB uploadlimiet.",
+                "text": "Verhoog uw abonnement om grotere bestanden te uploaden en verwerken, profiteer van snellere prestaties, geavanceerde AI-tools, extra opslagruimte en uitgebreidere delingsfunctionaliteit."
             },
             "daily_operations_limit": {
-                "title": "Daglimiet bereikt.",
-                "sub_title": "U heeft de dagelijkse verwerkingslimiet voor uw huidige abonnement bereikt.",
-                "text": "Probeer morgen opnieuw of upgrade uw abonnement om de dagelijkse limieten te verhogen, snellere verwerking, voorrangstoegang en extra opslagruimte te ontvangen."
+                "title": "Dagelijkse limiet bereikt.",
+                "sub_title": "U hebt de dagelijkse verwerkingslimiet voor uw huidige abonnement bereikt.",
+                "text": "Probeer het morgen opnieuw of upgrade uw abonnement om de dagelijkse limieten te verhogen, snellere verwerking, prioritaire toegang en extra opslagruimte te ontgrendelen."
             },
             "connection_failure": {
-                "title": "Verbinding met de server verbroken.",
+                "title": "Verbinding met de server verloren.",
                 "sub_title": "Controleer uw internetverbinding en probeer het opnieuw.",
-                "text": "Als het probleem blijft voortduren, ververs de pagina en probeer het later opnieuw."
+                "text": "Als het probleem aanhoudt, vernieuw de pagina en probeer het later opnieuw."
             },
             "timeout": {
-                "title": "Verwerking duurt langer dan verwacht.",
+                "title": "Verwerken duurt langer dan verwacht.",
                 "sub_title": "Uw bestand kon niet binnen de verwachte tijd worden verwerkt.",
-                "text": "Wacht een paar minuten en probeer het opnieuw. Grote of complexe bestanden kunnen meer verwerkingstijd vereisen."
+                "text": "Wacht een paar minuten en probeer het opnieuw. Grote of complexe bestanden kunnen extra verwerkingstijd vereisen."
             },
             "file_damaged": {
-                "title": "Het bestand blijkt beschadigd of correupt te zijn.",
+                "title": "Het bestand lijkt beschadigd of corrupt te zijn.",
                 "sub_title": "We konden het geüploade bestand niet lezen of verwerken.",
-                "text": "Controleer of het bestand correct op uw apparaat geopend kan worden en probeer het opnieuw te uploaden."
+                "text": "Controleer of het bestand op uw apparaat correct geopend kan worden en probeer het opnieuw te uploaden."
             },
             "unsupported_format": {
-                "title": "Bestandsformaat wordt niet ondersteund.",
+                "title": "Bestandsindeling wordt niet ondersteund.",
                 "sub_title": "Dit bestandstype wordt momenteel niet ondersteund.",
-                "text": "Converteer het bestand naar een ondersteund formaat en probeer het opnieuw."
+                "text": "Converteer het bestand naar een ondersteunde indeling en probeer het opnieuw."
             },
             "empty_file": {
                 "title": "Het geüploade bestand is leeg.",
@@ -125,7 +125,7 @@
             "upload_failed": {
                 "title": "Bestand uploaden mislukt.",
                 "sub_title": "We konden uw bestand niet uploaden.",
-                "text": "Probeer het opnieuw. Als het probleem blijft, controleer dan uw internetverbinding of ververs de pagina."
+                "text": "Probeer het opnieuw. Als het probleem blijft bestaan, controleer dan uw internetverbinding of ververs de pagina."
             },
             "processing_failed": {
                 "title": "Bestand verwerken mislukt.",
@@ -134,7 +134,7 @@
             },
             "default": {
                 "title": "Er is iets misgegaan bij het verwerken van uw aanvraag.",
-                "sub_title": "Ons team is geïnformeerd en werkt aan het oplossen van het probleem.",
+                "sub_title": "Ons team is geïnformeerd en werkt aan een oplossing.",
                 "text": "Probeer het later opnieuw."
             }
         },
@@ -147,17 +147,17 @@
             },
             "email": {
                 "title": "Delen via e-mail",
-                "text": "De gedeelde link wordt naar het opgegeven e-mailadres gestuurd",
-                "progress": "E-mail wordt verzonden. Een ogenblik geduld...",
+                "text": "De gedeelde link wordt verzonden naar het opgegeven e-mailadres",
+                "progress": "E-mail wordt verzonden. Even geduld aub...",
                 "success": "E-mail succesvol verzonden!"
             }
         },
         "save_to_drive": {
             "title": "Opslaan in Drive",
-            "progress": "Bestand wordt geüpload naar Conholdate Drive. Een ogenblik geduld...",
-            "success": "Bestand succesvol opgeslagen in uw Drive-account.",
+            "progress": "Bestand wordt geüpload naar Conholdate Drive. Even geduld aub...",
+            "success": "Bestand is succesvol opgeslagen in uw Drive-account.",
             "go_to_acc": "Ga naar uw <a href='${url}' class='text-blue-2-500'>account</a>",
-            "sign_up": "Om bestanden op te slaan in uw Drive-account moet u zich eerst <a href='${signIn}' class='text-blue-2-500'>aanmelden</a> of <a href='${signUp}' class='text-blue-2-500'>registreren</a>."
+            "sign_up": "Om bestanden op te slaan in uw Drive-account moet u eerst <a href='${signIn}' class='text-blue-2-500'>inloggen</a> of <a href='${signUp}' class='text-blue-2-500'>registreren</a>."
         }
     }
 }

@@ -1,51 +1,51 @@
 {
     "buttons": {
         "copyLink": "QA 复制链接",
-        "copyText": "复制文本",
+        "copyText": "复制文本测试",
         "download": "下载",
         "uploadDocument": "上传文档",
-        "refresh": "上传另一个文件 测试",
-        "learnMore": "了解详情",
-        "saveToDrive": "保存到云盘 测试",
+        "refresh": "上传另一个文件测试",
+        "learnMore": "了解更多",
+        "saveToDrive": "保存到云端硬盘测试",
         "tryItNow": "立即试用",
-        "pricingInfo": "价格信息"
+        "pricingInfo": "定价信息"
     },
     "upload": {
         "processing": "处理中，请稍候..",
-        "coming_soon": "即将上线",
-        "some_new_property": "新值将在此处全部完成",
-        "dran_n_drop": "拖拽或点击选择文件",
-        "max_file_size": "最大文件大小 <strong>${file-size-limit}</strong> MB",
-        "privacy": "点击上传按钮或上传文件即表示您同意我们的<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>隐私政策</a>和<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>服务条款</a>",
+        "coming_soon": "即将推出",
+        "some_new_property": "新值将在此处显示，全部完成",
+        "dran_n_drop": "拖放或点击以选择文件",
+        "max_file_size": "最大文件大小：<strong>${file-size-limit}</strong> MB",
+        "privacy": "点击上传按钮或上传文档即表示您同意我们的<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>隐私政策</a>和<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>服务条款</a>",
         "promo": {
             "text": "通过<strong>免费版</strong>、<strong>基础版</strong>或<strong>专业版</strong>订阅获取更多功能！"
         }
     },
     "result": {
         "success_h1": "文件上传并处理成功",
-        "success_h2": "您的文件已处理完毕，可下载。此处为一些文本",
-        "error": "文件上传与处理失败",
+        "success_h2": "您的文件已处理完毕，可随时下载。此处为占位文本",
+        "error": "文件上传及处理失败",
         "fileSent": "文件已发送至",
         "reuploadTitle": "上传另一个文件",
-        "reuploadDescription": "处理新文档",
+        "reuploadDescription": "处理一份新文档",
         "feedbackTitle": "提交反馈",
         "feedbackDescription": "帮助我们改进工具",
-        "feedbackThanks": "感谢您提交反馈！",
+        "feedbackThanks": "感谢您留下反馈！",
         "contactUsTitle": "联系我们",
-        "contactUsDescription": "我们随时为您提供帮助",
+        "contactUsDescription": "我们随时为您效劳",
         "promoTitle": "立即加入 Conholdate Drive",
-        "promoText": "使用 Conholdate Drive 为您的工作赋能——这是集存储、编辑和签署文档于一体的全方位云服务。安全、无广告、易于使用。立即加入，免费开始使用。",
+        "promoText": "借助 Conholdate Drive 为您赋能——这是一站式云端平台，支持文档的存储、编辑与签名。安全可靠、无广告、操作简便。立即加入，免费开始使用。",
         "promoLink": "立即加入",
         "fileSaved": "文件已保存至您的存储空间",
-        "authorize": "请先通过以下 <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>链接</a> 对您的 Drive 进行授权"
+        "authorize": "请先通过此<a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>链接</a>授权您的 Drive"
     },
     "titles": {
-        "mostPopular": "热门应用",
+        "mostPopular": "最受欢迎",
         "topApps": "{%s} 在线应用",
         "moreApps": "更多应用",
         "explore": "探索其他应用",
-        "howTo": "如何操作",
-        "faq": "常见问题解答",
+        "howTo": "如何使用",
+        "faq": "常见问题",
         "documentsOnline": "在线文档",
         "apps": "应用程序",
         "online": "在线服务",
@@ -53,29 +53,29 @@
     },
     "structuredData": {
         "videoDesc": "如何{%a} {%f}的视频教程",
-        "howToDesc": "{%a} {%f} 免费使用，快速安全的在线文档{%p}"
+        "howToDesc": "免费{%a} {%f}，快速安全的在线文档{%p}"
     },
     "menuLinks": {
         "overview": "概览",
         "moreFormats": "更多格式",
-        "moreApps": "更多应用",
-        "howTo": "如何操作",
+        "moreApps": "更多应用程序",
+        "howTo": "如何使用",
         "faq": "常见问题"
     },
     "promo": {
         "title": "试用 Conholdate Drive",
-        "description": "立即免费开启 Conholdate Drive 之旅，畅享一个干净、无广告的工作空间。其界面设计直观易用，让文件管理变得轻松高效。无论您需要我们免费版中的基本功能，基础版带来的更高灵活性，还是专业版提供的全部高级功能，Conholdate Drive 都能随需扩展——从第一天起，便为您提供无缝、无干扰的卓越体验。",
+        "description": "免费开启 Conholdate Drive 之旅，探索由直观 UI/UX 打造的干净、无广告工作空间，让文件管理变得轻松高效。无论您需要我们免费版中的基础功能、基础版提供的更高灵活性，还是专业版中的全部高级功能，Conholdate Drive 都能随您的需求共同成长，自第一天起便为您提供无缝、无干扰的体验。",
         "buttonText": "了解更多",
         "wantMore": "想要更多功能？"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "选择源语言 → 目标语言",
+            "selectSourceAndDesitinationLangs": "选择源语言 -> 目标语言",
             "selectDestenationLangs": "选择目标语言",
             "pdf": {
                 "experimental": {
                     "title": "实验性 PDF 翻译",
-                    "description": "为实现更高质量的 PDF 翻译，此选项采用先进的处理技术，更好地保留原文档的布局、格式及视觉效果。虽然处理时间可能稍长，但通常能产出更精准、更完善的翻译结果，尤其适用于结构复杂的 PDF 文档。"
+                    "description": "为获得更高质量的 PDF 翻译，本选项采用高级处理方法，更好地保留原始文档的布局、格式和视觉效果。虽然处理时间可能稍长，但通常能产出更准确、更精致的结果，尤其适用于复杂 PDF 文档。"
                 }
             }
         }
@@ -85,37 +85,37 @@
             "file_empty": {
                 "title": "该文件为空。",
                 "sub_title": "所选文件不包含任何数据（0 字节）。",
-                "text": "请选取一个包含内容的文件并重试。"
+                "text": "请选择一个包含内容的文件，然后重试。"
             },
             "file_too_big": {
-                "title": "哎呀！该文件太大了。",
-                "sub_title": "您的文件超过了 ${file-size-limit} MB 的上传限制。",
-                "text": "升级您的套餐，即可上传和处理更大的文件，享受更快的性能、高级 AI 工具、更多存储空间以及增强的分享功能。"
+                "title": "哎呀！该文件过大。",
+                "sub_title": "您的文件超出 ${file-size-limit} MB 的上传限制。",
+                "text": "升级您的套餐以上传和处理更大的文件，享受更快的性能、高级人工智能工具、额外存储空间以及增强的共享功能。"
             },
             "daily_operations_limit": {
-                "title": "已达每日限制。",
-                "sub_title": "您已达到当前套餐的每日处理限制。",
-                "text": "请明日再试，或升级您的订阅以提高每日限制、解锁更快的处理速度、优先访问权限及额外存储空间。"
+                "title": "已达每日限额。",
+                "sub_title": "您已达到当前套餐的每日处理限额。",
+                "text": "请明天再试，或升级您的订阅以提高每日限额、解锁更快的处理速度、优先访问权限以及额外存储空间。"
             },
             "connection_failure": {
                 "title": "与服务器的连接已断开。",
                 "sub_title": "请检查您的网络连接，然后重试。",
-                "text": "如果问题持续存在，请刷新页面并稍后重试。"
+                "text": "如果问题持续存在，请刷新页面，稍后重试。"
             },
             "timeout": {
-                "title": "处理耗时超出预期。",
+                "title": "处理时间超出预期。",
                 "sub_title": "您的文件未能在预期时间内完成处理。",
                 "text": "请等待几分钟后重试。大文件或复杂文件可能需要更长的处理时间。"
             },
             "file_damaged": {
-                "title": "文件似乎已损坏或损坏。",
+                "title": "该文件似乎已损坏或损坏。",
                 "sub_title": "我们无法读取或处理您上传的文件。",
-                "text": "请验证该文件是否能在您的设备上正确打开，然后重新上传。"
+                "text": "请确认该文件在您的设备上能正常打开，然后重试上传。"
             },
             "unsupported_format": {
                 "title": "不支持的文件格式。",
                 "sub_title": "当前不支持此文件类型。",
-                "text": "请将文件转换为受支持的格式后再试一次。"
+                "text": "请将文件转换为受支持的格式后重试。"
             },
             "empty_file": {
                 "title": "上传的文件为空。",
@@ -130,12 +130,12 @@
             "processing_failed": {
                 "title": "文件处理失败。",
                 "sub_title": "处理您的文件时发生意外错误。",
-                "text": "请稍后重试，或上传其他文件。"
+                "text": "请稍后再试，或上传其他文件。"
             },
             "default": {
                 "title": "处理您的请求时出现问题。",
-                "sub_title": "我们的团队已收到通知，正着手解决该问题。",
-                "text": "请稍后重试。"
+                "sub_title": "我们的团队已收到通知，正在努力解决该问题。",
+                "text": "请稍后再试。"
             }
         },
         "share": {
@@ -147,17 +147,17 @@
             },
             "email": {
                 "title": "通过电子邮件分享",
-                "text": "分享链接将发送至指定邮箱",
-                "progress": "正在发送电子邮件。请稍候...",
-                "success": "电子邮件已成功发送！"
+                "text": "共享链接将发送至指定邮箱",
+                "progress": "正在发送邮件。请稍候...",
+                "success": "邮件发送成功！"
             }
         },
         "save_to_drive": {
-            "title": "保存到网盘",
-            "progress": "正在将文件上传至 Conholdate 网盘。请稍候...",
-            "success": "文件已成功保存至您的网盘账户。",
-            "go_to_acc": "前往您的 <a href='${url}' class='text-blue-2-500'>账户</a>",
-            "sign_up": "要将文件保存至您的网盘账户，您需先 <a href='${signIn}' class='text-blue-2-500'>登录</a> 或 <a href='${signUp}' class='text-blue-2-500'>注册</a>。"
+            "title": "保存到云盘",
+            "progress": "正在将文件上传至Conholdate云盘。请稍候...",
+            "success": "文件已成功保存至您的云盘账户中。",
+            "go_to_acc": "前往您的<a href='${url}' class='text-blue-2-500'>账户</a>",
+            "sign_up": "要将文件保存至您的云盘账户，您需先<a href='${signIn}' class='text-blue-2-500'>登录</a>或<a href='${signUp}' class='text-blue-2-500'>注册</a>。"
         }
     }
 }
