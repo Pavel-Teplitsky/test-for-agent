@@ -6,76 +6,76 @@
         "uploadDocument": "上傳文件",
         "refresh": "上傳另一個檔案測試",
         "learnMore": "深入了解",
-        "saveToDrive": "儲存至 Drive 測試",
+        "saveToDrive": "儲存至雲端硬碟測試",
         "tryItNow": "立即試用",
         "pricingInfo": "定價資訊"
     },
     "upload": {
-        "processing": "處理中，請稍候..",
+        "processing": "處理中，請稍候.. fer",
         "coming_soon": "即將推出",
-        "some_new_property": "新值將在此處顯示，全部完成",
+        "some_new_property": "新值將於此顯示全部完成測試",
         "dran_n_drop": "拖曳或點選以選擇檔案",
-        "max_file_size": "檔案大小上限 <strong>${file-size-limit}</strong> MB",
-        "privacy": "點選上傳按鈕或上傳文件即表示您同意我們的 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>隱私權政策</a> 與 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>服務條款</a>",
+        "max_file_size": "檔案大小上限：<strong>${file-size-limit}</strong> MB",
+        "privacy": "點選上傳按鈕或上傳文件即表示您同意我們的<a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>隱私政策</a>與<a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>服務條款</a>",
         "promo": {
-            "text": "擁有 <strong>免費版</strong>、<strong>基礎版</strong> 或 <strong>專業版</strong> 訂閱，即可獲取更多功能！"
+            "text": "透過 <strong>免費版</strong>、<strong>基礎版</strong> 或 <strong>專業版</strong> 訂閱方案獲得更多功能！"
         }
     },
     "result": {
         "success_h1": "檔案已成功上傳並處理完畢",
-        "success_h2": "您的檔案已完成處理，即可下載。此處為一些文字",
+        "success_h2": "您的檔案已完成處理，可開始下載。some text here",
         "error": "檔案上傳與處理失敗",
-        "fileSent": "檔案已發送至",
+        "fileSent": "檔案已傳送至",
         "reuploadTitle": "上傳另一個檔案",
-        "reuploadDescription": "處理新文件",
-        "feedbackTitle": "提供意見回饋",
+        "reuploadDescription": "處理新的文件",
+        "feedbackTitle": "提供回饋意見",
         "feedbackDescription": "協助我們改善工具",
-        "feedbackThanks": "感謝您留下回饋！",
+        "feedbackThanks": "感謝您留下意見回饋！",
         "contactUsTitle": "聯絡我們",
         "contactUsDescription": "我們隨時為您提供協助",
         "promoTitle": "立即加入 Conholdate Drive",
-        "promoText": "借助 Conholdate Drive 賦能您的工作——這是一款集文件存儲、編輯與簽署於一體的全方位雲端解決方案。安全可靠、無廣告干擾、操作簡便。立即加入，免費上手！",
+        "promoText": "運用 Conholdate Drive 強化您的工作效率——這是一站式的雲端平台，支援文件的儲存、編輯與電子簽署。安全可靠、無廣告干擾、操作簡便。現在加入即可免費啟用。",
         "promoLink": "立即加入",
-        "fileSaved": "文件已儲存至您的儲存空間",
-        "authorize": "請先透過此<a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>連結</a>為您的 Drive 帳號完成授權"
+        "fileSaved": "檔案已儲存至您的儲存空間",
+        "authorize": "請先透過此<a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>連結</a>對您的 Drive 進行授權"
     },
     "titles": {
-        "mostPopular": "熱門排行",
+        "mostPopular": "熱門應用",
         "topApps": "{%s} 線上應用",
         "moreApps": "更多應用",
         "explore": "探索其他應用",
-        "howTo": "如何使用",
+        "howTo": "操作說明",
         "faq": "常見問題",
         "documentsOnline": "線上文件",
         "apps": "應用程式",
-        "online": "線上服務",
+        "online": "線上",
         "about": "關於"
     },
     "structuredData": {
-        "videoDesc": "關於{%a} {%f}的影片教學",
-        "howToDesc": "免費使用{%a} {%f}，快速又安全的線上文件{%p}"
+        "videoDesc": "如何 {%a} {%f} 的影片教學",
+        "howToDesc": " {%a} {%f} 免費又快速安全的線上文件 {%p}"
     },
     "menuLinks": {
         "overview": "概覽",
         "moreFormats": "更多格式",
         "moreApps": "更多應用程式",
-        "howTo": "如何使用",
+        "howTo": "操作說明",
         "faq": "常見問題"
     },
     "promo": {
         "title": "試用 Conholdate Drive",
-        "description": "免費開始您的 Conholdate Drive 之旅，探索以直觀 UI/UX 打造的整潔、無廣告工作空間，讓檔案管理變得輕鬆自如。無論您需要我們「免費方案」的基本功能、「基礎方案」的更多彈性，還是「專業方案」的完整進階功能，Conholdate Drive 都能伴隨您的需求成長，從第一天起便提供流暢、無干擾的使用體驗。",
+        "description": "立即免費開始使用 Conholdate Drive，體驗以直觀 UI/UX 打造的清爽無廣告工作空間，讓檔案管理輕鬆自如。無論您是需要 Basic 方案提供的基礎功能、Basic 方案提供的更高靈活性，還是 Pro 方案提供的完整高級功能，Conholdate Drive 都能隨您的需求一同成長，從第一日起就為您帶來無干擾、流暢無阻的使用體驗。",
         "buttonText": "了解更多",
-        "wantMore": "還需要更多功能？"
+        "wantMore": "想要更多功能？"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "選擇來源 → 目標語言",
+            "selectSourceAndDesitinationLangs": "選擇來源語言 → 目標語言",
             "selectDestenationLangs": "選擇目標語言",
             "pdf": {
                 "experimental": {
                     "title": "實驗性 PDF 翻譯",
-                    "description": "為實現更高品質的 PDF 翻譯，此選項採用進階處理技術，更佳地保留原始文件的版面配置、格式與視覺呈現。雖然處理時間可能略長，但通常能提供更準確、更精緻的結果，特別適用於結構複雜的 PDF 檔案。"
+                    "description": "為獲得更高品質的 PDF 翻譯，此選項採用進階處理技術，能更精確地保留原文檔的版面配置、格式與視覺效果。儘管處理時間可能略長，但通常能提供更準確、精緻的結果，特別適用於複雜 PDF 文件。"
                 }
             }
         }
@@ -83,44 +83,44 @@
     "dialogs": {
         "errors": {
             "file_empty": {
-                "title": "該檔案為空白。",
+                "title": "該檔案為空。",
                 "sub_title": "所選檔案不含任何資料（0 位元組）。",
-                "text": "請選擇含內容的檔案後重試。"
+                "text": "請選擇一份含有內容的檔案後重試。"
             },
             "file_too_big": {
                 "title": "哎呀！該檔案過大。",
-                "sub_title": "您的檔案大小超過 ${file-size-limit} MB 的上傳限制。",
-                "text": "升級您的方案以支援上傳及處理更大檔案，享受更快的處理速度、進階 AI 工具、額外儲存空間與強化的分享功能。"
+                "sub_title": "您的檔案超過了 ${file-size-limit} MB 的上傳上限。",
+                "text": "升級您的方案即可上傳與處理更大的檔案，享受更快的效能、進階 AI 工具、更多儲存空間與強化版的分享功能。"
             },
             "daily_operations_limit": {
-                "title": "已達每日限制。",
-                "sub_title": "您已達成現行方案的每日處理上限。",
-                "text": "請於明日再次嘗試，或升級您的訂閱方案以提高每日處理限額、解鎖更快處理速度、優先存取權及額外儲存空間。"
+                "title": "已達每日上限。",
+                "sub_title": "您已達現行方案的每日處理上限。",
+                "text": "請改日再試，或升級您的訂閱方案以提高每日處理上限，解鎖更快處理速度、優先存取權及更多儲存空間。"
             },
             "connection_failure": {
                 "title": "與伺服器的連線中斷。",
-                "sub_title": "請檢查您的網路連線狀態後重試。",
-                "text": "若問題持續，請重新整理頁面後再試一次。"
+                "sub_title": "請檢查您的網路連線後重試。",
+                "text": "若問題持續，請重新整理頁面並稍後再試。"
             },
             "timeout": {
-                "title": "處理耗時超出預期。",
+                "title": "處理時間比預期長。",
                 "sub_title": "您的檔案未能於預期時間內完成處理。",
-                "text": "請等待數分鐘後再次嘗試。較大或較複雜的檔案可能需要額外的處理時間。"
+                "text": "請等待幾分鐘後再試。較大或較複雜的檔案可能需要額外的處理時間。"
             },
             "file_damaged": {
-                "title": "檔案似乎已損毀或損壞。",
+                "title": "檔案似乎已損壞或毀損。",
                 "sub_title": "我們無法讀取或處理您上傳的檔案。",
-                "text": "請確認該檔案在您的裝置上可正常開啟，並再次嘗試上傳。"
+                "text": "請確認該檔案可在您的裝置上正確開啟，然後再試一次。"
             },
             "unsupported_format": {
                 "title": "不支援的檔案格式。",
-                "sub_title": "此檔案類型目前不受支援。",
+                "sub_title": "此檔案類型目前不支援。",
                 "text": "請將檔案轉換為支援的格式後再試一次。"
             },
             "empty_file": {
                 "title": "上傳的檔案為空。",
                 "sub_title": "所選檔案不包含任何資料。",
-                "text": "請選擇有效的檔案後再試一次。"
+                "text": "請選取一個有效的檔案，然後再試一次。"
             },
             "upload_failed": {
                 "title": "檔案上傳失敗。",
@@ -133,8 +133,8 @@
                 "text": "請稍後再試，或上傳其他檔案。"
             },
             "default": {
-                "title": "處理您的要求時發生錯誤。",
-                "sub_title": "我們的團隊已收到通知，正在努力解決此問題。",
+                "title": "處理您的請求時發生錯誤。",
+                "sub_title": "我們的團隊已收到通知，正在設法解決此問題。",
                 "text": "請稍後再試。"
             }
         },
@@ -142,22 +142,22 @@
             "title": "分享",
             "link": {
                 "title": "透過連結分享",
-                "text": "從輸入框複製連結，或點擊「複製到剪貼簿」按鈕",
+                "text": "請從輸入框複製連結，或點擊「複製到剪貼簿」按鈕",
                 "success": "連結已複製到剪貼簿"
             },
             "email": {
                 "title": "透過電子郵件分享",
                 "text": "分享連結將寄送至指定的電子郵件地址",
-                "progress": "正在傳送電子郵件。請稍候...",
-                "success": "電子郵件已成功送出！"
+                "progress": "正在發送電子郵件。請稍候...",
+                "success": "電子郵件已成功發送！"
             }
         },
         "save_to_drive": {
-            "title": "儲存至 Google 雲端硬碟",
-            "progress": "正在上傳檔案至 Conholdate 雲端硬碟。請稍候...",
-            "success": "檔案已成功儲存至您的雲端硬碟帳戶。",
-            "go_to_acc": "請前往您的 <a href='${url}' class='text-blue-2-500'>帳戶</a>",
-            "sign_up": "如需將檔案儲存至您的雲端硬碟帳戶，您需先 <a href='${signIn}' class='text-blue-2-500'>登入</a> 或 <a href='${signUp}' class='text-blue-2-500'>註冊</a>。"
+            "title": "儲存至 Drive",
+            "progress": "正在上傳檔案至 Conholdate Drive。請稍候...",
+            "success": "檔案已成功儲存至您的 Drive 帳戶。",
+            "go_to_acc": "前往您的 <a href='${url}' class='text-blue-2-500'>帳戶</a>",
+            "sign_up": "如需將檔案儲存至您的 Drive 帳戶，您需先<a href='${signIn}' class='text-blue-2-500'>登入</a>或<a href='${signUp}' class='text-blue-2-500'>註冊</a>。"
         }
     }
 }

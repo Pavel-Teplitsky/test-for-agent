@@ -1,49 +1,49 @@
 {
     "buttons": {
         "copyLink": "Kopírovať odkaz",
-        "copyText": "Kopírovať text test",
+        "copyText": "Kopírovať text",
         "download": "Stiahnuť",
         "uploadDocument": "Nahrať dokument",
-        "refresh": "Nahrať ďalší súbor test",
-        "learnMore": "Zistiť viac",
-        "saveToDrive": "Uložiť do diskovej služby test",
+        "refresh": "Nahrať ďalší súbor",
+        "learnMore": "Zobraziť viac",
+        "saveToDrive": "Uložiť do Disku",
         "tryItNow": "Vyskúšať teraz",
         "pricingInfo": "Informácie o cene"
     },
     "upload": {
-        "processing": "Spracúva sa, čakajte prosím..",
+        "processing": "Spracováva sa, čakajte prosím...",
         "coming_soon": "Už čoskoro",
         "some_new_property": "Tu bude nová hodnota, všetko hotovo",
-        "dran_n_drop": "Presunte a pustite alebo kliknite na výber súborov",
+        "dran_n_drop": "Presunte alebo kliknite na výber súborov",
         "max_file_size": "Max. veľkosť súboru <strong>${file-size-limit}</strong> MB",
-        "privacy": "Kliknutím na tlačidlo nahrávania alebo nahratím dokumentu súhlasíte s našimi <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Zásadami ochrany osobných údajov</a> a <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Smluvnými podmienkami</a>",
+        "privacy": "Kliknutím na tlačidlo nahrávania alebo nahratím dokumentu súhlasíte s našimi <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Zásadami ochrany osobných údajov</a> a <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Zmluvnými podmienkami</a>",
         "promo": {
-            "text": "Získajte viac s predplatnými <strong> zdarma</strong>, <strong>základné</strong> alebo <strong>profesionálne</strong>!"
+            "text": "Získajte viac s predplatnými <strong> zdarma</strong>, <strong>Základné</strong> alebo <strong>Profesionálne</strong>!"
         }
     },
     "result": {
-        "success_h1": "Súbor úspešne nahraný a spracovaný",
-        "success_h2": "Váš súbor bol spracovaný a je pripravený na stiahnutie. niektorý text tu",
-        "error": "Nahrávanie a spracovanie súboru zlyhalo",
-        "fileSent": "Súbor bol odoslaný na",
+        "success_h1": "Súbor úspešne nahratý a spracovaný",
+        "success_h2": "Váš súbor bol spracovaný a je pripravený na stiahnutie. nejaký text tu",
+        "error": "Nahratie a spracovanie súboru zlyhalo",
+        "fileSent": "Súbor bol odoslaný do",
         "reuploadTitle": "Nahrať ďalší súbor",
         "reuploadDescription": "Spracovať nový dokument",
-        "feedbackTitle": "Odošlite spätnú väzbu",
-        "feedbackDescription": "Pomôžte nám vylepšiť naše nástroje",
-        "feedbackThanks": "Ďakujeme za odoslanie spätnej väzby!",
+        "feedbackTitle": "Ponechať spätnú väzbu",
+        "feedbackDescription": "Pomôžte nám zlepšiť naše nástroje",
+        "feedbackThanks": "Ďakujeme za spätnú väzbu!",
         "contactUsTitle": "Kontaktujte nás",
         "contactUsDescription": "Tu sme, aby sme vám pomohli",
         "promoTitle": "Pripojte sa k Conholdate Drive už dnes",
-        "promoText": "Zjednodušte si prácu s Conholdate Drive – jednotným riešením v cloude na ukladanie, úpravu a podpisovanie dokumentov. Zabezpečené, bez reklám a ľahko použiteľné. Pripojte sa už dnes a začnite zadarmo.",
-        "promoLink": "Pripojiť sa teraz",
-        "fileSaved": "Súbor bol uložený do vášho úložiska",
-        "authorize": "Najprv sa prosím prihláste do svojho účtu Drive prostredníctvom tohto <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>odkazu</a>"
+        "promoText": "Vybudujte si prácu pomocou Conholdate Drive — všetko v jednom cloude na ukladanie, úpravu a podpisovanie dokumentov. Bezpečné, bez reklám a ľahké na použitie. Pripojte sa už dnes a začnite zadarmo.",
+        "promoLink": "Pripojiť teraz",
+        "fileSaved": "Súbor bol uložený do vašej úložnej priestorov",
+        "authorize": "Najskôr sa prosím autorizujte do svojho Drive pomocou tohto <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>odkazu</a>"
     },
     "titles": {
         "mostPopular": "Najpopulárnejšie",
-        "topApps": "Online aplikácie {%s}",
+        "topApps": "{%s} online aplikácie",
         "moreApps": "Ďalšie aplikácie",
-        "explore": "Prezrieť si ďalšie aplikácie",
+        "explore": "Preskúmať ďalšie aplikácie",
         "howTo": "Ako na to",
         "faq": "Často kladené otázky",
         "documentsOnline": "dokumenty online",
@@ -52,8 +52,8 @@
         "about": "O nás"
     },
     "structuredData": {
-        "videoDesc": "Video návod, ako {%a} {%f}",
-        "howToDesc": "{%a} {%f} zadarmo s rýchlym a bezpečným online dokumentovým {%p}"
+        "videoDesc": "Video návod na {%a} {%f}",
+        "howToDesc": "{%a} {%f} zadarmo s rýchlym a bezpečným online dokumentom {%p}"
     },
     "menuLinks": {
         "overview": "prehľad",
@@ -64,18 +64,18 @@
     },
     "promo": {
         "title": "Vyskúšajte Conholdate Drive",
-        "description": "Začnite svoju cestu s Conholdate Drive zadarmo a objavte čistý, bezreklamný pracovný priestor vytvorený s intuitívnym rozhraním UI/UX, ktoré zjednodušuje správu súborov. Či už potrebujete základné funkcie v Bežnom pláne, väčšiu flexibilitu v pláne Základný alebo úplnú silu pokročilých funkcií v pláne Pro, Conholdate Drive rastie spolu s vašimi potrebami – poskytuje vám plynulý, bezrušivý zážitok už od prvého dňa.",
+        "description": "Začnite svoju cestu s Conholdate Drive zadarmo a objavte čistý, bezreklamný pracovný priestor vytvorený s intuitívnym UI/UX, ktorý uľahčuje správu súborov. Či už potrebujete základné funkcie v bezplatnom pláne, viac flexibility v pláne Basic alebo úplnú silu rozšírených funkcií v Pro, Conholdate Drive rastie spolu s vašimi potrebami – poskytujúc vám bezproblémový, bez rušivých prvkov zážitok už od prvého dňa.",
         "buttonText": "Zistiť viac",
         "wantMore": "Chcete viac?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Vybrať jazyk zdroja -> cieľový jazyk",
-            "selectDestenationLangs": "Vybrať cieľový jazyk",
+            "selectSourceAndDesitinationLangs": "Vyberte jazyk zdroja -> cieľový jazyk",
+            "selectDestenationLangs": "Vyberte cieľový jazyk",
             "pdf": {
                 "experimental": {
                     "title": "Experimentálny preklad PDF",
-                    "description": "Pre vyššiu kvalitu prekladu PDF táto možnosť využíva pokročilú metódu spracovania, ktorá lepšie zachováva pôvodný rozloženie dokumentu, formátovanie a vizuálny vzhľad. Aj keď môže trvať o niečo dlhšie, zvyčajne poskytuje presnejšie a dokonalejšie výsledky, najmä pre zložité PDF dokumenty."
+                    "description": "Pre vyššiu kvalitu prekladu PDF tento režim využíva pokročilú metódu spracovania, ktorá lepšie zachováva rozloženie, formátovanie a vizuálny vzhľad pôvodného dokumentu. Aj keď môže trvať o niečo dlhšie, zvyčajne poskytuje presnejšie a prepracovanejšie výsledky, najmä pre zložité PDF dokumenty."
                 }
             }
         }
@@ -85,37 +85,37 @@
             "file_empty": {
                 "title": "Tento súbor je prázdny.",
                 "sub_title": "Vybraný súbor neobsahuje žiadne údaje (0 bajtov).",
-                "text": "Vyberte súbor, ktorý obsahuje obsah, a skúste to znova."
+                "text": "Vyberte súbor obsahujúci dáta a skúste to znova."
             },
             "file_too_big": {
-                "title": "Jejda! Tento súbor je príliš veľký.",
-                "sub_title": "Vaš súbor prekračuje limit nahrávania ${file-size-limit} MB.",
-                "text": "Upgrade svojho plánu, aby ste mohli nahrávať a spracúvať väčšie súbory, využívať rýchlejšie výkony, pokročilé nástroje AI, rozšírené úložisko a vylepšené funkcie zdieľania."
+                "title": "Ups! Súbor je príliš veľký.",
+                "sub_title": "Váš súbor prekračuje limit nahrávania ${file-size-limit} MB.",
+                "text": "Aktualizujte si plán, aby ste mohli nahrávať a spracovávať väčšie súbory, využívať rýchlejší výkon, pokročilé AI nástroje, extra úložisko a rozšírené funkcie zdieľania."
             },
             "daily_operations_limit": {
                 "title": "Denný limit dosiahnutý.",
                 "sub_title": "Dosiahli ste denný limit spracovania pre váš aktuálny plán.",
-                "text": "Skúste to znova zajtra alebo si upgradnite predplatné, aby ste zvýšili denné limity, odomkli rýchlejšie spracovanie, získali prioritný prístup a pridali viac úložiska."
+                "text": "Skúste to prosím znova zajtra alebo si aktualizujte predplatné, aby ste zvýšili denné limity, odomkli rýchlejšie spracovanie, získali prioritu a extra úložisko."
             },
             "connection_failure": {
-                "title": "Spojenie so serverom bolo stratené.",
-                "sub_title": "Skontrolujte svoje internetové pripojenie a skúste to znova.",
+                "title": "Spojenie so serverom bolo ztratené.",
+                "sub_title": "Skontrolujte prosím svoje internetové pripojenie a skúste to znova.",
                 "text": "Ak problém pretrváva, obnovte stránku a skúste to neskôr znova."
             },
             "timeout": {
-                "title": "Spracovanie trvá dlhšie, než sa očakávalo.",
-                "sub_title": "Váš súbor sa nepodarilo spracovať v očakávanom čase.",
-                "text": "Počkajte niekoľko minút a skúste to znova. Veľké alebo zložité súbory môžu vyžadovať dlhší čas na spracovanie."
+                "title": "Spracovanie trvá dlhšie, ako bolo očakávané.",
+                "sub_title": "Váš súbor sa nepodarilo spracovať v predpokladanom čase.",
+                "text": "Počkajte niekoľko minút a skúste to znova. Veľké alebo zložité súbory môžu vyžadovať dlhšie spracovanie."
             },
             "file_damaged": {
-                "title": "Súbor je poškodený alebo nemožno použiť.",
+                "title": "Súbor sa zdá byť poškodený alebo nepoužiteľný.",
                 "sub_title": "Nepodarilo sa nám prečítať alebo spracovať nahraný súbor.",
-                "text": "Overte, či sa súbor na vašom zariadení otvára správne, a skúste ho znova nahrať."
+                "text": "Skontrolujte, či sa súbor otvára správne na vašom zariadení, a skúste ho znova nahrať."
             },
             "unsupported_format": {
                 "title": "Nepodporovaný formát súboru.",
                 "sub_title": "Tento typ súboru momentálne nie je podporovaný.",
-                "text": "Previesť súbor do podporovaného formátu a skúste to znova."
+                "text": "Skonvertujte súbor do podporovaného formátu a skúste to znova."
             },
             "empty_file": {
                 "title": "Nahraný súbor je prázdny.",
@@ -125,39 +125,39 @@
             "upload_failed": {
                 "title": "Nahrávanie súboru zlyhalo.",
                 "sub_title": "Nepodarilo sa nám nahrať váš súbor.",
-                "text": "Skúste to znova. Ak problém pretrváva, skontrolujte pripojenie na internet alebo obnovte stránku."
+                "text": "Skúste to znova. Ak problém pretrváva, skontrolujte pripojenie k internetu alebo obnovte stránku."
             },
             "processing_failed": {
                 "title": "Spracovanie súboru zlyhalo.",
                 "sub_title": "Počas spracovania vášho súboru sa vyskytla neočakávaná chyba.",
-                "text": "Prosím skúste to znova neskôr alebo nahrajte iný súbor."
+                "text": "Skúste to prosím neskôr alebo nahrajte iný súbor."
             },
             "default": {
                 "title": "Pri spracovaní vašej požiadavky sa vyskytla chyba.",
-                "sub_title": "Náš tím bol o chybe informovaný a pracuje na jej riešení.",
-                "text": "Prosím skúste to znova neskôr."
+                "sub_title": "Náš tím bol upozornený a pracuje na vyriešení problému.",
+                "text": "Skúste to prosím neskôr."
             }
         },
         "share": {
             "title": "Zdieľať",
             "link": {
                 "title": "Zdieľať cez odkaz",
-                "text": "Skopírujte odkaz z poľa alebo kliknite na tlačidlo Kopírovať do schránky",
-                "success": "Odkaz bol skopírovaný do schránky"
+                "text": "Skopírujte odkaz zo vstupného poľa alebo kliknite na tlačidlo Kopírovať do schránky",
+                "success": "Odkaz skopírovaný do schránky"
             },
             "email": {
-                "title": "Zdieľať e-mailom",
-                "text": "Odkaz na zdieľanie bude odoslaný na zadaný e-mail",
+                "title": "Zdieľať cez e-mail",
+                "text": "Odkaz na zdieľanie bude odoslaný na zadanú e-mailovú adresu",
                 "progress": "Odosielanie e-mailu. Čakajte prosím...",
                 "success": "E-mail bol úspešne odoslaný!"
             }
         },
         "save_to_drive": {
-            "title": "Uložiť do Disku",
-            "progress": "Nahrávam súbor do Conholdate Disku. Čakajte prosím...",
-            "success": "Súbor bol úspešne uložený do vášho účtu Disku.",
-            "go_to_acc": "Prejdite do svojho <a href='${url}' class='text-blue-2-500'>účtu</a>",
-            "sign_up": "Ak chcete ukladať súbory do svojho účtu Disku, musíte sa najskôr <a href='${signIn}' class='text-blue-2-500'>prihlásiť</a> alebo <a href='${signUp}' class='text-blue-2-500'>zaregistrovať</a>."
+            "title": "Uložiť do služby Drive",
+            "progress": "Nahráva sa súbor do Conholdate Drive. Čakajte prosím...",
+            "success": "Súbor bol úspešne uložený do vášho účtu služby Drive.",
+            "go_to_acc": "Prejdite na svoj <a href='${url}' class='text-blue-2-500'>účet</a>",
+            "sign_up": "Na uloženie súborov do vášho účtu služby Drive najskôr musíte <a href='${signIn}' class='text-blue-2-500'>prihlásiť</a> alebo sa <a href='${signUp}' class='text-blue-2-500'>zaregistrovať</a>."
         }
     }
 }

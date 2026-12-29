@@ -1,70 +1,70 @@
 {
     "buttons": {
         "copyLink": "Kopiuj link QA",
-        "copyText": "Kopiuj tekst testowy",
+        "copyText": "Kopiuj tekst test",
         "download": "Pobierz",
-        "uploadDocument": "Prześlij dokument",
-        "refresh": "Prześlij inny plik testowy",
+        "uploadDocument": "Wyślij dokument",
+        "refresh": "Wyślij inny plik test",
         "learnMore": "Dowiedz się więcej",
-        "saveToDrive": "Zapisz w Dysku testowy",
+        "saveToDrive": "Zapisz w Dysku test",
         "tryItNow": "Wypróbuj teraz",
         "pricingInfo": "Informacje o cenie"
     },
     "upload": {
-        "processing": "Przetwarzanie, proszę czekać…",
+        "processing": "Przetwarzanie, proszę czekać.. fer",
         "coming_soon": "Wkrótce",
-        "some_new_property": "Nowa wartość pojawi się tutaj, wszystko gotowe",
+        "some_new_property": "Nowa wartość pojawi się tutaj, wszystko gotowe test",
         "dran_n_drop": "Przeciągnij i upuść lub kliknij, aby wybrać pliki",
         "max_file_size": "Maks. rozmiar pliku <strong>${file-size-limit}</strong> MB",
-        "privacy": "Klikając przycisk przesyłania lub przesyłając dokument, wyrażasz zgodę na <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politykę Prywatności</a> oraz <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Warunki Usługi</a>",
+        "privacy": "Klikając przycisk przesyłania lub przesyłając dokument, wyrażasz zgodę na nasze <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politykę prywatności</a> oraz <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Warunki usługi</a>",
         "promo": {
-            "text": "Uzyskaj więcej dzięki subskrypcji <strong>Darmowej</strong>, <strong>Podstawowej</strong> lub <strong>Profesjonalnej</strong>!"
+            "text": "Uzyskaj więcej dzięki subskrypcji <strong>Bezpłatnej</strong>, <strong>Podstawowej</strong> lub <strong>Profesjonalnej</strong>!"
         }
     },
     "result": {
-        "success_h1": "Plik przesłano i przetworzono pomyślnie",
-        "success_h2": "Twój plik został przetworzony i jest gotowy do pobrania. Some text here",
-        "error": "Przesłanie i przetworzenie pliku nie powiodło się",
+        "success_h1": "Plik został przesłany i przetworzony pomyślnie",
+        "success_h2": "Twój plik został przetworzony i jest gotowy do pobrania. some text here",
+        "error": "Przesyłanie i przetwarzanie pliku zakończyły się niepowodzeniem",
         "fileSent": "Plik został wysłany do",
         "reuploadTitle": "Prześlij inny plik",
         "reuploadDescription": "Przetwórz nowy dokument",
         "feedbackTitle": "Zostaw opinię",
-        "feedbackDescription": "Pomóż nam ulepszyć nasze narzędzia",
+        "feedbackDescription": "Pomóż nam udoskonalić nasze narzędzia",
         "feedbackThanks": "Dziękujemy za przesłanie opinii!",
         "contactUsTitle": "Skontaktuj się z nami",
-        "contactUsDescription": "Jesteśmy tutaj, aby pomóc",
+        "contactUsDescription": "Jestemy tu, aby Ci pomóc",
         "promoTitle": "Dołącz do Conholdate Drive już dziś",
-        "promoText": "Wzmocnij swoją pracę dzięki Conholdate Drive — jednemu, kompleksowemu rozwiązaniu w chmurze do przechowywania, edytowania i podpisywania dokumentów. Bezpieczne, bez reklam i łatwe w użyciu. Dołącz już dziś i zacznij za darmo.",
+        "promoText": "Wzmocnij swoją pracę dzięki Conholdate Drive — jednemu z kompleksowych chmurowych rozwiązań do przechowywania, edycji i podpisywania dokumentów. Bezpieczne, bez reklam i łatwe w użyciu. Dołącz dziś i zacznij za darmo.",
         "promoLink": "Dołącz teraz",
         "fileSaved": "Plik został zapisany w Twoim magazynie",
-        "authorize": "Najpierw autoryzuj się w swoim Drive za pomocą tego <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>linka</a>"
+        "authorize": "Najpierw autoryzuj się w swoim Drive, korzystając z tego <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>linku</a>"
     },
     "titles": {
-        "mostPopular": "Najbardziej popularne",
-        "topApps": "Aplikacje online {%s}",
+        "mostPopular": "Najpopularniejsze",
+        "topApps": "{%s} Aplikacje Online",
         "moreApps": "Więcej aplikacji",
-        "explore": "Zobacz inne aplikacje",
-        "howTo": "Jak zrobić",
-        "faq": "Często zadawane pytania",
+        "explore": "Odkryj inne aplikacje",
+        "howTo": "Jak to zrobić",
+        "faq": "Najczęściej zadawane pytania",
         "documentsOnline": "dokumenty online",
         "apps": "Aplikacje",
         "online": "Online",
         "about": "O nas"
     },
     "structuredData": {
-        "videoDesc": "Samouczek wideo w jaki sposób {%a} {%f}",
-        "howToDesc": "{%a} {%f} za darmo dzięki szybkiemu i bezpiecznemu dokumentowi online {%p}"
+        "videoDesc": "Samouczek wideo na temat {%a} {%f}",
+        "howToDesc": "{%a} {%f} za darmo z szybkim i bezpiecznym online {%p}"
     },
     "menuLinks": {
-        "overview": "przegląd",
+        "overview": "podgląd",
         "moreFormats": "więcej formatów",
         "moreApps": "więcej aplikacji",
-        "howTo": "jak zrobić",
+        "howTo": "Jak to zrobić",
         "faq": "FAQ"
     },
     "promo": {
         "title": "Wypróbuj Conholdate Drive",
-        "description": "Rozpocznij swoją przygodę z Conholdate Drive za darmo i odkryj czystą, wolną od reklam przestrzeń roboczą zbudowaną z wykorzystaniem intuicyjnego interfejsu użytkownika, który ułatwia zarządzanie plikami. Niezależnie od tego, czy potrzebujesz podstawowych funkcji w darmowym planie, większej elastyczności w planie Basic, czy pełnej mocy zaawansowanych funkcji w planie Pro — Conholdate Drive rośnie wraz z Twoimi potrzebami, zapewniając od samego początku płynne i wolne od zakłóceń doświadczenie.",
+        "description": "Rozpocznij swoją przygodę z Conholdate Drive za darmo i odkrywaj czystą, wolną od reklam przestrzeń roboczą zbudowaną z intuicyjnym interfejsem użytkownika, który ułatwia zarządzanie plikami. Niezależnie od tego, czy potrzebujesz podstawowych funkcji w darmowym planie, większej elastyczności w planie Basic, czy pełnej mocy zaawansowanych funkcji w planie Pro, Conholdate Drive rośnie wraz z Twoimi potrzebami – zapewniając płynny, wolny od zakłóceń doświadczenie od samego początku.",
         "buttonText": "Dowiedz się więcej",
         "wantMore": "Potrzebujesz więcej?"
     },
@@ -75,7 +75,7 @@
             "pdf": {
                 "experimental": {
                     "title": "Eksperymentalne tłumaczenie PDF",
-                    "description": "Dla wyższej jakości tłumaczeń PDF ta opcja wykorzystuje zaawansowaną metodę przetwarzania, która lepiej zachowuje układ, formatowanie oraz wygląd oryginalnego dokumentu. Chociaż może to potrwać nieco dłużej, zazwyczaj zapewnia dokładniejsze i bardziej wysmukłone wyniki, szczególnie w przypadku skomplikowanych plików PDF."
+                    "description": "Aby uzyskać wyższą jakość tłumaczenia PDF, ta opcja wykorzystuje zaawansowaną metodę przetwarzania, która lepiej zachowuje układ, formatowanie oraz wizualny wygląd oryginalnego dokumentu. Mimo że może to zająć nieco więcej czasu, zwykle zapewnia bardziej dokładne i wyrafinowane wyniki, zwłaszcza w przypadku złożonych dokumentów PDF."
                 }
             }
         }
@@ -90,32 +90,32 @@
             "file_too_big": {
                 "title": "Ups! Ten plik jest zbyt duży.",
                 "sub_title": "Twój plik przekracza limit przesyłania ${file-size-limit} MB.",
-                "text": "Ulepsz swój plan, aby przesyłać i przetwarzać większe pliki, korzystać z szybszej wydajności, zaawansowanych narzędzi AI, dodatkowego miejsca na przechowywanie i rozszerzonych funkcji udostępniania."
+                "text": "Uaktualnij swój plan, aby przesyłać i przetwarzać większe pliki, cieszyć się szybszą wydajnością, zaawansowanymi narzędziami AI, dodatkową pamięcią oraz wzmocnionymi funkcjami udostępniania."
             },
             "daily_operations_limit": {
                 "title": "Osiągnięto dzienne ograniczenie.",
-                "sub_title": "Osiągnąłeś dzienny limit przetwarzania dla obecnego planu.",
-                "text": "Spróbuj ponownie jutro lub ulepsz subskrypcję, aby zwiększyć dzienne limity, uzyskać szybsze przetwarzanie, priorytetowy dostęp oraz dodatkowe miejsce na przechowywanie."
+                "sub_title": "Osiągnięto dzienne ograniczenie przetwarzania dla obecnego planu.",
+                "text": "Spróbuj ponownie jutro lub uaktualnij subskrypcję, aby zwiększyć dzienne limity, uzyskać szybsze przetwarzanie, priorytetowy dostęp oraz dodatkową pamięć."
             },
             "connection_failure": {
-                "title": "Połączenie z serwerem zostało utracone.",
-                "sub_title": "Sprawdź swoje połączenie z internetem i spróbuj ponownie.",
-                "text": "Jeśli problem będzie się powtarzał, odśwież stronę i spróbuj ponownie później."
+                "title": "Utracono połączenie z serwerem.",
+                "sub_title": "Sprawdź swoje połączenie z Internetem i spróbuj ponownie.",
+                "text": "Jeśli problem utrzymuje się, odśwież stronę i spróbuj ponownie później."
             },
             "timeout": {
                 "title": "Przetwarzanie trwa dłużej niż oczekiwano.",
-                "sub_title": "Plik nie mógł zostać przetworzony w przewidywanym czasie.",
-                "text": "Poczekaj kilka minut i spróbuj ponownie. Duże lub złożone pliki mogą wymagać dodatkowego czasu na przetwarzanie."
+                "sub_title": "Nie udało się przetworzyć pliku w oczekiwanym czasie.",
+                "text": "Zaczekaj kilka minut i spróbuj ponownie. Duże lub złożone pliki mogą wymagać dodatkowego czasu przetwarzania."
             },
             "file_damaged": {
-                "title": "Plik wygląda na uszkodzony lub usunięty.",
+                "title": "Plik wydaje się uszkodzony lub nieprawidłowy.",
                 "sub_title": "Nie udało się odczytać ani przetworzyć przesłanego pliku.",
-                "text": "Sprawdź, czy plik jest poprawnie otwierany na Twoim urządzeniu, i spróbuj przesłać go ponownie."
+                "text": "Sprawdź, czy plik otwiera się poprawnie na Twoim urządzeniu, i spróbuj przesłać go ponownie."
             },
             "unsupported_format": {
                 "title": "Nieobsługiwany format pliku.",
-                "sub_title": "Ten typ pliku nie jest obecnie obsługiwany.",
-                "text": "Przekonwertuj plik na obsługiwany format i spróbuj ponownie."
+                "sub_title": "Ten typ pliku jest obecnie nieobsługiwany.",
+                "text": "Konwertuj plik do obsługiwanego formatu i spróbuj ponownie."
             },
             "empty_file": {
                 "title": "Przesłany plik jest pusty.",
@@ -123,8 +123,8 @@
                 "text": "Wybierz prawidłowy plik i spróbuj ponownie."
             },
             "upload_failed": {
-                "title": "Przesyłanie pliku nie powiodło się.",
-                "sub_title": "Nie udało się przesłać Twojego pliku.",
+                "title": "Przesyłanie pliku zakończone niepowodzeniem.",
+                "sub_title": "Nie udało się przesłać pliku.",
                 "text": "Spróbuj ponownie. Jeśli problem będzie się powtarzał, sprawdź połączenie internetowe lub odśwież stronę."
             },
             "processing_failed": {
@@ -142,8 +142,8 @@
             "title": "Udostępnij",
             "link": {
                 "title": "Udostępnij za pomocą linku",
-                "text": "Skopiuj link z pola wprowadzenia lub kliknij przycisk „Skopiuj do schowka”",
-                "success": "Link skopiowany do schowka"
+                "text": "Skopiuj link z pola wprowadzania lub kliknij przycisk Skopiuj do schowka",
+                "success": "Link skopiowano do schowka"
             },
             "email": {
                 "title": "Udostępnij za pomocą e-maila",
@@ -153,11 +153,11 @@
             }
         },
         "save_to_drive": {
-            "title": "Zapisz w Drive",
-            "progress": "Wgrywanie pliku do Conholdate Drive. Proszę czekać...",
-            "success": "Plik został pomyślnie zapisany w kontach Drive.",
+            "title": "Zapisz w Usłudze Drive",
+            "progress": "Wgrywanie pliku do Usługi Conholdate Drive. Proszę czekać...",
+            "success": "Plik został pomyślnie zapisany na koncie Usługi Drive.",
             "go_to_acc": "Przejdź do swojego <a href='${url}' class='text-blue-2-500'>konta</a>",
-            "sign_up": "Aby zapisać pliki w swoim koncie Drive, musisz najpierw <a href='${signIn}' class='text-blue-2-500'>zalogować się</a> lub <a href='${signUp}' class='text-blue-2-500'>zarejestrować się</a>."
+            "sign_up": "Aby zapisać pliki na swoim koncie Usługi Drive, należy najpierw <a href='${signIn}' class='text-blue-2-500'>zalogować się</a> lub <a href='${signUp}' class='text-blue-2-500'>zarejestrować</a>."
         }
     }
 }

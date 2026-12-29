@@ -1,81 +1,81 @@
 {
     "buttons": {
-        "copyLink": "QA Linki Kopyala",
-        "copyText": "Mətni Kopyala test",
-        "download": "Yüklə",
-        "uploadDocument": "Sənəd Yüklə",
-        "refresh": "Başqa Fayl Yüklə test",
-        "learnMore": "Daha çox məlumat",
-        "saveToDrive": "Drive-də Yadda saxla test",
-        "tryItNow": "İndi Sına",
-        "pricingInfo": "Qiymətlər haqqında məlumat"
+        "copyLink": "Linki kopyalayın",
+        "copyText": "Mətni kopyalayın",
+        "download": "Yükləyin",
+        "uploadDocument": "Sənədi yükləyin",
+        "refresh": "Başqa fayl yükləyin",
+        "learnMore": "Ətraflı məlumat",
+        "saveToDrive": "Drive-da yadda saxlayın",
+        "tryItNow": "İndi cəhd edin",
+        "pricingInfo": "Qiymətlər məlumatı"
     },
     "upload": {
-        "processing": "Emal olunur, zəhmət olmasa gözləyin..",
-        "coming_soon": "Yaxın zamanda",
-        "some_new_property": "Yeni dəyər burada olacaq, hamısı hazırdır",
-        "dran_n_drop": "Sürüklə və buraxın və ya faylları seçmək üçün klikləyin",
-        "max_file_size": "Ən böyük fayl ölçüsü <strong>${file-size-limit}</strong> MB",
-        "privacy": "Yükləmə düyməsinə və ya sənəd yükləməklə bizim <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Gizlilik Siyasətimizə</a> və <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Xidmət Şərtlərimizə</a>razı olduğunuzmı",
+        "processing": "Yüklənilir, zəhmət olmasa gözləyin...",
+        "coming_soon": "Yaxın gedəcək",
+        "some_new_property": "Yeni dəyər burada olacaq",
+        "dran_n_drop": "Sürüşdürün və buraxın və ya faylları seçmək üçün klikləyin",
+        "max_file_size": "Maks. fayl ölçüsü <strong>${file-size-limit}</strong> MB",
+        "privacy": "Yükləmə düyməsini və ya sənədi yükləməklə bizim <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Gizlilik Siyasətimiz</a> və <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Xidmət Şərtlərimiz</a> ilə razılaşırsınız",
         "promo": {
-            "text": "Daha çox əldə edin <strong>Free</strong>, <strong>Basic</strong> və ya <strong>Professional</strong> abunəlikləri ilə!"
+            "text": "<strong>Böhran</strong>, <strong>Əsas</strong> və ya <strong>Peşəkar</strong> abunəliklərlə daha çox alın!"
         }
     },
     "result": {
-        "success_h1": "Fayl uğurla yükləndi və emal edildi",
-        "success_h2": "Faylınız emal edildi və endirmək üçün hazırdır. burada bir mətn",
-        "error": "Faylın yüklənilməsi və emalı uğursuz oldu",
-        "fileSent": "Fayl göndərildi:",
+        "success_h1": "Fayl uğurla yüklənib və emal edilib",
+        "success_h2": "Faylınız emal edilib və endirmək üçün hazırdır. burada bəzi mətnlər",
+        "error": "Faylın yüklənməsi və emalı uğursuz oldu",
+        "fileSent": "Fayl göndərilib:",
         "reuploadTitle": "Başqa Fayl Yükləyin",
         "reuploadDescription": "Yeni sənədi emal edin",
         "feedbackTitle": "Rəy Bildirin",
         "feedbackDescription": "Alətlərimizi təkmilləşdirməyimizə kömək edin",
-        "feedbackThanks": "Rəyə görə təşəkkürlər!",
-        "contactUsTitle": "Bizə Müraciət Edin",
+        "feedbackThanks": "Əyrət bildirdiyiniz üçün təşəkkürlər!",
+        "contactUsTitle": "Bizimlə əlaqə qurun",
         "contactUsDescription": "Biz sizə kömək etmək üçün buradayıq",
-        "promoTitle": "Bütöv Bəlkədə Conholdate Drive-ə Qatılın",
-        "promoText": "İşinizi Conholdate Drive ilə gücləndirin — sənədləri yadda saxlamaq, redaktə etmək və imzalamaq üçün birləşdirilmiş bütöv bulud. Təhlükəsiz, reklamsız və istifadəsi asan. Bütövhə qatılın və pulsuz başlayın.",
-        "promoLink": "İndi qatılın",
-        "fileSaved": "Faylınız yaddaşınızda saxlanıldı",
-        "authorize": "Lütfən, əvvəlcə <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>bu keçid</a> ilə Drive-a daxil olun"
+        "promoTitle": "Bütöv günəbaxan Conholdate Drive-a qoşulun",
+        "promoText": "Conholdate Drive ilə işinizi gücləndirin — sənədləri saxlamaq, redaktə etmək və imzalamaq üçün tək vəhəmi birləşdirən bulud. Güclü təhlükəsizlik, reklamsız və istifadəsi asan. Bütöv günəbaxana qoşulun və pulsuz başlayın.",
+        "promoLink": "Bütöv günəbaxana qoşulun",
+        "fileSaved": "Fayl sizin saxlama yerinizə yadda saxlanıldı",
+        "authorize": "Əvvəlcə Conholdate Drive-a <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>bu keçid</a> vasitəsilə daxil olun"
     },
     "titles": {
-        "mostPopular": "Ən Populyar",
+        "mostPopular": "Ən populyar",
         "topApps": "{%s} Onlayn Tətbiqlər",
-        "moreApps": "Daha Çox Tətbiq",
-        "explore": "Başqa tətbiqlərə baxın",
-        "howTo": "Necə edilir",
-        "faq": "Tez-tez verilən suallar",
-        "documentsOnline": "Onlayn sənədlər",
+        "moreApps": "Daha çox tətbiq",
+        "explore": "Digər tətbiqləri araşdırın",
+        "howTo": "Necə edək",
+        "faq": "Sual-cavab",
+        "documentsOnline": "onlayn sənədlər",
         "apps": "Tətbiqlər",
         "online": "Onlayn",
         "about": "Haqqında"
     },
     "structuredData": {
-        "videoDesc": "{%a} {%f} video təlimatı",
+        "videoDesc": "{%a} {%f} ilə video təlimat",
         "howToDesc": "{%a} {%f} pulsuz, sürətli və təhlükəsiz onlayn sənəd {%p} ilə"
     },
     "menuLinks": {
-        "overview": "ümumi məlumat",
+        "overview": "ümumi baxış",
         "moreFormats": "daha çox format",
         "moreApps": "daha çox tətbiq",
-        "howTo": "necə edilir",
-        "faq": "S.S.S."
+        "howTo": "necə edək",
+        "faq": "Sual- cavablar"
     },
     "promo": {
-        "title": "Conholdate Drive-i cəhd edin",
-        "description": "Conholdate Drive ilə səfərinizi pulsuz şəkildə başladığınız, intuitiv UI/UX ilə yaradılmış təmiz,Reklamsız iş sahəsini kəşf edin — faylların idarə edilməsini asanlaşdırır. Özəlliklərinizdən asılı olmayaraq — pulsuz planla əsas funksiyalar, Basic ilə daha çox möhtəliyyət və ya Pro ilə tam qüvvətli inkişaf etmiş xüsusiyyətlər — Conholdate Drive sizin ehtiyaclarınız ilə birləşir və ilk gündən etibarən səssiz, diqqətdaşılmazlıqdan azad qalmağa imkan verir.",
+        "title": "Conholdate Drive-i sınayın",
+        "description": "Conholdate Drive ilə yolculuğunuzu pulsuz başladığınız təqdirdə, intuitiv UI/UX ilə yaradılmış təmiz, reklamsız iş mühitini kəşf edin. Bu, faylları idarə etməni asanlaşdırır. Free (pulsuz) plan ilə əsas funksiyalardan istifadə edərək, Basic plan ilə daha çox sərbəstlik əldə edərək və ya Pro plan ilə ən məhsuldar xüsusiyyətlərdən tam istifadə edərək Conholdate Drive sizin tələblərinizə uyğun şəkildə inkişaf edir — ilk gündən səliqəli, diqqət dağıdan amma heç nənin mövcud olmadığı bir təcrübə təqdim edir.",
         "buttonText": "Daha çox məlumat",
         "wantMore": "Daha çox istəyirsiniz?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Mənbə -> təkrar dili seçin",
-            "selectDestenationLangs": "Təkrar dilini seçin",
+            "selectSourceAndDesitinationLangs": "Mənbə -> təyinat dillərini seçin",
+            "selectDestenationLangs": "Təyinat dilini seçin",
             "pdf": {
                 "experimental": {
                     "title": "Eksperimental PDF tərcüməsi",
-                    "description": "Yüksək keyfiyyətli PDF tərcümələri üçün bu seçim orijinal sənədin düzümünü, formatlaşmasını və visuals görünüşünü daha yaxşı qoruyan qabaqcıl emal üsulundan istifadə edir. Bəlkə tamamlanması biraz daha çox vaxt ala bilər, amma adətən daha dəqiq və nəzərəlayiqlənmiş nəticələr verir, xüsusilə mürəkkəb PDF-lər üçün."
+                    "description": "Daha yüksək keyfiyyətli PDF tərcümələr üçün bu variant orijinal sənədin layihələşdirilməsini, formatlaşdırmasını və görünüşünü daha yaxşı qoruyan inkişaf etmiş emal üsulundan istifadə edir. Bəlkə də bitirmək bir az daha uzun çəksə də, xüsusilə mürəkkəb PDF-lər üçün, adətən daha dəqiq və təkmil nəticələr təqdim edir."
                 }
             }
         }
@@ -84,57 +84,57 @@
         "errors": {
             "file_empty": {
                 "title": "Bu fayl boşdur.",
-                "sub_title": "Seçdiyiniz fayl heç bir məlumat ehtiva etmir (0 bayt).",
-                "text": "Lütfən, məzmun ehtiva edən bir fayl seçin və təkrar cəhd edin."
+                "sub_title": "Seçdiyiniz fayl məlumat təşkil edən heç nə ehtiva etmir (0 bayt).",
+                "text": "Lütfən, məzmun ehtiva edən faylı seçib, təkrar cəhd edin."
             },
             "file_too_big": {
-                "title": "Təəssüf ki, bu fayl çox böyükdür.",
-                "sub_title": "Faylınız ${file-size-limit} MB yükləmə məhdudiyyətini keçir.",
-                "text": "Daha böyük faylları yükləmək və emal etmək üçün, daha sürətli performans, qabaqcıl AI alətləri, əlavə yaddaş və təkmilləşdirilmiş paylaşım funksiyalarından faydalanmaq üçün planınızı artırın."
+                "title": "Ups! Bu fayl çox böyükdür.",
+                "sub_title": "Faylınız yükləmə məhdudiyyətini olan ${file-size-limit} MB həddini keçir.",
+                "text": "Daha böyük faylları yükləmək və emal etmək, daha sürətli işləmə, inkişaf etmiş AI alətləri, əlavə yaddaş və gücləndirilmiş paylaşma funksiyaları üçün abunəliyinizi yüksəldin."
             },
             "daily_operations_limit": {
-                "title": "Günlük məhdudiyyətə çatdıq.",
-                "sub_title": "Hazırkı planınız üçün Günlük emal məhdudiyyətinə çatdınız.",
-                "text": "Zəhmət olmasa yarın təkrar cəhd edin və ya abunəliyinizi artıraraq Günlük məhdudiyyətləri artırın, daha sürətli emal, prioritet Giriş və əlavə yaddaşdan faydalanın."
+                "title": "Günlük məhdudiyyətə çatıldı.",
+                "sub_title": "Hazırkı abunə liyinizin günlük emal məhdudiyyətini keçdiniz.",
+                "text": "Xahiş edirik, yarın təkrar cəhd edin və ya günlük məhdudiyyətləri artıraraq, daha sürətli emalı, prioritet girişi və əlavə yaddaş xidmətlərini açmaq üçün abunəliyinizi yüksəldin."
             },
             "connection_failure": {
-                "title": "Serverə qoşulma itirildi.",
-                "sub_title": "Zəhmət olmasa internet bağlantınızı yoxlayın və təkrar cəhd edin.",
-                "text": "Əgər problem davam edərsə, səhifəni təkrar yeniləyin və daha sonra təkrar cəhd edin."
+                "title": "Serverə qoşulma qəsdən qət edildi.",
+                "sub_title": "Xahiş edirik, internet qoşulmanı yoxlayıb təkrar cəhd edin.",
+                "text": "Əgər problem davam edərsə, səhifəni yeniləyib daha sonra təkrar cəhd edin."
             },
             "timeout": {
                 "title": "Emal gözləniləndən uzun çəkir.",
-                "sub_title": "Faylınız gözlənilən vaxt ərzində emal edilmədi.",
-                "text": "Zəhmət olmasa bir neçə dəqiqə gözləyin və təkrar cəhd edin. Böyük və ya mürəkkəb faylların emalı üçün əlavə vaxt tələb oluna bilər."
+                "sub_title": "Faylınız gözlənilən vaxtda emal edilə bilmədi.",
+                "text": "Xahiş edirik, bir neçə dəqiqə gözləyib təkrar cəhd edin. Böyük və ya mürəkkəb fayllar əlavə emal vaxtı tələb edə bilər."
             },
             "file_damaged": {
-                "title": "Fayl zədələnmiş və ya zədələnmiş kimi görünür.",
-                "sub_title": "Yüklənən faylı oxuya və ya emal edə bilmədik.",
-                "text": "Lütfən, faylın cihazınızda düzgün açılıb-açılmadığını yoxlayıb yenidən yükləməyə çalışın."
+                "title": "Fayl zəif və ya xətalı görünür.",
+                "sub_title": "Yüklədiyiniz faylı oxuya və emal edə bilmədik.",
+                "text": "Faylın cihazınızda düzgün açıldığını yoxlayın və yenə yükləməyə çalışın."
             },
             "unsupported_format": {
                 "title": "Dəstəklənməyən fayl formatı.",
-                "sub_title": "Bu fayl növü hələlik dəstəklənmir.",
-                "text": "Lütfən, faylı dəstəklənən formata keçirin və təkrar cəhd edin."
+                "sub_title": "Bu fayl növü hazırda dəstəklənmir.",
+                "text": "Faylı dəstəklənən formata keçirin və təkrar cəhd edin."
             },
             "empty_file": {
-                "title": "Yüklənən fayl boşdur.",
-                "sub_title": "Seçilmiş fayl heç bir məlumat ehtiva etmir.",
-                "text": "Lütfən, düzgün fayl seçin və təkrar cəhd edin."
+                "title": "Yüklənilən fayl boşdur.",
+                "sub_title": "Seçdiyiniz fayl heç bir məlumat ehtiva etmir.",
+                "text": "Lütfən, etibarlı fayl seçin və təkrar cəhd edin."
             },
             "upload_failed": {
-                "title": "Fayl yükləmə uğursuz oldu.",
+                "title": "Faylın yüklənməsi uğursuz oldu.",
                 "sub_title": "Faylınızı yükləyə bilmədik.",
-                "text": "Lütfən, təkrar cəhd edin. Əgər problem davam edərsə, internet bağlantınızı yoxlayın və ya səhifəni yeniləyin."
+                "text": "Təkrar cəhd edin. Əgər problem davam edərsə, internet bağlantınızı yoxlayın və səhifəni yeniləyin."
             },
             "processing_failed": {
-                "title": "Fayl emalı uğursuz oldu.",
-                "sub_title": "Faylınız emal edilərkən gözlənilməz xəta baş verdi.",
-                "text": "Xahiş edirik, daha sonra təkrar cəhd edin və ya başqa bir fayl yükləyin."
+                "title": "Fayl işləməsi uğursuz oldu.",
+                "sub_title": "Faylınız işlənilərkən gözlənilməz xəta baş verdi.",
+                "text": "Xahiş edirik, daha sonra təkrar cəhd edin və ya başqa fayl yükləyin."
             },
             "default": {
-                "title": "Tələbiniz emal edilərkən bir xəta baş verdi.",
-                "sub_title": "Əməkdaşlarımıza məlumat verilib və problem həll edilmək üçün işləyirlər.",
+                "title": "Sizin sorğunuz işlənilərkən bir xəta baş verdi.",
+                "sub_title": "Ekibimiz xəbərdar edilib və məsələnin həlli üçün işləyir.",
                 "text": "Xahiş edirik, daha sonra təkrar cəhd edin."
             }
         },
@@ -142,22 +142,22 @@
             "title": "Paylaş",
             "link": {
                 "title": "Keçid üzərindən paylaş",
-                "text": "Keçidi kopyalamaq üçün girdi sahəsindən və ya klipborda kopyala düyməsinə klikləyin",
-                "success": "Keçid klipborda kopyalandı"
+                "text": "Keçidi nəzərdə tutulmuş sahədən nüsxələyin və ya „Panoya kopyala“ düyməsinə basın",
+                "success": "Keçid panoya kopyalandı"
             },
             "email": {
                 "title": "E-poçt üzərindən paylaş",
-                "text": "Paylaşım keçidi göstərilmiş e-poçt ünvanına göndəriləcək",
-                "progress": "E-poçt göndərilir. Zəhmət olmasa, gözləyin...",
+                "text": "Paylaşım keçidi göstərilən e-poçt ünvanına göndəriləcək",
+                "progress": "E-poçt göndərilir. Zəhmət olmasa gözləyin...",
                 "success": "E-poçt uğurla göndərildi!"
             }
         },
         "save_to_drive": {
-            "title": "Drive-ə yadda saxla",
-            "progress": "Fayl Conholdate Drive-ə yüklənilir. Zəhmət olmasa, gözləyin...",
-            "success": "Fayl Drive hesabınızda uğurla yadda saxlanıldı.",
-            "go_to_acc": "<a href='${url}' class='text-blue-2-500'>Hesabınıza</a> keçin",
-            "sign_up": "Faylları Drive hesabınızda yadda saxlamaq üçün əvvəlcə <a href='${signIn}' class='text-blue-2-500'>daxil olmalısınız</a> və ya <a href='${signUp}' class='text-blue-2-500'>qeydiyyatdan keçməlisiniz</a>."
+            "title": "Drive-də Saxla",
+            "progress": "Fayl Conholdate Drive-də yüklənir. Zəhmət olmasa gözləyin...",
+            "success": "Fayl Drive hesabınızda uğurla saxlanıldı.",
+            "go_to_acc": "Hesabınıza keçid: <a href='${url}' class='text-blue-2-500'>hesab</a>",
+            "sign_up": "Drive hesabınızda faylları saxlamaq üçün əvvəlcə <a href='${signIn}' class='text-blue-2-500'>daxil olmalısınız</a> və ya <a href='${signUp}' class='text-blue-2-500'>qeydiyyatdan keçməlisiniz</a>."
         }
     }
 }
