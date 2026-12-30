@@ -1,81 +1,81 @@
 {
     "buttons": {
-        "copyLink": "QA Link másolása",
+        "copyLink": "Link másolása",
         "copyText": "Szöveg másolása teszt",
         "download": "Letöltés",
         "uploadDocument": "Dokumentum feltöltése",
         "refresh": "Másik fájl feltöltése teszt",
         "learnMore": "Tudjon meg többet",
-        "saveToDrive": "Mentés Drive-ra teszt",
-        "tryItNow": "Próbálja ki most",
+        "saveToDrive": "Mentés Drive-ba teszt",
+        "tryItNow": "Próbálja most",
         "pricingInfo": "Árinformációk"
     },
     "upload": {
-        "processing": "Feldolgozás, kérjük várjon.. fer",
+        "processing": "Feldolgozás, kérjük várjon..123",
         "coming_soon": "Hamarosan érhető el",
-        "some_new_property": "Új érték itt lesz, kész teszt",
-        "dran_n_drop": "Húzza ide vagy kattintson a fájlok kiválasztásához",
-        "max_file_size": "Max. fájlméret <strong>${file-size-limit}</strong> MB",
-        "privacy": "A feltöltés gombra kattintással vagy dokumentum feltöltésével elfogadja <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Adatvédelmi szabályzatunkat</a> és <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Felhasználási feltételeinket</a>",
+        "some_new_property": "Új érték itt lesz, kész",
+        "dran_n_drop": "Húzza ide a fájlokat, vagy kattintson a fájlok kiválasztásához",
+        "max_file_size": "Max. fájlméret: <strong>${file-size-limit}</strong> MB",
+        "privacy": "A feltöltés gombra való kattintással vagy dokumentum feltöltésével elfogadja <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Adatvédelmi szabályzatunkat</a> és <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Szolgáltatási feltételeinket</a>",
         "promo": {
-            "text": "Többet kaphat <strong>Ingyenes</strong>, <strong>Alap</strong> vagy <strong>Professionális</strong> előfizetéssel!"
+            "text": "Szerezzen többet a <strong>Ingyenes</strong>, <strong>Alap</strong> vagy <strong>Professzionális</strong> előfizetésekkel!"
         }
     },
     "result": {
         "success_h1": "A fájl sikeresen feltöltve és feldolgozva",
-        "success_h2": "Fájlja feldolgozásra került és letöltésre kész. some text here",
+        "success_h2": "Fájlja feldolgozásra került, és letölthető. Itt szöveg található.",
         "error": "A fájl feltöltése és feldolgozása sikertelen",
         "fileSent": "A fájl elküldve a következő helyre:",
         "reuploadTitle": "Töltsön fel új fájlt",
-        "reuploadDescription": "Új dokumentum feldolgozása",
-        "feedbackTitle": "Véleményadás",
+        "reuploadDescription": "Dokumentum új feldolgozása",
+        "feedbackTitle": "Vélemény küldése",
         "feedbackDescription": "Segítsen fejleszteni eszközeinket",
         "feedbackThanks": "Köszönjük a visszajelzést!",
-        "contactUsTitle": "Lépjen kapcsolatba velünk",
-        "contactUsDescription": "Itt vagyunk, hogy segítsünk",
+        "contactUsTitle": "Kapcsolat",
+        "contactUsDescription": "Örömmel segítünk",
         "promoTitle": "Csatlakozzon a Conholdate Drive-hoz még ma",
-        "promoText": "Támogassa munkáját a Conholdate Drive segítségével — az egyetlen, mindenben megoldást nyújtó felhőalapú szolgáltatás dokumentumok tárolására, szerkesztésére és aláírására. Biztonságos, hirdetésmentes és egyszerű használatú. Csatlakozzon még ma, és kezdje el ingyen!",
-        "promoLink": "Csatlakozzon most",
-        "fileSaved": "A fájl el lett mentve a tárhelyére",
-        "authorize": "Először hitelesítse magát a Drive szolgáltatásban ezen a <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>hivatkozáson</a>"
+        "promoText": "Támogassa munkáját a Conholdate Drive segítségével — az egyetlen, összesített felhőalapú megoldás dokumentumok tárolására, szerkesztésére és aláírására. Biztonságos, hirdetésekmentes és egyszerűen használható. Lépjen ma be, és ingyenesen elkezdheti!",
+        "promoLink": "Csatlakozás most",
+        "fileSaved": "A fájl mentve lett a tárhelyére",
+        "authorize": "Először hitelesítse magát a Drive szolgáltatásban ezen az <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>linken</a>"
     },
     "titles": {
-        "mostPopular": "Legnépszerűbbek",
+        "mostPopular": "Legnépszerűbb",
         "topApps": "{%s} online alkalmazások",
         "moreApps": "További alkalmazások",
-        "explore": "Ismerje meg más alkalmazásokat",
-        "howTo": "Hogyan kell",
+        "explore": "További alkalmazások felfedezése",
+        "howTo": "Hogyan",
         "faq": "GYIK",
         "documentsOnline": "dokumentumok online",
-        "apps": "Alkalmazások",
-        "online": "Online",
-        "about": "Névjegy"
+        "apps": "alkalmazások",
+        "online": "online",
+        "about": "Rólunk"
     },
     "structuredData": {
-        "videoDesc": "Videós oktatóanyag arról, hogyan {%a} {%f}",
-        "howToDesc": "{%a} {%f} ingyen, gyors és biztonságos online dokumentum {%p} segítségével"
+        "videoDesc": "Videós oktató anyag arról, hogyan {%a} {%f}",
+        "howToDesc": "{%a} {%f} ingyen, gyors és biztonságos online dokumentum {%p}"
     },
     "menuLinks": {
         "overview": "áttekintés",
         "moreFormats": "további formátumok",
         "moreApps": "további alkalmazások",
-        "howTo": "hogyan kell",
-        "faq": "GYIK"
+        "howTo": "hogyan",
+        "faq": "GyIK"
     },
     "promo": {
         "title": "Próbálja ki a Conholdate Drive-ot",
-        "description": "Indítsa el utazását a Conholdate Drive-ral ingyenesen, és fedezze fel a tiszta, hirdetésekmentes munkaterületet, amelyet egy intuitive UI/UX épített fel, amely megkönnyíti a fájlok kezelését. Akár az alapvető funkciókra van szüksége a Ingyenes csomagban, rugalmasabb opciókra a Basic csomagban, vagy teljes functionalitásra a Pro csomagban, a Conholdate Drive követi a szükségleteit — lehetővé téve egy zökkenőmentes, zavaró tényezőktől mentes élményt az első naptól kezdve.",
-        "buttonText": "Tudjon meg többet",
-        "wantMore": "További információ?"
+        "description": "Kezdje el útját a Conholdate Drive-ral ingyen, és fedezze fel a tiszta, hirdetésmentes munkateret, amelyet egy intuitív UI/UX épített fel, és amellyel a fájlok kezelése rendkívül egyszerű. Akár az alapvető funkciókra van szüksége az Ingyenescsomagban, nagyobb rugalmasságra a Basic csomagban, vagy a Pro csomagban a speciális funkciók teljes teljesítményére, a Conholdate Drive mérsékli igényeit – színvonalas, zavartalan élményt biztosítva öntől az első naptól kezdve.",
+        "buttonText": "További információ",
+        "wantMore": "Többet szeretne?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Válassza ki a forrás -> célnyelvet",
+            "selectSourceAndDesitinationLangs": "Válassza ki a forrás -> célnyelveket",
             "selectDestenationLangs": "Válassza ki a célnyelvet",
             "pdf": {
                 "experimental": {
                     "title": "Kísérleti PDF-fordítás",
-                    "description": "A jobb minőségű PDF-fordítás érdekében ez az opció egy fejlett feldolgozási módszert alkalmaz, amely sokkal jobban megőrzi az eredeti dokumentum elrendezését, formázását és vizuális megjelenését. Bár a befejezése több időt vehet igénybe, általában pontosabb és finomabb eredményeket biztosít, különösen összetett PDF-ek esetén."
+                    "description": "A jobb minőségű PDF-fordításokhoz ez a funkció egy fejlett feldolgozási módszert használ, amely jobban megőrzi az eredeti dokumentum elrendezését, formázását és vizuális megjelenését. Bár a befejezése több időt vehet igénybe, általában pontosabb és finomabb eredményeket ad, különösen összetett PDF-ek esetén."
                 }
             }
         }
@@ -85,56 +85,56 @@
             "file_empty": {
                 "title": "Ez a fájl üres.",
                 "sub_title": "A kiválasztott fájl nem tartalmaz adatot (0 bájt).",
-                "text": "Kérjük, válasszon olyan fájlt, amely tartalmaz tartalmat, és próbálja újra."
+                "text": "Válasszon egy olyan fájlt, amely tartalmaz tartalmat, és próbálja újra."
             },
             "file_too_big": {
                 "title": "Hoppá! Ez a fájl túl nagy.",
-                "sub_title": "A fájlja meghaladja a(z) ${file-size-limit} MB-os feltöltési korlátot.",
-                "text": "Frissítse csomagját, hogy nagyobb fájlokat tölthessen fel és dolgozhasson fel velük, élvezze a gyorsabb teljesítményt, a speciális MI-eszközöket, további tárhelyet és fejlett megosztási funkciókat."
+                "sub_title": "A fájl mérete meghaladja a ${file-size-limit} MB-os feltöltési korlátot.",
+                "text": "Frissítse csomagját, hogy nagyobb fájlokat tölthessen fel és dolgozhasson fel velük, élvezze a gyorsabb teljesítményt, a fejlett MI-eszközöket, a további tárhelyet és a fejlettebb megosztási funkciókat."
             },
             "daily_operations_limit": {
                 "title": "Napi korlát elérve.",
                 "sub_title": "Elérte az aktuális csomagja napi feldolgozási korlátját.",
-                "text": "Próbálja újra holnap, vagy frissítse előfizetését, hogy növelje a napi korlátokat, szabadítsa fel a gyorsabb feldolgozást, a prioritásos hozzáférést és további tárhelyet."
+                "text": "Próbálja újra holnap, vagy frissítse előfizetését, hogy növelje a napi korlátokat, és kapjon gyorsabb feldolgozást, prioritású hozzáférést és extra tárhelyet."
             },
             "connection_failure": {
-                "title": "A kapcsolat megszakadt a szerverrel.",
-                "sub_title": "Kérjük, ellenőrizze internetkapcsolatát, és próbálja újra.",
-                "text": "Ha a probléma továbbra is fennáll, frissítse az oldalt, és próbálja újra később."
+                "title": "A szerverhez való kapcsolat megszakadt.",
+                "sub_title": "Ellenőrizze az internetkapcsolatot, és próbálja újra.",
+                "text": "Ha a probléma továbbra is fennáll, frissítse az oldalt, majd később próbálja újra."
             },
             "timeout": {
-                "title": "A feldolgozás hosszabb ideig tart, mint várt.",
-                "sub_title": "A fájlját a vártnál hosszabb ideig nem sikerült feldolgozni.",
-                "text": "Várjon néhány percet, és próbálja újra. A nagy vagy összetett fájlok további feldolgozási időt igényelhetnek."
+                "title": "A feldolgozás hosszabb ideig tart, mint várható.",
+                "sub_title": "A fájlt nem sikerült a várható időn belül feldolgozni.",
+                "text": "Várjon néhány percet, majd próbálja újra. A nagy vagy összetett fájlok további feldolgozási időt igényelhetnek."
             },
             "file_damaged": {
-                "title": "A fájl sérült vagy károsodott lehet.",
-                "sub_title": "Nem sikerült olvasni vagy feldolgozni a feltöltött fájlt.",
-                "text": "Ellenőrizze, hogy a fájl helyesen nyílik meg az eszközén, és próbálja újra a feltöltést."
+                "title": "A fájl sérült vagy hibás lehet.",
+                "sub_title": "Nem tudtuk beolvasni vagy feldolgozni a feltöltött fájlt.",
+                "text": "Kérjük, ellenőrizze, hogy a fájl megfelelően megnyílik az eszközén, majd próbálja meg újra feltölteni."
             },
             "unsupported_format": {
-                "title": "Nem támogatott fájlformátum.",
+                "title": "Nem támogatott fájltípus.",
                 "sub_title": "Ez a fájltípus jelenleg nem támogatott.",
-                "text": "Alakítsa át a fájlt támogatott formátumba, és próbálja újra."
+                "text": "Kérjük, konvertálja a fájlt támogatott formátumra, és próbálja újra."
             },
             "empty_file": {
                 "title": "A feltöltött fájl üres.",
-                "sub_title": "A kiválasztott fájl nem tartalmaz adatot.",
-                "text": "Válasszon egy érvényes fájlt, és próbálja újra."
+                "sub_title": "A kiválasztott fájl nem tartalmaz adatokat.",
+                "text": "Kérjük, válasszon egy érvényes fájlt, és próbálja újra."
             },
             "upload_failed": {
                 "title": "A fájlfeltöltés sikertelen.",
-                "sub_title": "Nem sikerült feltölteni a fájlt.",
-                "text": "Próbálja újra. Ha a hiba továbbra is fennáll, ellenőrizze az internetkapcsolatát, vagy frissítse az oldalt."
+                "sub_title": "Nem tudtuk feltölteni a fájlját.",
+                "text": "Kérjük, próbálja újra. Ha a hiba továbbra is fennáll, ellenőrizze az internetkapcsolatot, vagy frissítse az oldalt."
             },
             "processing_failed": {
                 "title": "A fájl feldolgozása sikertelen.",
-                "sub_title": "Váratlan hiba történt a fájl feldolgozása közben.",
+                "sub_title": "Váratlan hiba történt a fájl feldolgozása során.",
                 "text": "Kérjük, próbálja újra később, vagy töltsön fel egy másik fájlt."
             },
             "default": {
-                "title": "Hiba történt a kérelmének feldolgozása közben.",
-                "sub_title": "Csapatunk értesült a hibáról, és dolgozik a probléma megoldásán.",
+                "title": "Valami hiba történt a kérése feldolgozása közben.",
+                "sub_title": "Csapatunk értesült a problémáról, és dolgozik a megoldáson.",
                 "text": "Kérjük, próbálja újra később."
             }
         },
@@ -142,22 +142,22 @@
             "title": "Megosztás",
             "link": {
                 "title": "Megosztás linken keresztül",
-                "text": "Másolja a linket a beviteli mezőből, vagy kattintson a másolás gombra a vágólapra",
-                "success": "Link a vágólapra másolva"
+                "text": "Másolja a linket a beviteli mezőből, vagy kattintson a „Másolás a vágólapra” gombra",
+                "success": "Link vágólapra másolva"
             },
             "email": {
                 "title": "Megosztás e-mailben",
-                "text": "A megosztási linket a megadott e-mail címre küldjük",
-                "progress": "E-mail küldése. Kérem, várjon...",
+                "text": "A megosztott linket a megadott e-mail címre küldjük el",
+                "progress": "E-mail küldése. Kérjük, várjon...",
                 "success": "E-mail sikeresen elküldve!"
             }
         },
         "save_to_drive": {
-            "title": "Mentés a Drive-ra",
-            "progress": "Fájl feltöltése a Conholdate Drive-ra. Kérem, várjon...",
-            "success": "Fájl sikeresen mentve a Drive-fiókjába.",
-            "go_to_acc": "Ugrás a <a href='${url}' class='text-blue-2-500'>fiókjához</a>",
-            "sign_up": "A fájlok a Drive-fiókjába történő mentéséhez előbb <a href='${signIn}' class='text-blue-2-500'>jelentkezzen be</a> vagy <a href='${signUp}' class='text-blue-2-500'>regisztráljon</a>."
+            "title": "Mentés a Drive-ba",
+            "progress": "Fájl feltöltése a Conholdate Drive-ba. Kérjük, várjon...",
+            "success": "A fájl sikeresen mentve a Drive-fiókjába.",
+            "go_to_acc": "Ugrás a <a href='${url}' class='text-blue-2-500'>fiókhoz</a>",
+            "sign_up": "A fájlok Drive-fiókjába történő mentéséhez először <a href='${signIn}' class='text-blue-2-500'>jelentkezzen be</a> vagy <a href='${signUp}' class='text-blue-2-500'>regisztráljon</a>."
         }
     }
 }

@@ -1,47 +1,47 @@
 {
     "buttons": {
         "copyLink": "Copiar link QA",
-        "copyText": "Copiar texto teste",
+        "copyText": "Copiar texto test",
         "download": "Baixar",
         "uploadDocument": "Enviar documento",
-        "refresh": "Carregar outro arquivo teste",
+        "refresh": "Enviar outro arquivo test",
         "learnMore": "Saiba mais",
-        "saveToDrive": "Salvar no Drive teste",
+        "saveToDrive": "Salvar no Drive test",
         "tryItNow": "Testar agora",
-        "pricingInfo": "Informações de preço"
+        "pricingInfo": "Informações sobre preços"
     },
     "upload": {
-        "processing": "Processando, aguarde.. fer",
+        "processing": "Processando. Aguarde..123",
         "coming_soon": "Em breve",
-        "some_new_property": "Novo valor estará aqui tudo certo teste",
+        "some_new_property": "Novo valor estará aqui, tudo pronto",
         "dran_n_drop": "Arraste e solte ou clique para escolher arquivos",
         "max_file_size": "Tamanho máximo do arquivo: <strong>${file-size-limit}</strong> MB",
-        "privacy": "Ao clicar no botão de carregamento ou fazer o upload de um documento, você concorda com nossa <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Política de Privacidade</a> e <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Termos de Serviço</a>",
+        "privacy": "Ao clicar no botão de upload ou enviar um documento, você concorda com a nossa <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Política de Privacidade</a> e com os <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Termos de Serviço</a>",
         "promo": {
-            "text": "Ganhe mais com assinaturas <strong>Grátis</strong>, <strong>Básica</strong> ou <strong>Profissional</strong>!"
+            "text": "Obtenha mais com assinaturas <strong>Grátis</strong>, <strong>Básica</strong> ou <strong>Profissional</strong>!"
         }
     },
     "result": {
         "success_h1": "Arquivo carregado e processado com sucesso",
-        "success_h2": "Seu arquivo foi processado e está pronto para download. algum texto aqui",
-        "error": "Falha ao carregar e processar o arquivo",
+        "success_h2": "Seu arquivo foi processado e está pronto para download. some text here",
+        "error": "Falha no upload e processamento do arquivo",
         "fileSent": "O arquivo foi enviado para",
-        "reuploadTitle": "Carregar outro arquivo",
+        "reuploadTitle": "Enviar outro arquivo",
         "reuploadDescription": "Processar um novo documento",
-        "feedbackTitle": "Deixar Feedback",
+        "feedbackTitle": "Deixar feedback",
         "feedbackDescription": "Ajude-nos a aprimorar nossas ferramentas",
-        "feedbackThanks": "Obrigado por enviar a sua avaliação!",
-        "contactUsTitle": "Entre em Contato Conosco",
+        "feedbackThanks": "Obrigado por enviar sua sugestão!",
+        "contactUsTitle": "Fale Conosco",
         "contactUsDescription": "Estamos aqui para ajudá-lo",
         "promoTitle": "Junte-se ao Conholdate Drive hoje",
-        "promoText": "Potencialize seu trabalho com o Conholdate Drive — a solução unificada em nuvem para armazenar, editar e assinar documentos. Seguro, livre de anúncios e fácil de usar. Junte-se hoje mesmo e comece gratuitamente.",
+        "promoText": "Potencialize seu trabalho com o Conholdate Drive — a solução completa em nuvem para armazenar, editar e assinar documentos. Seguro, sem anúncios e fácil de usar. Junte-se hoje e comece gratuitamente.",
         "promoLink": "Juntar-se agora",
-        "fileSaved": "O arquivo foi salvo em seu armazenamento",
-        "authorize": "Faça primeiro a autorização no seu Drive usando este <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
+        "fileSaved": "O arquivo foi salvo no seu armazenamento",
+        "authorize": "Autorize primeiro no seu Drive usando este <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>link</a>"
     },
     "titles": {
         "mostPopular": "Mais Populares",
-        "topApps": "{%s} Aplicativos Online",
+        "topApps": "Aplicativos Online de {%s}",
         "moreApps": "Mais Aplicativos",
         "explore": "Explorar outros aplicativos",
         "howTo": "Como fazer",
@@ -53,18 +53,18 @@
     },
     "structuredData": {
         "videoDesc": "Vídeo tutorial sobre como {%a} {%f}",
-        "howToDesc": "{%a} {%f} gratuitamente com rápido e seguro documento online {%p}"
+        "howToDesc": "{%a} {%f} gratuitamente com documento online rápido e seguro {%p}"
     },
     "menuLinks": {
         "overview": "visão geral",
         "moreFormats": "mais formatos",
         "moreApps": "mais aplicativos",
         "howTo": "como fazer",
-        "faq": "Perguntas Frequentes"
+        "faq": "Perguntas frequentes"
     },
     "promo": {
         "title": "Experimente o Conholdate Drive",
-        "description": "Comece sua jornada com o Conholdate Drive gratuitamente e explore um ambiente de trabalho limpo e sem anúncios, construído com uma interface intuitiva que facilita a gestão de arquivos. Seja você um usuário que precisa apenas dos recursos essenciais no plano Gratuito, deseja mais flexibilidade no Plano Básico ou exige o pleno poder de recursos avançados no Plano Pro, o Conholdate Drive se adapta às suas necessidades — oferecendo, desde o primeiro dia, uma experiência contínua e livre de distrações.",
+        "description": "Comece sua jornada com o Conholdate Drive gratuitamente e explore um espaço de trabalho limpo e sem anúncios, desenvolvido com uma interface intuitiva que torna o gerenciamento de arquivos simples e eficiente. Seja você um usuário que precisa apenas do essencial com o plano Gratuito, busca mais flexibilidade com o Básico ou deseja todo o poder dos recursos avançados do Plano Pro, o Conholdate Drive evolve junto com suas necessidades — oferecendo uma experiência contínua e sem distrações desde o primeiro dia.",
         "buttonText": "Saiba mais",
         "wantMore": "Quer mais?"
     },
@@ -74,8 +74,8 @@
             "selectDestenationLangs": "Selecionar idioma de destino",
             "pdf": {
                 "experimental": {
-                    "title": "Tradução Experimental de PDF",
-                    "description": "Para traduções de PDF de maior qualidade, esta opção utiliza um método avançado de processamento que preserva melhor o layout, a formatação e a aparência visual originais do documento. Embora possa levar um pouco mais tempo para ser concluída, geralmente entrega resultados mais precisos e refinados, especialmente em PDFs complexos."
+                    "title": "Tradução de PDF experimental",
+                    "description": "Para traduções de PDF com qualidade superior, esta opção utiliza um método avançado de processamento que preserva melhor o layout, o formato e a aparência visual do documento original. Embora possa levar um pouco mais de tempo para ser concluída, normalmente entrega resultados mais precisos e refinados, especialmente em PDFs complexos."
                 }
             }
         }
@@ -85,52 +85,52 @@
             "file_empty": {
                 "title": "Esse arquivo está vazio.",
                 "sub_title": "O arquivo selecionado não contém dados (0 bytes).",
-                "text": "Selecione um arquivo que contenha conteúdo e tente novamente."
+                "text": "Selecione um arquivo com conteúdo e tente novamente."
             },
             "file_too_big": {
                 "title": "Ops! Esse arquivo é muito grande.",
-                "sub_title": "Seu arquivo ultrapassa o limite de upload de ${file-size-limit} MB.",
-                "text": "Atualize seu plano para fazer upload e processar arquivos maiores, aproveitar desempenho mais rápido, ferramentas avançadas de IA, armazenamento adicional e recursos aprimorados de compartilhamento."
+                "sub_title": "Seu arquivo excede o limite de upload de ${file-size-limit} MB.",
+                "text": "Migre seu plano para enviar e processar arquivos maiores, desfrutar de desempenho mais rápido, ferramentas avançadas de IA, armazenamento adicional e recursos aprimorados de compartilhamento."
             },
             "daily_operations_limit": {
                 "title": "Limite diário atingido.",
                 "sub_title": "Você atingiu o limite diário de processamento do seu plano atual.",
-                "text": "Tente novamente amanhã ou atualize sua assinatura para aumentar os limites diários, desbloquear processamento mais rápido, acesso prioritário e armazenamento extra."
+                "text": "Tente novamente amanhã ou migre sua assinatura para aumentar os limites diários, desbloquear processamento mais rápido, acesso prioritário e armazenamento extra."
             },
             "connection_failure": {
-                "title": "A conexão com o servidor foi perdida.",
+                "title": "A conexão com o servidor foi interrompida.",
                 "sub_title": "Verifique sua conexão com a internet e tente novamente.",
                 "text": "Se o problema persistir, atualize a página e tente novamente mais tarde."
             },
             "timeout": {
-                "title": "O processamento está levando mais tempo do que o esperado.",
-                "sub_title": "Seu arquivo não pôde ser processado dentro do tempo esperado.",
+                "title": "O processamento está demorando mais do que o esperado.",
+                "sub_title": "Seu arquivo não pôde ser processado no tempo previsto.",
                 "text": "Aguarde alguns minutos e tente novamente. Arquivos grandes ou complexos podem exigir tempo adicional de processamento."
             },
             "file_damaged": {
                 "title": "O arquivo parece estar danificado ou corrompido.",
                 "sub_title": "Não foi possível ler ou processar o arquivo carregado.",
-                "text": "Verifique se o arquivo abre corretamente em seu dispositivo e tente carregá-lo novamente."
+                "text": "Verifique se o arquivo abre corretamente no seu dispositivo e tente carregá-lo novamente."
             },
             "unsupported_format": {
                 "title": "Formato de arquivo não suportado.",
-                "sub_title": "Este tipo de arquivo não é suportado no momento.",
+                "sub_title": "Este tipo de arquivo não é suportado atualmente.",
                 "text": "Converta o arquivo para um formato suportado e tente novamente."
             },
             "empty_file": {
                 "title": "O arquivo carregado está vazio.",
-                "sub_title": "O arquivo selecionado não contém dados.",
+                "sub_title": "O arquivo selecionado não contém nenhum dado.",
                 "text": "Escolha um arquivo válido e tente novamente."
             },
             "upload_failed": {
-                "title": "Falha ao carregar o arquivo.",
+                "title": "Falha no upload do arquivo.",
                 "sub_title": "Não foi possível carregar seu arquivo.",
                 "text": "Tente novamente. Se o problema persistir, verifique sua conexão com a internet ou atualize a página."
             },
             "processing_failed": {
                 "title": "Falha no processamento do arquivo.",
                 "sub_title": "Ocorreu um erro inesperado ao processar seu arquivo.",
-                "text": "Tente novamente mais tarde ou faça o upload de outro arquivo."
+                "text": "Tente novamente mais tarde ou envie um arquivo diferente."
             },
             "default": {
                 "title": "Ocorreu um problema ao processar sua solicitação.",
@@ -142,7 +142,7 @@
             "title": "Compartilhar",
             "link": {
                 "title": "Compartilhar por link",
-                "text": "Copie o link da caixa de entrada ou clique no botão Copiar para a área de transferência",
+                "text": "Copie o link do campo de entrada ou clique no botão Copiar para a área de transferência",
                 "success": "Link copiado para a área de transferência"
             },
             "email": {

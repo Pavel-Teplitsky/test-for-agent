@@ -4,67 +4,67 @@
         "copyText": "텍스트 복사 테스트",
         "download": "다운로드",
         "uploadDocument": "문서 업로드",
-        "refresh": "다른 파일 업로드",
+        "refresh": "다른 파일 업로드 테스트",
         "learnMore": "자세히 알아보기",
         "saveToDrive": "드라이브에 저장 테스트",
         "tryItNow": "지금 시도해보기",
         "pricingInfo": "가격 정보"
     },
     "upload": {
-        "processing": "처리 중입니다. 잠시 기다려 주세요.",
-        "coming_soon": "곧 제공 예정",
-        "some_new_property": "새로운 값이 여기에 표시됩니다.",
-        "dran_n_drop": "드래그 & 드롭하거나 클릭하여 파일 선택",
-        "max_file_size": "최대 파일 크기 <strong>${file-size-limit}</strong> MB",
-        "privacy": "업로드 버튼을 클릭하거나 문서를 업로드함으로써 당사의 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>개인정보 보호 정책</a> 및 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>서비스 약관</a>에 동의하는 것입니다.",
+        "processing": "처리 중입니다. 잠시 기다려 주세요..123",
+        "coming_soon": "곧 출시 예정",
+        "some_new_property": "새로운 값이 여기에 있습니다. 모두 완료",
+        "dran_n_drop": "파일을 끌어놓거나 클릭하여 선택하세요",
+        "max_file_size": "최대 파일 크기 <strong>${file-size-limit}</strong>MB",
+        "privacy": "업로드 버튼을 클릭하거나 문서를 업로드함으로써, 귀하는 당사의 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>개인정보 처리방침</a> 및 <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/ ' class='text-blue-2-500'>이용 약관</a>에 동의하는 것으로 간주됩니다",
         "promo": {
             "text": "<strong>무료</strong>, <strong>기본</strong> 또는 <strong>프로페셔널</strong> 구독으로 더 많은 혜택을 누리세요!"
         }
     },
     "result": {
-        "success_h1": "파일 업로드 및 처리가 완료되었습니다",
-        "success_h2": "파일이 처리되었으며 다운로드 준비가 완료되었습니다. 여기에 일부 텍스트가 들어갑니다",
+        "success_h1": "파일 업로드 및 처리가 성공적으로 완료되었습니다",
+        "success_h2": "파일이 처리되었으며 다운로드할 수 있습니다. some text here",
         "error": "파일 업로드 및 처리가 실패했습니다",
-        "fileSent": "파일이 다음으로 전송되었습니다",
+        "fileSent": "파일이 다음으로 전송되었습니다:",
         "reuploadTitle": "다른 파일 업로드",
-        "reuploadDescription": "새 문서 처리",
+        "reuploadDescription": "새 문서 처리하기",
         "feedbackTitle": "피드백 남기기",
         "feedbackDescription": "도구 개선에 기여해 주세요",
-        "feedbackThanks": "피드백을 남겨 주셔서 감사합니다!",
+        "feedbackThanks": "피드백을 보내주셔서 감사합니다!",
         "contactUsTitle": "문의하기",
-        "contactUsDescription": "도와드릴 준비가 되어 있습니다",
+        "contactUsDescription": "고객님을 도와드릴 준비가 되어 있습니다",
         "promoTitle": "지금 Conholdate Drive에 가입하세요",
-        "promoText": "Conholdate Drive로 업무를 강화하세요 — 문서 저장, 편집 및 서명을 위한 올인원 클라우드입니다. 보안성이 뛰어나고 광고가 없으며 사용이 간편합니다. 지금 가입하여 무료로 시작하세요.",
+        "promoText": "Conholdate Drive로 업무를 강화하세요 — 문서 저장, 편집 및 서명을 위한 올인원 클라우드 서비스입니다. 보안성과 광고 없음, 사용의 용이성을 갖춘 이 서비스에 오늘 바로 가입하시고 무료로 시작하세요.",
         "promoLink": "지금 가입하기",
         "fileSaved": "파일이 저장소에 저장되었습니다",
-        "authorize": "먼저 이 <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>링크</a>를 사용해 Drive에 인증해 주세요"
+        "authorize": "이 <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>링크</a>를 통해 먼저 Drive에 로그인해 주세요"
     },
     "titles": {
-        "mostPopular": "인기 항목",
+        "mostPopular": "인기 서비스",
         "topApps": "{%s} 온라인 앱",
-        "moreApps": "기타 앱",
+        "moreApps": "더 많은 앱",
         "explore": "다른 앱 탐색하기",
         "howTo": "사용 방법",
         "faq": "자주 묻는 질문",
         "documentsOnline": "온라인 문서",
         "apps": "앱",
         "online": "온라인",
-        "about": "정보"
+        "about": "소개"
     },
     "structuredData": {
-        "videoDesc": "{%a} {%f} 영상 튜토리얼",
-        "howToDesc": "빠르고 안전한 온라인 문서 {%p}를 무료로 {%a} {%f}"
+        "videoDesc": "{%a} {%f} 하는 방법에 대한 동영상 튜토리얼",
+        "howToDesc": "{%a} {%f}를 빠르고 안전한 온라인 문서 {%p}로 무료로 사용하기"
     },
     "menuLinks": {
         "overview": "개요",
-        "moreFormats": "추가 형식",
-        "moreApps": "추가 앱",
+        "moreFormats": "더 많은 형식",
+        "moreApps": "더 많은 앱",
         "howTo": "사용 방법",
         "faq": "자주 묻는 질문"
     },
     "promo": {
-        "title": "Conholdate Drive 체험해 보기",
-        "description": "Conholdate Drive에서의 여정을 무료로 시작해 보세요. 직관적인 UI/UX로 설계된 깔끔하고 광고 없는 작업 공간에서 파일 관리가 쉽게 이루어집니다. 간편한 기본 기능이 포함된 무료 플랜, 더 유연한 사용이 가능한 기본 플랜, 그리고 고급 기능을 모두 제공하는 프로 플랜까지, Conholdate Drive는 당신의 요구에 맞춰 함께 성장하며 하루부터 distraction-free한 완벽한 경험을 제공합니다.",
+        "title": "Conholdate Drive 체험해 보세요",
+        "description": "Conholdate Drive와 함께 무료로 여정을 시작하고, 직관적인 UI/UX로 구성된 깔끔하고 광고 없는 작업 공간을 탐험하세요. 간편한 파일 관리가 가능합니다. 필수 기능이 담긴 무료 플랜, 더 유연한 사용이 가능한 기본 플랜, 고급 기능을 모두 제공하는 프로 플랜 중 자신의 요구에 맞는 플랜을 선택하세요. Conholdate Drive는 사용자의 요구에 따라 성장하며, 하루부터 쾌적하고 집중할 수 있는 경험을 제공합니다.",
         "buttonText": "자세히 알아보기",
         "wantMore": "더 많은 기능이 필요하신가요?"
     },
@@ -75,7 +75,7 @@
             "pdf": {
                 "experimental": {
                     "title": "실험적 PDF 번역",
-                    "description": "고화질 PDF 번역을 위해, 이 옵션은 문서의 원본 레이아웃, 서식 및 시각적 외형을 보다 정확하게 유지하는 고급 처리 기법을 사용합니다. 완료까지 약간의 시간이 소요될 수 있지만, 특히 복잡한 PDF 문서의 경우 보다 정확하고 완성도 높은 결과물을 제공합니다."
+                    "description": "더 높은 품질의 PDF 번역을 위해 이 옵션은 원본 문서의 레이아웃, 서식 및 시각적 외형을 보다 효과적으로 유지하는 고급 처리 방법을 사용합니다. 완료까지 약간의 시간이 소요될 수 있지만, 특히 복잡한 PDF의 경우 일반적으로 보다 정확하고 완성도 높은 결과를 제공합니다."
                 }
             }
         }
@@ -84,33 +84,33 @@
         "errors": {
             "file_empty": {
                 "title": "해당 파일이 비어 있습니다.",
-                "sub_title": "선택하신 파일은 데이터가 없습니다(0바이트).",
-                "text": "내용이 있는 파일을 선택한 후 다시 시도해 주세요."
+                "sub_title": "선택한 파일에 데이터가 없습니다(0바이트).",
+                "text": "콘텐츠가 있는 파일을 선택한 후 다시 시도해 주세요."
             },
             "file_too_big": {
-                "title": "아, 죄송합니다! 해당 파일이 너무 큽니다.",
+                "title": "업LOAD 오류! 해당 파일이 너무 큽니다.",
                 "sub_title": "파일 크기가 ${file-size-limit}MB 업로드 제한을 초과했습니다.",
-                "text": "더 큰 파일을 업로드하고 처리하려면 요금제를 업그레이드하세요. 더 빠른 성능, 고급 AI 도구, 추가 저장 공간 및 향상된 공유 기능을 누리세요."
+                "text": "더 큰 파일을 업로드하고 처리하려면 요금제를 업그레이드하세요. 빠른 처리 속도, 고급 AI 도구, 추가 저장 공간 및 강화된 공유 기능을 즐기세요."
             },
             "daily_operations_limit": {
                 "title": "일일 한도에 도달했습니다.",
                 "sub_title": "현재 요금제의 일일 처리 한도에 도달했습니다.",
-                "text": "내일 다시 시도하거나 구독을 업그레이드하여 일일 처리 한도를 늘리고, 빠른 처리, 우선 접근 및 추가 저장 공간을 해제하세요."
+                "text": "내일 다시 시도하거나 구독을 업그레이드하여 일일 처리 한도를 늘리고, 더 빠른 처리 속도, 우선 접속 및 추가 저장 공간을 이용하세요."
             },
             "connection_failure": {
                 "title": "서버 연결이 끊어졌습니다.",
                 "sub_title": "인터넷 연결을 확인한 후 다시 시도해 주세요.",
-                "text": "문제가 계속되면 페이지를 새로고침한 후 나중에 다시 시도해 주세요."
+                "text": "문제가 계속되는 경우, 페이지를 새로고침한 후 나중에 다시 시도해 주세요."
             },
             "timeout": {
                 "title": "처리 시간이 예상보다 오래 걸립니다.",
                 "sub_title": "파일을 예상 시간 내에 처리하지 못했습니다.",
-                "text": "몇 분 후 다시 시도해 주세요. 큰 파일이나 복잡한 파일은 추가 처리 시간이 소요될 수 있습니다."
+                "text": "몇 분 후에 다시 시도해 주세요. 크거나 복잡한 파일은 추가 처리 시간이 소요될 수 있습니다."
             },
             "file_damaged": {
                 "title": "파일이 손상되었거나 손상된 것으로 보입니다.",
                 "sub_title": "업로드한 파일을 읽거나 처리할 수 없습니다.",
-                "text": "파일이 장치에서 올바르게 열리는지 확인하고 다시 업로드해 주세요."
+                "text": "파일이 장치에서 올바르게 열리는지 확인한 후 다시 업로드해 주세요."
             },
             "unsupported_format": {
                 "title": "지원되지 않는 파일 형식입니다.",
@@ -120,12 +120,12 @@
             "empty_file": {
                 "title": "업로드한 파일이 비어 있습니다.",
                 "sub_title": "선택한 파일에 데이터가 포함되어 있지 않습니다.",
-                "text": "유효한 파일을 선택하고 다시 시도해 주세요."
+                "text": "유효한 파일을 선택한 후 다시 시도해 주세요."
             },
             "upload_failed": {
                 "title": "파일 업로드에 실패했습니다.",
                 "sub_title": "파일을 업로드할 수 없습니다.",
-                "text": "다시 시도해 주세요. 문제가 계속될 경우 인터넷 연결을 확인하거나 페이지를 새로 고침해 주세요."
+                "text": "다시 시도해 주세요. 문제가 지속되는 경우 인터넷 연결을 확인하거나 페이지를 새로고침해 주세요."
             },
             "processing_failed": {
                 "title": "파일 처리에 실패했습니다.",
@@ -134,7 +134,7 @@
             },
             "default": {
                 "title": "요청 처리 중 문제가 발생했습니다.",
-                "sub_title": "해당 문제 해결을 위해 팀에 알렸으며, 현재 조치 중입니다.",
+                "sub_title": "해당 문제를 해결하기 위해 팀에서 이미 조치를 취했습니다.",
                 "text": "나중에 다시 시도해 주세요."
             }
         },
@@ -142,7 +142,7 @@
             "title": "공유",
             "link": {
                 "title": "링크로 공유",
-                "text": "입력란에서 링크를 복사하거나 클립보드에 복사 버튼을 클릭하세요.",
+                "text": "입력란에서 링크를 복사하거나 클립보드로 복사 버튼을 클릭하세요.",
                 "success": "링크가 클립보드에 복사되었습니다."
             },
             "email": {
@@ -154,10 +154,10 @@
         },
         "save_to_drive": {
             "title": "드라이브에 저장",
-            "progress": "Conholdate Drive에 파일을 업로드하는 중입니다. 잠시 기다려 주세요...",
-            "success": "파일이 Drive 계정에 성공적으로 저장되었습니다.",
-            "go_to_acc": "<a href='${url}' class='text-blue-2-500'>계정</a>으로 이동",
-            "sign_up": "Drive 계정에 파일을 저장하려면 먼저 <a href='${signIn}' class='text-blue-2-500'>로그인</a>하거나 <a href='${signUp}' class='text-blue-2-500'>가입</a>해야 합니다."
+            "progress": "Conholdate 드라이브에 파일을 업로드하는 중입니다. 잠시 기다려 주세요...",
+            "success": "파일이 드라이브 계정에 성공적으로 저장되었습니다.",
+            "go_to_acc": "계정으로 <a href='${url}' class='text-blue-2-500'>이동하기</a>",
+            "sign_up": "드라이브 계정에 파일을 저장하려면 먼저 <a href='${signIn}' class='text-blue-2-500'>로그인</a>하거나 <a href='${signUp}' class='text-blue-2-500'>회원 가입</a>해야 합니다."
         }
     }
 }

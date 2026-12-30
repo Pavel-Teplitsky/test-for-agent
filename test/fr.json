@@ -1,43 +1,43 @@
 {
     "buttons": {
-        "copyLink": "Copier le lien QA",
-        "copyText": "Copier le texte test",
+        "copyLink": "Copier le lien",
+        "copyText": "Copier le texte",
         "download": "Télécharger",
         "uploadDocument": "Télécharger un document",
-        "refresh": "Télécharger un autre fichier test",
+        "refresh": "Actualiser",
         "learnMore": "En savoir plus",
-        "saveToDrive": "Enregistrer dans Drive test",
-        "tryItNow": "Essayer maintenant",
+        "saveToDrive": "Enregistrer dans Drive",
+        "tryItNow": "Essayez maintenant",
         "pricingInfo": "Informations sur les tarifs"
     },
     "upload": {
-        "processing": "Traitement en cours, veuillez patienter.. fer",
+        "processing": "Traitement en cours, veuillez patienter",
         "coming_soon": "Bientôt disponible",
-        "some_new_property": "Nouvelle valeur apparaîtra ici tout est prêt test",
+        "some_new_property": "Nouvelle valeur à venir — tout est prêt",
         "dran_n_drop": "Glissez-déposez ou cliquez pour choisir des fichiers",
-        "max_file_size": "Taille maximale du fichier <strong>${file-size-limit}</strong> Mo",
-        "privacy": "En cliquant sur le bouton de téléchargement ou en envoyant un document, vous acceptez notre <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politique de confidentialité</a> et nos <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Conditions d'utilisation</a>",
+        "max_file_size": "Taille maximale du fichier : <strong>${file-size-limit}</strong> Mo",
+        "privacy": "En cliquant sur le bouton de téléchargement ou en téléchargeant un document, vous acceptez notre <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politique de confidentialité</a> et nos <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Conditions d'utilisation</a>",
         "promo": {
             "text": "Obtenez davantage avec les abonnements <strong>Gratuit</strong>, <strong>Basic</strong> ou <strong>Professional</strong> !"
         }
     },
     "result": {
-        "success_h1": "Fichier transféré et traité avec succès",
+        "success_h1": "Fichier téléversé et traité avec succès",
         "success_h2": "Votre fichier a été traité et est prêt à être téléchargé. some text here",
-        "error": "Le transfert et le traitement du fichier ont échoué",
+        "error": "Le téléversement et le traitement du fichier ont échoué",
         "fileSent": "Le fichier a été envoyé à",
-        "reuploadTitle": "Télécharger un autre fichier",
-        "reuploadDescription": "Traitement d'un nouveau document",
+        "reuploadTitle": "Téléverser un autre fichier",
+        "reuploadDescription": "Traiter un nouveau document",
         "feedbackTitle": "Laisser un avis",
         "feedbackDescription": "Aidez-nous à améliorer nos outils",
-        "feedbackThanks": "Merci d'avoir laissé un avis !",
-        "contactUsTitle": "Nous contacter",
+        "feedbackThanks": "Merci d'avoir laissé vos commentaires !",
+        "contactUsTitle": "Contactez-nous",
         "contactUsDescription": "Nous sommes là pour vous aider",
         "promoTitle": "Rejoignez Conholdate Drive dès aujourd'hui",
-        "promoText": "Optimisez votre travail avec Conholdate Drive — la solution cloud tout-en-un pour stocker, modifier et signer des documents. Sécurisé, sans publicité et facile à utiliser. Rejoignez-nous dès aujourd'hui et commencez gratuitement.",
+        "promoText": "Optimisez votre travail avec Conholdate Drive — la solution tout-en-un dans le cloud pour stocker, modifier et signer des documents. Sécurisé, sans publicité et facile à utiliser. Rejoignez-nous dès maintenant et commencez gratuitement.",
         "promoLink": "Rejoindre maintenant",
         "fileSaved": "Le fichier a été enregistré dans votre stockage",
-        "authorize": "Veuillez d'abord vous authentifier sur votre Drive à l'aide de ce <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>lien</a>"
+        "authorize": "Veuillez d'abord vous authentifier sur votre Drive via ce <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>lien</a>"
     },
     "titles": {
         "mostPopular": "Les plus populaires",
@@ -46,17 +46,17 @@
         "explore": "Découvrir d'autres applications",
         "howTo": "Comment faire",
         "faq": "FAQ",
-        "documentsOnline": "Documents en ligne",
+        "documentsOnline": "documents en ligne",
         "apps": "Applications",
         "online": "En ligne",
         "about": "À propos"
     },
     "structuredData": {
         "videoDesc": "Tutoriel vidéo sur comment {%a} {%f}",
-        "howToDesc": "{%a} {%f} gratuitement avec un document en ligne rapide et sécurisé {%p}"
+        "howToDesc": "{%a} {%f} gratuitement avec une conversion rapide et sécurisée de documents en ligne {%p}"
     },
     "menuLinks": {
-        "overview": "aperçu",
+        "overview": "vue d'ensemble",
         "moreFormats": "autres formats",
         "moreApps": "autres applications",
         "howTo": "comment faire",
@@ -64,18 +64,18 @@
     },
     "promo": {
         "title": "Essayez Conholdate Drive",
-        "description": "Démarrez votre parcours avec Conholdate Drive gratuitement et découvrez un espace de travail propre, sans publicité, conçu avec une interface utilisateur intuitive (UI/UX) qui rend la gestion de fichiers simple et efficace. Que vous ayez besoin des fonctionnalités essentielles avec notre offre gratuite, plus de flexibilité avec l’offre de base ou la pleine puissance des fonctionnalités avancées avec l’offre Pro, Conholdate Drive s’adapte à vos besoins—vous offrant une expérience fluide et sans distraction dès le premier jour.",
+        "description": "Commencez votre parcours avec Conholdate Drive gratuitement et découvrez un espace de travail propre, sans publicité, conçu avec une interface utilisateur intuitife qui simplifie la gestion des fichiers. Que vous ayez besoin des fonctionnalités essentielles avec notre offre gratuite, d’une plus grande flexibilité avec l’offre de base ou de l’ensemble des fonctionnalités avancées de l’offre Pro, Conholdate Drive s’adapte à vos besoins — vous offrant une expérience fluide et sans distraction dès le premier jour.",
         "buttonText": "En savoir plus",
-        "wantMore": "Vous souhaitez plus ?"
+        "wantMore": "Vous en voulez plus ?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Sélectionnez les langues source -> cible",
-            "selectDestenationLangs": "Sélectionnez la langue cible",
+            "selectSourceAndDesitinationLangs": "Choisir les langues source → cible",
+            "selectDestenationLangs": "Choisir la langue cible",
             "pdf": {
                 "experimental": {
                     "title": "Traduction PDF expérimentale",
-                    "description": "Pour des traductions PDF de meilleure qualité, cette option utilise une méthode de traitement avancée qui préserve mieux la mise en page, la mise en forme et l’apparence visuelle du document original. Bien qu’elle puisse prendre un peu plus de temps à s’exécuter, elle fournit généralement des résultats plus précis et soignés, surtout pour les PDF complexes."
+                    "description": "Pour des traductions PDF de meilleure qualité, cette option utilise une méthode de traitement avancée qui préserve mieux la mise en page, la mise en forme et l’apparence visuelle du document original. Bien qu’elle puisse prendre un peu plus de temps à s’exécuter, elle génère généralement des résultats plus précis et soignés, notamment pour les PDF complexes."
                 }
             }
         }
@@ -85,22 +85,22 @@
             "file_empty": {
                 "title": "Ce fichier est vide.",
                 "sub_title": "Le fichier sélectionné ne contient aucune donnée (0 octet).",
-                "text": "Veuillez sélectionner un fichier contenant du contenu et réessayez."
+                "text": "Veuillez sélectionner un fichier contenant du contenu et réessayer."
             },
             "file_too_big": {
                 "title": "Oups ! Ce fichier est trop volumineux.",
                 "sub_title": "Votre fichier dépasse la limite de téléchargement de ${file-size-limit} Mo.",
-                "text": "Passez à une offre supérieure pour télécharger et traiter des fichiers plus volumineux, profiter d’une performance plus rapide, d’outils d’IA avancés, d’un espace de stockage supplémentaire et de fonctionnalités de partage améliorées."
+                "text": "Passer à un abonnement supérieur vous permet de télécharger et traiter des fichiers plus volumineux, et de profiter de performances plus rapides, d’outils d’IA avancés, d’un espace de stockage supplémentaire et de fonctionnalités de partage améliorées."
             },
             "daily_operations_limit": {
                 "title": "Limite quotidienne atteinte.",
-                "sub_title": "Vous avez atteint la limite quotidienne de traitements pour votre offre actuelle.",
-                "text": "Veuillez réessayer demain ou passez à une offre supérieure pour augmenter vos limites quotidiennes, débloquer un traitement plus rapide, un accès prioritaire et un espace de stockage supplémentaire."
+                "sub_title": "Vous avez atteint la limite quotidienne de traitement prévue pour votre abonnement actuel.",
+                "text": "Veuillez réessayer demain ou passez à un abonnement supérieur pour augmenter vos limites quotidiennes, débloquer des traitements plus rapides, accéder à une priorité et obtenir davantage de stockage."
             },
             "connection_failure": {
                 "title": "Connexion au serveur perdue.",
                 "sub_title": "Veuillez vérifier votre connexion Internet et réessayer.",
-                "text": "Si le problème persiste, veuillez rafraîchir la page et réessayer ultérieurement."
+                "text": "Si le problème persiste, veuillez actualiser la page et réessayer plus tard."
             },
             "timeout": {
                 "title": "Le traitement prend plus de temps que prévu.",
@@ -114,8 +114,8 @@
             },
             "unsupported_format": {
                 "title": "Format de fichier non pris en charge.",
-                "sub_title": "Ce type de fichier n’est actuellement pas pris en charge.",
-                "text": "Veuillez convertir le fichier en un format pris en charge, puis réessayez."
+                "sub_title": "Ce type de fichier n’est pas actuellement pris en charge.",
+                "text": "Veuillez convertir le fichier en un format pris en charge et réessayez."
             },
             "empty_file": {
                 "title": "Le fichier téléchargé est vide.",
@@ -128,9 +128,9 @@
                 "text": "Veuillez réessayer. Si le problème persiste, vérifiez votre connexion Internet ou actualisez la page."
             },
             "processing_failed": {
-                "title": "Le traitement du fichier a échoué.",
+                "title": "Échec du traitement du fichier.",
                 "sub_title": "Une erreur inattendue s’est produite lors du traitement de votre fichier.",
-                "text": "Veuillez réessayer ultérieurement ou télécharger un fichier différent."
+                "text": "Veuillez réessayer ultérieurement ou téléverser un autre fichier."
             },
             "default": {
                 "title": "Une erreur s’est produite lors du traitement de votre demande.",
@@ -142,22 +142,22 @@
             "title": "Partager",
             "link": {
                 "title": "Partager via un lien",
-                "text": "Copiez le lien à partir du champ de saisie ou cliquez sur le bouton Copier dans le presse-papier",
+                "text": "Copiez le lien depuis le champ de saisie ou cliquez sur le bouton Copier dans le presse-papier",
                 "success": "Lien copié dans le presse-papier"
             },
             "email": {
-                "title": "Partager par e-mail",
+                "title": "Partager par courriel",
                 "text": "Le lien partagé sera envoyé à l’adresse e-mail indiquée",
-                "progress": "Envoi de l’email en cours. Veuillez patienter...",
-                "success": "L’email a été envoyé avec succès !"
+                "progress": "Envoi de l'e-mail. Veuillez patienter...",
+                "success": "E-mail envoyé avec succès !"
             }
         },
         "save_to_drive": {
             "title": "Enregistrer sur Drive",
-            "progress": "Téléversement du fichier vers Conholdate Drive en cours. Veuillez patienter...",
+            "progress": "Téléchargement du fichier vers Conholdate Drive. Veuillez patienter...",
             "success": "Fichier enregistré avec succès dans votre compte Drive.",
             "go_to_acc": "Accédez à votre <a href='${url}' class='text-blue-2-500'>compte</a>",
-            "sign_up": "Pour enregistrer des fichiers dans votre compte Drive, vous devez d’abord vous <a href='${signIn}' class='text-blue-2-500'>connecter</a> ou vous <a href='${signUp}' class='text-blue-2-500'>inscrire</a>."
+            "sign_up": "Pour enregistrer des fichiers dans votre compte Drive, vous devez d'abord vous <a href='${signIn}' class='text-blue-2-500'>connecter</a> ou vous <a href='${signUp}' class='text-blue-2-500'>inscrire</a>."
         }
     }
 }

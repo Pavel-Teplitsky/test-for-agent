@@ -1,70 +1,70 @@
 {
     "buttons": {
-        "copyLink": "Kopiraj vezu",
-        "copyText": "Kopiraj tekst",
+        "copyLink": "Kopiraj poveznicu QA",
+        "copyText": "Kopiraj tekst test",
         "download": "Preuzmi",
         "uploadDocument": "Prenesi dokument",
-        "refresh": "Ponovno prenesi drugu datoteku",
-        "learnMore": "Saznajte više",
-        "saveToDrive": "Spremi u Google Disk",
-        "tryItNow": "Isprobajte sada",
-        "pricingInfo": "Informacije o cijenama"
+        "refresh": "Prenesi drugu datoteku test",
+        "learnMore": "Saznaj više",
+        "saveToDrive": "Spremi u Disk test",
+        "tryItNow": "Isprobaj sada",
+        "pricingInfo": "Podaci o cijenama"
     },
     "upload": {
-        "processing": "Obrada, molimo pričekajte…",
-        "coming_soon": "Uskoro dostupno",
+        "processing": "Obrađivanje. Pričekajte..123",
+        "coming_soon": "Uskoro",
         "some_new_property": "Nova vrijednost bit će ovdje, sve gotovo",
-        "dran_n_drop": "Povlačenje i otpust ili klik za odabir datoteka",
-        "max_file_size": "Maks. veličina datoteke <strong>${file-size-limit}</strong> MB",
-        "privacy": "Klikom na gumb za slanje ili slanjem dokumenta, slažete se s našim <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Pravilnikom o privatnosti</a> i <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Uvjetima korištenja</a>",
+        "dran_n_drop": "Povucite i ispustite ili kliknite za odabir datoteka",
+        "max_file_size": "Maksimalna veličina datoteke <strong>${file-size-limit}</strong> MB",
+        "privacy": "Klikom na gumb za slanje ili slanjem dokumenta pristajete na našu <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Politiku privatnosti</a> i <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Uvjete pružanja usluge</a>",
         "promo": {
-            "text": "Dobijte više s <strong>Besplatnom</strong>, <strong>Osnovnom</strong> ili <strong>Profesionalnom</strong> pretplatom!"
+            "text": "Dobijte više s <strong>Besplatnim</strong>, <strong>Osnovnim</strong> ili <strong>Profesionalnim</strong> pretplatama!"
         }
     },
     "result": {
-        "success_h1": "Datoteka je uspješno poslana i obrađena",
-        "success_h2": "Vaša je datoteka obrađena i spremna za preuzimanje. neki tekst ovdje",
-        "error": "Slanje i obrada datoteke nije uspjela",
+        "success_h1": "Datoteka uspješno poslana i obrađena",
+        "success_h2": "Vaša je datoteka obrađena i spremna za preuzimanje. some text here",
+        "error": "Slanje i obrada datoteke nisu uspjeli",
         "fileSent": "Datoteka je poslana na",
-        "reuploadTitle": "Ponovno pošaljite drugu datoteku",
+        "reuploadTitle": "Ponovno pošaljite datoteku",
         "reuploadDescription": "Obradite novi dokument",
         "feedbackTitle": "Ostavite povratnu informaciju",
         "feedbackDescription": "Pomozite nam poboljšati naše alate",
-        "feedbackThanks": "Hvala što ste ostavili povratne informacije!",
+        "feedbackThanks": "Hvala na ostavljenoj povratnoj informaciji!",
         "contactUsTitle": "Kontaktirajte nas",
-        "contactUsDescription": "Tu smo da vam pomognemo",
-        "promoTitle": "Pridružite se Conholdate Driveu već danas",
-        "promoText": "Ogledajte svoj rad s Conholdate Driveom — sveobuhvatnim cloud rješenjem za spremanje, uređivanje i potpisivanje dokumenata. Sigurno, bez oglasa i jednostavno za korištenje. Pridružite se već danas i započnite besplatno.",
+        "contactUsDescription": "Ovdje smo da vam pomognemo",
+        "promoTitle": "Pridružite se Conholdate Driveu danas",
+        "promoText": "Ojačajte svoj posao s Conholdate Driveom — sve u jednom oblaku za pohranu, uređivanje i potpisivanje dokumenata. Siguran, bez oglasa i jednostavan za korištenje. Pridružite se danas i počnite besplatno.",
         "promoLink": "Pridruži se sada",
-        "fileSaved": "Datoteka je spremljena u vaše pohrani",
-        "authorize": "Prvo se morate ovjeriti u svoj Drive putem ovog <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>linka</a>"
+        "fileSaved": "Datoteka je spremljena u vašu pohranu",
+        "authorize": "Prvo se morate autorizirati u svoj Drive putem ovog <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>poveznice</a>"
     },
     "titles": {
-        "mostPopular": "Najpopularnije",
-        "topApps": "{%s} online aplikacije",
+        "mostPopular": "Najpopularniji",
+        "topApps": "Online aplikacije: {%s}",
         "moreApps": "Još aplikacija",
         "explore": "Istražite druge aplikacije",
         "howTo": "Kako",
-        "faq": "Česta pitanja",
-        "documentsOnline": "dokumenti na internetu",
+        "faq": "ČPP",
+        "documentsOnline": "dokumenti na mreži",
         "apps": "Aplikacije",
-        "online": "Na internetu",
-        "about": "O nam"
+        "online": "Na mreži",
+        "about": "O nama"
     },
     "structuredData": {
-        "videoDesc": "Vodič za video tutorial kako {%a} {%f}",
-        "howToDesc": "{%a} {%f} besplatno s brzim i sigurnim dokumentima na internetu {%p}"
+        "videoDesc": "Vodič za {%a} {%f}",
+        "howToDesc": "{%a} {%f} besplatno s brzim i sigurnim online alatom za {%p}"
     },
     "menuLinks": {
         "overview": "pregled",
         "moreFormats": "više formata",
         "moreApps": "više aplikacija",
         "howTo": "kako",
-        "faq": "ČPP"
+        "faq": "FAQ"
     },
     "promo": {
         "title": "Isprobajte Conholdate Drive",
-        "description": "Započnite svoju putovanje s Conholdate Drive-om besplatno i istražite čist, bez-oglašavanja radni prostor izgrađen s intuitivnim UI/UX-om koji čini upravljanje datotekama jednostavnim. Bilo da vam trebaju osnovne funkcije s našim Besplatnim planom, veća fleksibilnost s Osnovnim planom ili puna moć naprednih funkcija u Pro planu, Conholdate Drive raste uz vaše potrebe – pružajući vam bezobrizan i bez prekida iskustvo od prvog dana.",
+        "description": "Započnite svoj put s Conholdate Drive-om besplatno i istražite čisti, bezoglasi radni prostor građen s intuitivnim korisničkim sučeljem (UI/UX), koji olakšava upravljanje datotekama. Bilo da vam trebaju osnovne značajke u besplatnoj verziji, veća fleksibilnost u Basic verziji ili potpuna snaga naprednih značajki u Pro verziji, Conholdate Drive raste uz Vaše potrebe – pružajući Vam besprijekorni, usredotočen iskustvo od prvog dana.",
         "buttonText": "Saznajte više",
         "wantMore": "Želite više?"
     },
@@ -75,7 +75,7 @@
             "pdf": {
                 "experimental": {
                     "title": "Eksperimentalni prijevod PDF-a",
-                    "description": "Za kvalitetnije PDF prijevode, ta opcija koristi naprednu metodu obrade koja bolje čuva izvorni raspored, oblikovanje i vizualni izgled dokumenta. Iako može trajati malo duže, obično daje točnije i urađenije rezultate, posebno za složene PDF-ove."
+                    "description": "Za kvalitetnije PDF prijevode, ova opcija koristi naprednu metodu obrade koja bolje čuva izvorni raspored, formatiranje i vizualni izgled dokumenta. Iako može potrajati malo duže, obično pruža preciznije i svršenije rezultate, pogotovo za složene PDF-ove."
                 }
             }
         }
@@ -83,33 +83,33 @@
     "dialogs": {
         "errors": {
             "file_empty": {
-                "title": "Ta je datoteka prazna.",
-                "sub_title": "Odabrana datoteka ne sadrži podatke (0 bajtova).",
-                "text": "Odaberite datoteku koja sadrži sadržaj i pokušajte ponovno."
+                "title": "Ta datoteka je prazna.",
+                "sub_title": "Odabrana datoteka ne sadrži nikakve podatke (0 bajtova).",
+                "text": "Odaberite datoteku koja sadrži sadržaj i pokušajte ponovo."
             },
             "file_too_big": {
                 "title": "Ups! Ta datoteka je prevelika.",
-                "sub_title": "Vaša datoteka premašuje limit prijenosa od ${file-size-limit} MB.",
-                "text": "Nadogradite svoj plan za prijenos i obradu većih datoteka, iskoristite bržu performansu, napredne AI alate, dodatnu pohranu i naprednije značajke dijeljenja."
+                "sub_title": "Vaša datoteka premašuje ${file-size-limit} MB ograničenje za slanje.",
+                "text": "Nadogradite svoj plan kako biste mogli slati i obradivati veće datoteke, iskustvo bržeg izvođenja, napredne alate za umjetnu inteligenciju, dodatnu pohranu i poboljšane značajke dijeljenja."
             },
             "daily_operations_limit": {
-                "title": "Dnevni limit dosegnut.",
-                "sub_title": "Dosegli ste dnevni limit obrade za vaš trenutačni plan.",
-                "text": "Pokušajte ponovno sutra ili nadogradite pretplatu kako biste povećali dnevne limite, otključali bržu obradu, prioritetni pristup i dodatnu pohranu."
+                "title": "Dnevno ograničenje dosegnuto.",
+                "sub_title": "Dosegli ste dnevno ograničenje obrade za trenutačni plan.",
+                "text": "Pokušajte ponovno sutra ili nadogradite pretplatu kako biste povećali dnevna ograničenja, otključali bržu obradu, prioritetni pristup i dodatnu pohranu."
             },
             "connection_failure": {
                 "title": "Veza s poslužiteljem prekinuta.",
-                "sub_title": "Provjerite internetsku vezu i pokušajte ponovno.",
-                "text": "Ako se problem nastavi, osvježite stranicu i pokušajte kasnije."
+                "sub_title": "Provjerite vezu s internetom i pokušajte ponovno.",
+                "text": "Ako se problem nastavi, osvježite stranicu i pokušajte kasnije ponovno."
             },
             "timeout": {
-                "title": "Obrada traje duže od očekivano.",
-                "sub_title": "Vaša datoteka nije mogla biti obrađena unutar očekivanog vremena.",
-                "text": "Pričekajte nekoliko minuta i pokušajte ponovno. Veće ili složenije datoteke mogu zahtijevati dodatno vrijeme za obradu."
+                "title": "Obrada traje dulje od očekivanog.",
+                "sub_title": "Vašu datoteku nije bilo moguće obraditi unutar očekivanog vremena.",
+                "text": "Pričekajte nekoliko minuta i pokušajte ponovno. Veće ili kompleksnije datoteke mogu zahtijevati dodatno vrijeme za obradu."
             },
             "file_damaged": {
-                "title": "Datoteka izgleda oštećena ili pokvarena.",
-                "sub_title": "Nismo mogli pročitati ili obraditi poslanu datoteku.",
+                "title": "Datoteka izgleda oštećena ili oštećena.",
+                "sub_title": "Nismo mogli pročitati niti obraditi poslanu datoteku.",
                 "text": "Provjerite može li se datoteka ispravno otvoriti na vašem uređaju i pokušajte je ponovno poslati."
             },
             "unsupported_format": {
@@ -130,10 +130,10 @@
             "processing_failed": {
                 "title": "Obrada datoteke nije uspjela.",
                 "sub_title": "Došlo je do neočekivane pogreške tijekom obrade vaše datoteke.",
-                "text": "Pokušajte ponovno kasnije ili učitajte drugu datoteku."
+                "text": "Pokušajte ponovno kasnije ili uploadajte drugu datoteku."
             },
             "default": {
-                "title": "Dogodila se greška prilikom obrade vašeg zahtjeva.",
+                "title": "Dogodila se pogreška tijekom obrade vašeg zahtjeva.",
                 "sub_title": "Naš tim je obaviješten i radi na rješavanju problema.",
                 "text": "Pokušajte ponovno kasnije."
             }
@@ -141,23 +141,23 @@
         "share": {
             "title": "Podijeli",
             "link": {
-                "title": "Podijeli preko poveznice",
-                "text": "Kopirajte poveznicu iz polja za unos ili kliknite na gumb Kopiraj u međuspremnik",
-                "success": "Poveznica je kopirana u međuspremnik"
+                "title": "Podijeli preko veze",
+                "text": "Kopirajte vezu s polja za unos ili kliknite gumb za kopiranje u međuspremnik",
+                "success": "Veza je kopirana u međuspremnik"
             },
             "email": {
-                "title": "Podijeli putem e-maila",
-                "text": "Poveznica za zajedničko korištenje biti će poslana na navedenu e-mail adresu",
-                "progress": "Slanje e-maila. Molimo pričekajte...",
-                "success": "E-mail je uspješno poslan!"
+                "title": "Podijeli preko e-maila",
+                "text": "Veza za dijeljenje biti će poslana na navedenu e-mail adresu",
+                "progress": "Slanje e-pošte. Molimo pričekajte...",
+                "success": "E-pošta uspješno poslana!"
             }
         },
         "save_to_drive": {
             "title": "Spremi u Drive",
-            "progress": "Prijenos datoteke na Conholdate Drive. Molimo pričekajte...",
-            "success": "Datoteka je uspješno spremljena u vaš račun na Driveu.",
+            "progress": "Prenos datoteke u Conholdate Drive. Molimo pričekajte...",
+            "success": "Datoteka je uspješno spremljena u vaš Conholdate Drive račun.",
             "go_to_acc": "Idite na svoj <a href='${url}' class='text-blue-2-500'>račun</a>",
-            "sign_up": "Da biste spremanjali datoteke u svoj račun na Driveu, prvo se morate <a href='${signIn}' class='text-blue-2-500'>prijaviti</a> ili <a href='${signUp}' class='text-blue-2-500'>registrirati</a>."
+            "sign_up": "Za spremanje datoteka u svoj Conholdate Drive račun morate se prvo <a href='${signIn}' class='text-blue-2-500'>prijaviti</a> ili <a href='${signUp}' class='text-blue-2-500'>registrirati</a>."
         }
     }
 }

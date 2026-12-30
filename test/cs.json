@@ -1,81 +1,81 @@
 {
     "buttons": {
-        "copyLink": "Kopírovat odkaz QA",
+        "copyLink": "QA Kopírovat odkaz",
         "copyText": "Kopírovat text test",
         "download": "Stáhnout",
         "uploadDocument": "Nahrát dokument",
         "refresh": "Nahrát další soubor test",
         "learnMore": "Zjistit více",
-        "saveToDrive": "Uložit do disku Google test",
+        "saveToDrive": "Uložit do Disku test",
         "tryItNow": "Vyzkoušet nyní",
-        "pricingInfo": "Informace o ceně"
+        "pricingInfo": "Informace o cenách"
     },
     "upload": {
-        "processing": "Zpracovává se, čekejte prosím.. fer",
-        "coming_soon": "Brzy dostupné",
-        "some_new_property": "Zde bude nová hodnota, vše hotovo test",
+        "processing": "Zpracovává se, čekejte prosím..123",
+        "coming_soon": "Již brzy",
+        "some_new_property": "Nová hodnota bude zde, vše hotovo",
         "dran_n_drop": "Přetáhněte sem nebo klikněte pro výběr souborů",
         "max_file_size": "Max. velikost souboru <strong>${file-size-limit}</strong> MB",
-        "privacy": "Kliknutím na tlačítko nahrát nebo nahráním dokumentu souhlasíte s našimi <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Zásadami ochrany osobních údajů</a> a <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Smluvními podmínkami</a>",
+        "privacy": "Kliknutím na tlačítko nahrát nebo nahráním dokumentu souhlasíte s našimi <a rel='nofollow noopener' href='https://about.conholdate.app/legal/privacy-policy' class='text-blue-2-500'>Zásadami ochrany osobních údajů</a> a <a rel='nofollow noopener' href='https://about.conholdate.app/legal/tos/' class='text-blue-2-500'>Obchodními podmínkami</a>",
         "promo": {
-            "text": "Získejte více s předplatnými <strong>Free</strong>, <strong>Basic</strong> nebo <strong>Professional</strong>!"
+            "text": "Získejte více s předplatným <strong> zdarma</strong>, <strong>Základní</strong> nebo <strong>Profesionální</strong>!"
         }
     },
     "result": {
-        "success_h1": "Soubor úspěšně nahrán a zpracován",
-        "success_h2": "Váš soubor byl zpracován a je připraven ke stažení. nějaký text zde",
-        "error": "Nahrání a zpracování souboru selhalo",
-        "fileSent": "Soubor byl odeslán do",
+        "success_h1": "Soubor byl úspěšně nahrán a zpracován",
+        "success_h2": "Váš soubor byl zpracován a je připraven ke stažení. zde nějaký text",
+        "error": "Nahrání a zpracování souboru se nezdařilo",
+        "fileSent": "Soubor byl odeslán na",
         "reuploadTitle": "Nahrát další soubor",
         "reuploadDescription": "Zpracovat nový dokument",
         "feedbackTitle": "Zanechat zpětnou vazbu",
-        "feedbackDescription": "Pomozte nám vylepšit naše nástroje",
-        "feedbackThanks": "Děkujeme za odeslání zpětné vazby!",
+        "feedbackDescription": "Pomozte nám zlepšit naše nástroje",
+        "feedbackThanks": "Děkujeme za zpětnou vazbu!",
         "contactUsTitle": "Kontaktujte nás",
         "contactUsDescription": "Jsme tu, abychom vám pomohli",
         "promoTitle": "Připojte se k Conholdate Drive ještě dnes",
-        "promoText": "Získejte silný výkon pro svou práci s Conholdate Drive — jedním komplexním řešením v cloudu pro ukládání, úpravy a podepisování dokumentů. Bezpečné, bez reklam a snadné v použití. Připojte se ještě dnes a začněte zdarma.",
+        "promoText": "Využijte výkon Conholdate Drive — jednotného cloudového řešení pro ukládání, úpravu a podepisování dokumentů. Zabezpečené, bez reklam a snadné v použití. Připojte se ještě dnes a začněte zdarma.",
         "promoLink": "Připojit se nyní",
         "fileSaved": "Soubor byl uložen do vašeho úložiště",
-        "authorize": "Nejprve se prosím přihlaste ke svému účtu Conholdate Drive pomocí tohoto <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>odkazu</a>"
+        "authorize": "Nejprve se prosím přihlaste do svého účtu Conholdate Drive pomocí tohoto <a target='_blank' rel='nofollow noopener' href='https://drive.conholdate.app/signin' class='text-blue-2-500'>odkazu</a>"
     },
     "titles": {
-        "mostPopular": "Nejoblíbenější",
-        "topApps": "{%s} online aplikace",
+        "mostPopular": "Nejpopulárnější",
+        "topApps": "Online aplikace {%s}",
         "moreApps": "Více aplikací",
         "explore": "Prozkoumat další aplikace",
         "howTo": "Jak na to",
-        "faq": "Často kladené otázky",
+        "faq": "FAQ",
         "documentsOnline": "dokumenty online",
         "apps": "Aplikace",
         "online": "Online",
         "about": "O nás"
     },
     "structuredData": {
-        "videoDesc": "Videonávod k {%a} {%f}",
-        "howToDesc": "{%a} {%f} zdarma s rychlým a bezpečným online dokumentovým {%p}"
+        "videoDesc": "Video návod, jak na {%a} {%f}",
+        "howToDesc": "{%a} {%f} zdarma s rychlým a bezpečným online dokumentem {%p}"
     },
     "menuLinks": {
         "overview": "přehled",
         "moreFormats": "více formátů",
         "moreApps": "více aplikací",
         "howTo": "jak na to",
-        "faq": "Často kladené otázky"
+        "faq": "Časté dotazy"
     },
     "promo": {
         "title": "Vyzkoušejte Conholdate Drive",
-        "description": "Zahajte svou cestu s Conholdate Drive zdarma a prozkoumejte čistý prostor bez reklam, který je navržen intuitivním UI/UX a umožňuje snadné správě souborů. Ať už potřebujete základní funkce v bezplatném plánu, větší flexibilitu v plánu Basic nebo plnou sílu pokročilých funkcí v plánu Pro, Conholdate Drive roste spolu s vašimi potřebami – díky čemuž získáte bezproblémový, bezbolemy zrušený zážitek už od prvního dne.",
+        "description": "Začněte svou cestu s Conholdate Drive zdarma a zkuste čistý prostředí bez reklam s intuitivním rozhraním UI/UX, které usnadňuje správu souborů. Ať už potřebujete základní funkce ve Free verzi, více flexibility v Basic verzi nebo plný výkon pokročilých funkcí v Pro verzi, Conholdate Drive se přizpůsobuje vašim potřebám – poskytuje vám tak bezproblémový a bezrušivý zážitek už od prvního dne.",
         "buttonText": "Zjistit více",
-        "wantMore": "Chcete víc?"
+        "wantMore": "Chcete více?"
     },
     "products": {
         "translation": {
-            "selectSourceAndDesitinationLangs": "Vyberte jazyk zdroje -> jazyk cíle",
+            "selectSourceAndDesitinationLangs": "Vyberte jazyk zdroj -> cíl",
             "selectDestenationLangs": "Vyberte cílový jazyk",
             "pdf": {
                 "experimental": {
                     "title": "Experimentální překlad PDF",
-                    "description": "Pro kvalitnější překlady PDF tento režim používá pokročilou metodu zpracování, která lépe zachovává původní rozložení, formátování a vizuální vzhled dokumentu. Může trvat o něco déle, obvykle však poskytuje přesnější a dokonalejší výsledky, zejména u složitých PDF."
+                    "description": "Tato volba zajišťuje kvalitnější překlady PDF pomocí pokročilé metody zpracování, která lépe zachovává původní rozložení, formátování a vizuální vzhled dokumentu. Ačkoliv může trvat o něco déle, obvykle poskytuje přesnější a propracovanější výsledky, zejména u složitých PDF dokumentů."
                 }
             }
         }
@@ -85,55 +85,55 @@
             "file_empty": {
                 "title": "Tento soubor je prázdný.",
                 "sub_title": "Vybraný soubor neobsahuje žádná data (0 bajtů).",
-                "text": "Vyberte prosím soubor, který obsahuje obsah, a zkuste to znovu."
+                "text": "Vyberte soubor obsahující obsah a zkuste to znovu."
             },
             "file_too_big": {
                 "title": "Jejda! Tento soubor je příliš velký.",
                 "sub_title": "Váš soubor překračuje limit nahrávání ${file-size-limit} MB.",
-                "text": "Přeupgradujte svůj plán pro nahrávání a zpracování větších souborů, využívejte rychlejší výkon, pokročilé nástroje AI, další úložný prostor a rozšířené funkce sdílení."
+                "text": "Přejděte na vyšší tarif, abyste mohli nahrávat a zpracovávat větší soubory, využívat rychlejší výkon, pokročilé nástroje AI, zvýšenou kapacitu úložiště a rozšířené možnosti sdílení."
             },
             "daily_operations_limit": {
                 "title": "Denní limit dosažen.",
-                "sub_title": "Dosáhli jste denního limitu zpracování pro váš aktuální plán.",
-                "text": "Zkuste to prosím znovu zítra nebo upgradujte své předplatné, aby jste zvýšili denní limity, odemkli rychlejší zpracování, získali přednostní přístup a další úložný prostor."
+                "sub_title": "Dosáhli jste denního limitu zpracování pro vámi vybraný tarif.",
+                "text": "Zkuste to prosím znovu zítra nebo přejděte na vyšší předplatné, čímž si zvýšíte denní limity, odemknete rychlejší zpracování, získáte upřednostňující přístup a dodatečný úložný prostor."
             },
             "connection_failure": {
                 "title": "Spojení se serverem bylo přerušeno.",
-                "sub_title": "Zkontrolujte prosím své internetové připojení a zkuste to znovu.",
-                "text": "Pokud problém přetrvává, obnovte prosím stránku a zkuste to později."
+                "sub_title": "Zkontrolujte prosím své připojení k internetu a zkuste to znovu.",
+                "text": "Pokud problém přetrvává, obnovte prosím stránku a opakujte akci později."
             },
             "timeout": {
                 "title": "Zpracování trvá déle než očekáváno.",
-                "sub_title": "Váš soubor nebyl zpracován v očekávaném čase.",
-                "text": "Počkejte prosím několik minut a zkuste to znovu. Velké nebo složité soubory mohou vyžadovat dodatečný čas pro zpracování."
+                "sub_title": "Váš soubor nebylo možné zpracovat ve stanoveném čase.",
+                "text": "Počkejte prosím několik minut a zkuste to znovu. Velké nebo složité soubory mohou vyžadovat delší dobu zpracování."
             },
             "file_damaged": {
-                "title": "Soubor je zřejmě poškozen nebo poškozený.",
+                "title": "Soubor se zdá být poškozený nebo poškozený.",
                 "sub_title": "Nepodařilo se nám přečíst nebo zpracovat nahrávaný soubor.",
-                "text": "Ověřte prosím, že se soubor na vašem zařízení otevírá správně, a zkuste jej znovu nahrát."
+                "text": "Zkontrolujte, zda se soubor na vašem zařízení otevírá správně, a znovu jej nahrajte."
             },
             "unsupported_format": {
                 "title": "Nepodporovaný formát souboru.",
-                "sub_title": "Tento typ souboru není v tuto chvíli podporován.",
-                "text": "Převeďte prosím soubor do podporovaného formátu a zkuste to znovu."
+                "sub_title": "Tento typ souboru není v současné době podporován.",
+                "text": "Převeďte soubor na podporovaný formát a pokračujte opětovným nahráním."
             },
             "empty_file": {
                 "title": "Nahrávaný soubor je prázdný.",
                 "sub_title": "Vybraný soubor neobsahuje žádná data.",
-                "text": "Vyberte prosím platný soubor a zkuste to znovu."
+                "text": "Vyberte platný soubor a pokuste se znovu."
             },
             "upload_failed": {
                 "title": "Nahrávání souboru selhalo.",
                 "sub_title": "Nepodařilo se nám nahrát váš soubor.",
-                "text": "Zkuste to prosím znovu. Pokud problém přetrvává, zkontrolujte své připojení k internetu nebo obnovte stránku."
+                "text": "Zkuste to znovu. Pokud problém přetrvává, zkontrolujte své internetové připojení nebo obnovte stránku."
             },
             "processing_failed": {
-                "title": "Zpracování souboru se nezdařilo.",
+                "title": "Zpracování souboru selhalo.",
                 "sub_title": "Při zpracování vašeho souboru došlo k neočekávané chybě.",
-                "text": "Zkuste to prosím později nebo nahrát jiný soubor."
+                "text": "Zkuste to prosím později nebo nahrajte jiný soubor."
             },
             "default": {
-                "title": "Při zpracování vašeho požadavku se objevila chyba.",
+                "title": "Při zpracování vašeho požadavku se vyskytla chyba.",
                 "sub_title": "Náš tým byl upozorněn a pracuje na vyřešení problému.",
                 "text": "Zkuste to prosím později."
             }
@@ -142,22 +142,22 @@
             "title": "Sdílet",
             "link": {
                 "title": "Sdílet pomocí odkazu",
-                "text": "Zkopírujte odkaz z pole nebo klikněte na tlačítko Zkopírovat do schránky",
+                "text": "Zkopírujte odkaz z pole vstupu nebo klikněte na tlačítko Zkopírovat do schránky",
                 "success": "Odkaz zkopírován do schránky"
             },
             "email": {
                 "title": "Sdílet e-mailem",
-                "text": "Odkaz na sdílení bude odeslán na zadaný e-mail",
-                "progress": "Odesílání e-mailu.Čekejte prosím...",
-                "success": "E-mail úspěšně odeslán!"
+                "text": "Sdílený odkaz bude odeslán na zadaný e-mail",
+                "progress": "Odesílání e-mailu. Čekejte prosím...",
+                "success": "E-mail byl úspěšně odeslán!"
             }
         },
         "save_to_drive": {
             "title": "Uložit do služby Drive",
-            "progress": "Nahrávání souboru do služby Conholdate Drive.Čekejte prosím...",
-            "success": "Soubor byl úspěšně uložen do vašeho účtu služby Drive.",
+            "progress": "Nahrávání souboru do Conholdate Drive. Čekejte prosím...",
+            "success": "Soubor byl úspěšně uložen do vašeho účtu Drive.",
             "go_to_acc": "Přejít do vašeho <a href='${url}' class='text-blue-2-500'>účtu</a>",
-            "sign_up": "Chcete-li ukládat soubory do vašeho účtu služby Drive, musíte se nejprve <a href='${signIn}' class='text-blue-2-500'>přihlásit</a> nebo <a href='${signUp}' class='text-blue-2-500'>zaregistrovat</a>."
+            "sign_up": "Chcete-li ukládat soubory do účtu Drive, musíte se nejprve <a href='${signIn}' class='text-blue-2-500'>přihlásit</a> nebo se <a href='${signUp}' class='text-blue-2-500'>zaregistrovat</a>."
         }
     }
 }
